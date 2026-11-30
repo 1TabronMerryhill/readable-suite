@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:01:18.548030-06:00",
+ "generated": "2026-11-30T08:11:05.163034-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1432,8 +1432,8 @@
     "source": "sync_book.py run 2026-11-27: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
    },
    {
-    "date": "2026-11-30",
     "book_value": 118.84,
+    "date": "2026-11-30",
     "index": 50.82,
     "source": "sync_book.py run 2026-11-30: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
    }
@@ -1553,41 +1553,10 @@
   }
  ],
  "brief": {
-  "slots": [
-   {
-    "slot": 1,
-    "symbol": "ANET common, fractional shares, Robinhood",
-    "call": "long (longer-horizon package trade - NOT a day trade), trigger_a_completed_fri_nov_27_buy_at_monday_open",
-    "note": "long (longer-horizon package trade - NOT a day trade) \u00b7 entry 174.73 \u00b7 target 217.41 \u00b7 stop 156.0. Package kill list: MSFT/META capex digestion or a named titan socket lost to Spectrum-X/Broadcom; guidance cut; non-GAAP GM guided below 62%; weekly close below $156."
-   },
-   {
-    "slot": 2,
-    "symbol": "SPY Nov 30 2026 $760 call x1 - OPEN real position (owner-directed, filled Fri Nov 27 11:58 CT at $0.02; $2.04 all-in; order 6b09c4b8-6bff-49fb-84e3-549efef5c3c4)",
-    "call": "long call, expiry Monday Nov 30 - position management, not a new slot, open_position_expires_monday_nov_30",
-    "note": "long call, expiry Monday Nov 30 - position management, not a new slot \u00b7 entry 0.02 \u00b7 target SPY $760.02 breakeven at expiry; any intraday premium spike is the realistic exit \u00b7 stop premium is the risk: max loss is the $2.04 paid; no stop order improves a $0.02 ticket. Expiry Mon Nov 30 close ends it. A Monday open back below Friday's low $719.61 with no bid = dead ticket, no action needed."
-   },
-   {
-    "slot": 3,
-    "symbol": "GOOGL and BAC - DCA core (L-015 three-check)",
-    "call": "long (DCA cadence), googl_buy_time_pause_gated_bac_partial_not_day_trade_slots",
-    "note": "long (DCA cadence) \u00b7 entry None \u00b7 target 365.0 \u00b7 stop Program protections per name: rotation exit on two consecutive closes <=25% under program average cost (GOOGL $220.19, BAC $38.03); disaster exit on one close <=40% under cost (GOOGL $176.15, BAC $30.43); package belief-breakers.. Package belief-breakers per name; rotation/disaster exits per dca-program.md."
-   },
-   {
-    "slot": 4,
-    "symbol": "QQQ put, Monday weekly expiry (strike set Monday at the trigger) - INDEXPUT package shape carried from FO-1's written shelf terms",
-    "call": "long put on failed reclaim or breakdown (package terms); no trade if neither prints, conditional_day_trade_for_monday_nov_30_trigger_not_yet_printed",
-    "note": "long put on failed reclaim or breakdown (package terms); no trade if neither prints \u00b7 entry None \u00b7 target +100% of premium \u00b7 stop premium mark <= 50% of entry premium. After a breakdown entry, a 30-min close back above 655 ends the thesis. Package stand-down: two closes back above the broken shelf = based, thesis done."
-   },
-   {
-    "slot": 5,
-    "symbol": "BE - pipeline only, package built Nov 27, NO SLOT",
-    "call": "none, pipeline_only_four_prices_incomplete_reclaim_watch",
-    "note": "none \u00b7 entry None \u00b7 target 185.0 \u00b7 stop None. Package kill (fresh, Nov 27): Q4/FY2026 print - deposits drawn below $661M, or contract assets above $858.6M with OCF negative again; FY2026 guidance miss or FY2027 guide well below the $5.30 consensus path; Project Jupiter second dated ..."
-   }
-  ],
+  "slots": [],
   "meta": {
-   "date": "2026-11-29",
-   "overall": "brief-2026-11-29 (Sun weekend brief for Mon Nov 30)"
+   "date": "2026-11-30",
+   "overall": "OpOne connection loop 2026-11-30 (L-014 slot-hunt freshness write)."
   }
  },
  "graph": {
