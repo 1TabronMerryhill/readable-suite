@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T15:15:11.598744-06:00",
+ "generated": "2026-11-30T08:01:18.548030-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -838,7 +838,7 @@
  "cash_as_of": "2026-11-27T15:14:23-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "scoreboard": {
    "exits": 8,
    "wins": 5,
@@ -1430,6 +1430,12 @@
     "date": "2026-11-27",
     "index": 50.82,
     "source": "sync_book.py run 2026-11-27: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
+   },
+   {
+    "date": "2026-11-30",
+    "book_value": 118.84,
+    "index": 50.82,
+    "source": "sync_book.py run 2026-11-30: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
    }
   ],
   "deposits": [
@@ -1464,6 +1470,38 @@
  },
  "wire": [
   {
+   "time": "2026-11-30",
+   "headline": "Whole-market scan 2026-11-30: 1176 passed",
+   "verdict": "Universe 11,841 quoted; 1,176 passed (gem 412, deep 400, crash 364). Top of the screen: MSFT, AMZN, META, TSLA, JPM, XOM, PLTR, CVX.",
+   "refs": [
+    "scan:2026-11-30"
+   ]
+  },
+  {
+   "time": "2026-11-30",
+   "headline": "BBVA EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Commercial Banks, NEC. Latest annual 20-F filed 2026-02-20; latest quarterly  filed .",
+   "refs": [
+    "dossier:BBVA"
+   ]
+  },
+  {
+   "time": "2026-11-30",
+   "headline": "LMT EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Guided Missiles & Space Vehicles & Parts. Latest annual 10-K filed 2026-01-29; latest quarterly 10-Q filed 2026-10-22.",
+   "refs": [
+    "dossier:LMT"
+   ]
+  },
+  {
+   "time": "2026-11-30",
+   "headline": "LOW EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Retail-Lumber & Other Building Materials Dealers. Latest annual 10-K filed 2026-03-23; latest quarterly 10-Q filed 2026-11-25.",
+   "refs": [
+    "dossier:LOW"
+   ]
+  },
+  {
    "time": "2026-11-27",
    "headline": "Whole-market scan 2026-11-27: 1204 passed",
    "verdict": "Universe 11,846 quoted; 1,204 passed (gem 412, deep 404, crash 388). Top of the screen: MSFT, AMZN, JPM, XOM, CVX, MRK, GE, PANW.",
@@ -1488,43 +1526,11 @@
    ]
   },
   {
-   "time": "2026-11-27",
-   "headline": "ABT EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-20; latest quarterly 10-Q filed 2026-11-04.",
-   "refs": [
-    "dossier:ABT"
-   ]
-  },
-  {
-   "time": "2026-11-27",
-   "headline": "ACN EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Services-Business Services, NEC. Latest annual 10-K filed 2026-10-16; latest quarterly 10-Q filed 2026-06-18.",
-   "refs": [
-    "dossier:ACN"
-   ]
-  },
-  {
-   "time": "2026-11-27",
-   "headline": "APH EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Electronic Connectors. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-30.",
-   "refs": [
-    "dossier:APH"
-   ]
-  },
-  {
    "time": "2026-11-26",
    "headline": "Whole-market scan 2026-11-26: 462 passed",
    "verdict": "Universe 4,782 quoted; 462 passed (gem 125, deep 142, crash 195). Top of the screen: MSFT, AMZN, PANW, TXN, PEP, ABNB, EQIX, MNST.",
    "refs": [
     "scan:2026-11-26"
-   ]
-  },
-  {
-   "time": "2026-11-25",
-   "headline": "Whole-market scan 2026-11-25: 1233 passed",
-   "verdict": "Universe 11,845 quoted; 1,233 passed (gem 411, deep 425, crash 397). Top of the screen: MSFT, AMZN, JPM, XOM, CVX, HD, GE, PANW.",
-   "refs": [
-    "scan:2026-11-25"
    ]
   },
   {
@@ -1550,43 +1556,43 @@
   "slots": [
    {
     "slot": 1,
-    "symbol": "QQQ 590 put, Fri Nov 27 expiry - INDEXPUT package, field order FO-1 (Milly's word Nov 23)",
-    "call": "long put on breakdown or failed reclaim (FO-1 terms); call side only on the addendum's call shape, conditional_day_trade_TODAY_fri_nov_27_expiry_session_trigger_not_yet_printed",
-    "note": "long put on breakdown or failed reclaim (FO-1 terms); call side only on the addendum's call shape \u00b7 entry None \u00b7 target +100% of premium \u00b7 stop premium mark <= 50% of entry premium. FO-1 kill: after a breakdown entry, a 30-min close back above 655 ends the thesis. Package stand-down: two closes back above the broken shelf = based, thesis done (Mon Nov 23 close $651.03 was close one; Tue and Wed closed back below, so..."
+    "symbol": "ANET common, fractional shares, Robinhood",
+    "call": "long (longer-horizon package trade - NOT a day trade), trigger_a_completed_fri_nov_27_buy_at_monday_open",
+    "note": "long (longer-horizon package trade - NOT a day trade) \u00b7 entry 174.73 \u00b7 target 217.41 \u00b7 stop 156.0. Package kill list: MSFT/META capex digestion or a named titan socket lost to Spectrum-X/Broadcom; guidance cut; non-GAAP GM guided below 62%; weekly close below $156."
    },
    {
     "slot": 2,
-    "symbol": "ANET",
-    "call": "long (longer-horizon package trade - NOT a day trade), package_conditional_trigger_a_test_on_fridays_close_not_a_day_trade",
-    "note": "long (longer-horizon package trade - NOT a day trade) \u00b7 entry None \u00b7 target 217.41 \u00b7 stop 156.0. package kill list: MSFT/META capex digestion or named titan socket lost to Spectrum-X/Broadcom; guidance cut; non-GAAP GM guided below 62%; weekly close below $156"
+    "symbol": "SPY Nov 30 2026 $760 call x1 - OPEN real position (owner-directed, filled Fri Nov 27 11:58 CT at $0.02; $2.04 all-in; order 6b09c4b8-6bff-49fb-84e3-549efef5c3c4)",
+    "call": "long call, expiry Monday Nov 30 - position management, not a new slot, open_position_expires_monday_nov_30",
+    "note": "long call, expiry Monday Nov 30 - position management, not a new slot \u00b7 entry 0.02 \u00b7 target SPY $760.02 breakeven at expiry; any intraday premium spike is the realistic exit \u00b7 stop premium is the risk: max loss is the $2.04 paid; no stop order improves a $0.02 ticket. Expiry Mon Nov 30 close ends it. A Monday open back below Friday's low $719.61 with no bid = dead ticket, no action needed."
    },
    {
     "slot": 3,
     "symbol": "GOOGL and BAC - DCA core (L-015 three-check)",
     "call": "long (DCA cadence), googl_buy_time_pause_gated_bac_partial_not_day_trade_slots",
-    "note": "long (DCA cadence) \u00b7 entry None \u00b7 target 365.0 \u00b7 stop program protections per name: rotation exit on two consecutive closes <=25% under program average cost (GOOGL $220.19, BAC $38.03); disaster exit on one close <=40% under cost (GOOGL $176.15, BAC $30.43); package belief-breakers. package belief-breakers per name; rotation/disaster exits per dca-program.md"
+    "note": "long (DCA cadence) \u00b7 entry None \u00b7 target 365.0 \u00b7 stop Program protections per name: rotation exit on two consecutive closes <=25% under program average cost (GOOGL $220.19, BAC $38.03); disaster exit on one close <=40% under cost (GOOGL $176.15, BAC $30.43); package belief-breakers.. Package belief-breakers per name; rotation/disaster exits per dca-program.md."
    },
    {
     "slot": 4,
-    "symbol": "CRWD - field order FO-4, pipeline / event watch (Zscaler deal)",
-    "call": "none, pipeline_only_confirmation_not_verified_four_prices_not_built_EXPIRY_TODAY",
-    "note": "none \u00b7 entry None \u00b7 target None \u00b7 stop None. FO-4 kill: a 30-min close below $200.53 - the base failed, setup dead, no averaging down"
+    "symbol": "QQQ put, Monday weekly expiry (strike set Monday at the trigger) - INDEXPUT package shape carried from FO-1's written shelf terms",
+    "call": "long put on failed reclaim or breakdown (package terms); no trade if neither prints, conditional_day_trade_for_monday_nov_30_trigger_not_yet_printed",
+    "note": "long put on failed reclaim or breakdown (package terms); no trade if neither prints \u00b7 entry None \u00b7 target +100% of premium \u00b7 stop premium mark <= 50% of entry premium. After a breakdown entry, a 30-min close back above 655 ends the thesis. Package stand-down: two closes back above the broken shelf = based, thesis done."
    },
    {
     "slot": 5,
-    "symbol": "NVDA - pipeline only, long package DISARMED, re-underwrite complete Nov 24",
-    "call": "none, pipeline_only_no_slot_reunderwrite_stay_disarmed",
-    "note": "none \u00b7 entry None \u00b7 target None \u00b7 stop None. governance/earnings kills already fired and governing per the re-underwrite; re-entry only via its five evidence items and Milly's word"
+    "symbol": "BE - pipeline only, package built Nov 27, NO SLOT",
+    "call": "none, pipeline_only_four_prices_incomplete_reclaim_watch",
+    "note": "none \u00b7 entry None \u00b7 target 185.0 \u00b7 stop None. Package kill (fresh, Nov 27): Q4/FY2026 print - deposits drawn below $661M, or contract assets above $858.6M with OCF negative again; FY2026 guidance miss or FY2027 guide well below the $5.30 consensus path; Project Jupiter second dated ..."
    }
   ],
   "meta": {
-   "date": "2026-11-27",
-   "overall": "OpOne daily brief Fri Nov 27, 2026. Reconciliation: BRIEF.md, trade packages (ANET Trigger A/B/C, INDEXPUT + Nov 23 addendum, GOOGL, BAC, NVDA re-underwrite 2026-11-24 STAY DISARMED), field-orders.md (FO-1 and FO-4 both in their Fri Nov 27 expiry session), dca-program.md, levels-watch.json, four-prices.json + NVDA re-underwrite rebuild, checks.json, ledger.json (cash $110.29, total $118.62, Nov 26 15:14 live read), outcomes.json (Wed Nov 25: FO-1 no trigger, ANET no completion, NVDA hedge closed -$53.12), track-record.json (8 exits, 5W/3L, net -$119.22), candidates-2026-11-26.md (0 takeable day-trade slots), sector-board-data.json (Nov 26 file, Wed closes), fresh TA engine run Nov 27 (QQQ/SPY/NVDA/GOOGL/ANET/CRWD/BAC/ABBV/CVX) + Yahoo RSI 60-day stats computed this morning. News: Reuters/Morningstar/WSJ (Fri futures, AI rebound), CME/Polymarket via TradingView (Dec hike odds), Deribit via Crypto.news (BTC expiry)."
+   "date": "2026-11-29",
+   "overall": "brief-2026-11-29 (Sun weekend brief for Mon Nov 30)"
   }
  },
  "graph": {
-  "generated": "2026-11-27",
-  "nodes": 308,
+  "generated": "2026-11-30",
+  "nodes": 312,
   "edges": 176,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -1597,19 +1603,19 @@
  "newsroom": {
   "insights": [
    {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-11-27: 1204 passed",
-    "body": "Universe 11,846 quoted. 1,204 passed the full screen: gem zone 412, deep 404, crash 388. Top of the screen: MSFT, AMZN, JPM, XOM, CVX, MRK, GE, PANW, PM, AZN.",
-    "evidence": "Graph: scan:2026-11-27. Source: market_scan.py, scans/scan-2026-11-27.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-11-30: 1176 passed",
+    "body": "Universe 11,841 quoted. 1,176 passed the full screen: gem zone 412, deep 400, crash 364. Top of the screen: MSFT, AMZN, META, TSLA, JPM, XOM, PLTR, CVX, GE, PANW.",
+    "evidence": "Graph: scan:2026-11-30. Source: market_scan.py, scans/scan-2026-11-30.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
    },
    {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "tag": "Dossiers",
-    "title": "114 EDGAR dossiers on file; 10 refreshed 2026-11-27",
-    "body": "Newest dossiers: ABT, ACN, APH, AXP, MCD, NEE, SCHW, SMFG, UBS, UL. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-11-27.",
+    "title": "117 EDGAR dossiers on file; 10 refreshed 2026-11-30",
+    "body": "Newest dossiers: BBVA, LMT, LOW, MDT, META, MFG, PH, PLD, PLTR, TSLA. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-11-30.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
