@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 108.25,
-  "cash_as_of": "2026-11-27T15:14:23-06:00",
+  "cash": 79.21,
+  "cash_as_of": "2026-11-30T11:35:00-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -106,6 +106,19 @@ const BOOK = {
       "kill": "see trade record",
       "order_id": "6b09c4b8-6bff-49fb-84e3-549efef5c3c4",
       "filled_at": "2026-11-27"
+    },
+    {
+      "symbol": "SPY",
+      "instrument": "SPY 2026-11-30 $731 put",
+      "bucket": "leaps_options",
+      "qty": 1,
+      "premium": 0.79,
+      "at_cost": 79.0,
+      "stop": 0.4,
+      "target": 1.58,
+      "kill": "see trade record",
+      "order_id": "6b0db393-9d46-4411-85ca-39eb8413605c",
+      "filled_at": "2026-11-30"
     }
   ],
   "closed": [
@@ -1352,8 +1365,8 @@ const RECORD = {
 const INDEX = {
   "inception": "2026-11-06",
   "base": 100.0,
-  "units": 2.338248,
-  "total_contributions": 238.11,
+  "units": 3.320342,
+  "total_contributions": 288.02,
   "points": [
     {
       "book_value": 78.11,
@@ -1458,10 +1471,10 @@ const INDEX = {
       "source": "sync_book.py run 2026-11-27: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
     },
     {
-      "book_value": 118.84,
+      "book_value": 168.8,
       "date": "2026-11-30",
-      "index": 50.82,
-      "source": "sync_book.py run 2026-11-30: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
+      "index": 50.84,
+      "source": "sync_book.py run 2026-11-30: cash_verified $79.21 + open positions at fill $8.59 + options at cost $81.00"
     }
   ],
   "deposits": [
@@ -1490,6 +1503,14 @@ const INDEX = {
       "reversed": "2026-11-14",
       "source": "Instant Deposit Nov 11, 2026 (Robinhood email 18:15 UTC; settles Nov 18); pre-deposit book $172.00 = cash $163.41 + equity $8.59, live read 11:23 CT (ledger.json cash_verified)",
       "units_issued": 1.767274
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 49.91,
+      "pre_book_value": null,
+      "index_at_issue": 50.82,
+      "units_issued": 0.982094,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
