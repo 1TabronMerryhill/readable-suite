@@ -1505,12 +1505,12 @@ const INDEX = {
       "units_issued": 1.767274
     },
     {
-      "date": "2026-11-30",
       "amount": 49.91,
-      "pre_book_value": null,
+      "date": "2026-11-30",
       "index_at_issue": 50.82,
-      "units_issued": 0.982094,
-      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
+      "pre_book_value": null,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level.",
+      "units_issued": 0.982094
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
