@@ -869,8 +869,8 @@ const BOOK = {
     ]
   },
   "paper": {
-    "total": 105.44,
-    "cash": 105.44,
+    "total": 23.44,
+    "cash": 23.44,
     "open": 0,
     "closed": 0
   },
