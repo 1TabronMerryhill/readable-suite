@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 120.16,
-  "cash_as_of": "2026-11-30T11:53:00-06:00",
+  "cash": 41.12,
+  "cash_as_of": "2026-11-30T13:00:00-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -106,6 +106,19 @@ const BOOK = {
       "kill": "see trade record",
       "order_id": "6b09c4b8-6bff-49fb-84e3-549efef5c3c4",
       "filled_at": "2026-11-27"
+    },
+    {
+      "symbol": "AMZN",
+      "instrument": "AMZN 2026-11-30 $257.5 put",
+      "bucket": "leaps_options",
+      "qty": 1,
+      "premium": 0.79,
+      "at_cost": 79.0,
+      "stop": 0.4,
+      "target": 1.58,
+      "kill": "see trade record",
+      "order_id": "6b0dc78c-2620-4e0d-841c-cf5e8c9347ce",
+      "filled_at": "2026-11-30"
     }
   ],
   "closed": [
@@ -859,6 +872,7 @@ const BOOK = {
   },
   "symbols": [
     "ABBV",
+    "AMZN",
     "BAC",
     "CVX",
     "GOOGL",
