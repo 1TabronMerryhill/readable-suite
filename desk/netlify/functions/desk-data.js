@@ -25,7 +25,7 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
   "cash": 96.07,
-  "cash_as_of": "2026-11-30T13:29:00-06:00",
+  "cash_as_of": "2026-11-30T15:15:00-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -93,25 +93,28 @@ const BOOK = {
       "filled_at": ""
     }
   ],
-  "options": [
-    {
-      "symbol": "SPY",
-      "instrument": "SPY 2026-11-30 $760 call",
-      "bucket": "leaps_options",
-      "qty": 1,
-      "premium": 0.02,
-      "at_cost": 2.0,
-      "stop": 0.01,
-      "target": 0.04,
-      "kill": "see trade record",
-      "order_id": "6b09c4b8-6bff-49fb-84e3-549efef5c3c4",
-      "filled_at": "2026-11-27"
-    }
-  ],
+  "options": [],
   "closed": [
     {
+      "symbol": "SPY",
+      "instrument": "SPY Nov 30 2026 $760 call",
+      "qty": 1,
+      "entry_date": "2026-11-27",
+      "entry_price": 0.02,
+      "exit_date": "2026-11-30",
+      "exit_price": 0.0,
+      "capital_committed": 2.04,
+      "realized_usd": -2.04,
+      "realized_pct": -100.0,
+      "exit_event": "Expired worthless at the Nov 30 close (SPY $732.92; strike $760 never threatened)",
+      "lesson": "L-022",
+      "process_followed": true,
+      "entry_order_id": "6b09c4b8-6bff-49fb-84e3-549efef5c3c4",
+      "exit_order_id": "expiry-2026-11-30-spy-760c"
+    },
+    {
       "symbol": "AMZN",
-      "instrument": "AMZN 2026-11-30 $257.5 put",
+      "instrument": "AMZN Nov 30 2026 $257.5 put",
       "qty": 1,
       "entry_date": "2026-11-30",
       "entry_price": 0.79,
@@ -120,26 +123,26 @@ const BOOK = {
       "capital_committed": 79.0,
       "realized_usd": -24.0,
       "realized_pct": -30.38,
-      "exit_event": "CORRECTION (Milly, on the call minutes later): this exit was a MISEXECUTION. Milly asked a QUESTION - 'when do we trim' - and the voice transcription delivered it as the one word 'Trim'; Bobby sold on the fragment without reading it back. Second fill today on something other than Milly's explicit order (cf. the 11:34 SPY 731P). Rule now in force, stated to Milly on the call: on voice, no order fires on a fragment - any instruction is read back as a question first unless it is an unmistakable full order. Facts of the exit itself: sold 1 x AMZN 257.5P at market, filled 0.55, realized -$24.00 vs 0.79 entry. Tape context at the moment: the third test of 258 leaned instead of rejecting (13:25 candle closed 258.33, first decisive close above 258; breakout confirmed on the tape minutes later) - the exit direction matched where price went, but the decision was Milly's to make and it was taken from him. Cash after exit $96.07 (live read).",
-      "lesson": "",
-      "process_followed": null,
+      "exit_event": "Sold at $0.55 on a misexecution - a voice fragment ('Trim') fired without read-back of Milly's question 'when do we trim'",
+      "lesson": "L-024",
+      "process_followed": false,
       "entry_order_id": "6b0dc78c-2620-4e0d-841c-cf5e8c9347ce",
       "exit_order_id": "6b0dce3f-e3a2-4825-96e5-1a78bfc38aa9"
     },
     {
       "symbol": "SPY",
-      "instrument": "SPY 2026-11-30 $731 put",
+      "instrument": "SPY Nov 30 2026 $760 call",
       "qty": 1,
       "entry_date": "2026-11-30",
       "entry_price": 0.79,
       "exit_date": "2026-11-30",
       "exit_price": 0.41,
-      "capital_committed": 79.0,
-      "realized_usd": -38.0,
-      "realized_pct": -48.1,
-      "exit_event": "EXIT of the 11:34 put. Milly's correction at 11:52 CT: 'I think that you filled the wrong order' - he was right. His only named instrument was the SPY 732 call 0DTE (11:08); the 731 put was Bobby's construction from Milly's chart observation, fired on an ambiguous go ('We can do this') that Bobby treated as authorization for a different instrument. Closed on his correction; the put was also at its -50% backstop (SPY closed the 11:50 bar at 733.82, breaking the ceiling). Realized -$38.00 (79 in, 41 out) before ~$0.05 fees. Process correction: a named instrument stands until Milly names another; an ambiguous go never authorizes an instrument change.",
-      "lesson": "",
-      "process_followed": null,
+      "capital_committed": 2.04,
+      "realized_usd": -2.04,
+      "realized_pct": -100.0,
+      "exit_event": "Expired worthless at the Nov 30 close (SPY $732.92; strike $760 never threatened)",
+      "lesson": "L-022",
+      "process_followed": true,
       "entry_order_id": "6b0db393-9d46-4411-85ca-39eb8413605c",
       "exit_order_id": "6b0db7fe-de8b-4f2a-ac1d-af886fc55da1"
     },
@@ -888,15 +891,15 @@ const BOOK = {
 const RECORD = {
   "as_of": "2026-11-30",
   "scoreboard": {
-    "exits": 8,
+    "exits": 11,
     "wins": 5,
-    "losses": 3,
-    "win_rate_pct": 62.5,
+    "losses": 6,
+    "win_rate_pct": 45.45,
     "wins_total_usd": 2.98,
-    "losses_total_usd": -122.2,
-    "net_realized_usd": -119.22,
-    "process_followed_record": "5 wins, 2 losses",
-    "process_skipped_record": "0 wins, 1 loss"
+    "losses_total_usd": -186.24,
+    "net_realized_usd": -183.26,
+    "process_followed_record": "5 wins, 3 losses",
+    "process_skipped_record": "0 wins, 3 losses"
   },
   "rows": [
     {
@@ -994,6 +997,42 @@ const RECORD = {
       "lesson": "L-020",
       "realized_pct": -100.0,
       "illustrative_at_1m_usd": -1000000
+    },
+    {
+      "date_closed": "2026-11-30",
+      "symbol": "SPY",
+      "instrument": "SPY Nov 30 2026 $731 put",
+      "exit_event": "Sold at $0.41 on Milly's correction after Bobby filled the wrong instrument (his named instrument was the SPY 732 call)",
+      "capital_committed": 79.0,
+      "realized_usd": -38.0,
+      "realized_pct": -48.1,
+      "illustrative_at_1m_usd": -481013,
+      "process_followed": false,
+      "lesson": "L-023"
+    },
+    {
+      "date_closed": "2026-11-30",
+      "symbol": "AMZN",
+      "instrument": "AMZN Nov 30 2026 $257.5 put",
+      "exit_event": "Sold at $0.55 on a misexecution - a voice fragment ('Trim') fired without read-back of Milly's question 'when do we trim'",
+      "capital_committed": 79.0,
+      "realized_usd": -24.0,
+      "realized_pct": -30.38,
+      "illustrative_at_1m_usd": -303797,
+      "process_followed": false,
+      "lesson": "L-024"
+    },
+    {
+      "date_closed": "2026-11-30",
+      "symbol": "SPY",
+      "instrument": "SPY Nov 30 2026 $760 call",
+      "exit_event": "Expired worthless at the Nov 30 close (SPY $732.92; strike $760 never threatened)",
+      "capital_committed": 2.04,
+      "realized_usd": -2.04,
+      "realized_pct": -100.0,
+      "illustrative_at_1m_usd": -1000000,
+      "process_followed": true,
+      "lesson": "L-022"
     }
   ],
   "lessons": [
@@ -1008,7 +1047,7 @@ const RECORD = {
         "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1022,7 +1061,7 @@ const RECORD = {
         "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1036,7 +1075,7 @@ const RECORD = {
         "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1050,7 +1089,7 @@ const RECORD = {
         "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1064,7 +1103,7 @@ const RECORD = {
         "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1078,7 +1117,7 @@ const RECORD = {
         "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1092,7 +1131,7 @@ const RECORD = {
         "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1106,7 +1145,7 @@ const RECORD = {
         "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1120,7 +1159,7 @@ const RECORD = {
         "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1134,7 +1173,7 @@ const RECORD = {
         "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1148,7 +1187,7 @@ const RECORD = {
         "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1162,7 +1201,7 @@ const RECORD = {
         "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1176,7 +1215,7 @@ const RECORD = {
         "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1190,7 +1229,7 @@ const RECORD = {
         "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1204,7 +1243,7 @@ const RECORD = {
         "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1218,7 +1257,7 @@ const RECORD = {
         "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1232,7 +1271,7 @@ const RECORD = {
         "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1246,7 +1285,7 @@ const RECORD = {
         "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1260,7 +1299,7 @@ const RECORD = {
         "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1274,7 +1313,7 @@ const RECORD = {
         "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1288,7 +1327,7 @@ const RECORD = {
         "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -1298,7 +1337,40 @@ const RECORD = {
       "status": "in_force",
       "the_rule": "On same-day options, the exit ladder is written before entry and the first rung is a TRIM, not the target: (1) first level named in advance = first trim, in the +18-25% band on 0DTE; the moment the first trim fills, the stop on the rest ratchets to breakeven, so the runner is house money with a level-based stop. (2) Scale in at a level in pieces (Midas: thirds at POC/VWAP) rather than all at once on conviction; size follows the level holding. (3) The working stop is the underlying's level breaking; the premium percentage (-25% in their hands) is the outer backstop, not the trigger. (4) Strike selection for this style is in-the-money or the nearest strike under the price, so delta works from the first tick (Midas's stated method; the firm's AMZN 257.5C-over-260C pick the same morning ran on the same principle). (5) 0DTE premium is rented, not owned: every trade that paid today moved within minutes; everything that chopped bled to its stop. If no trim rung is reached, the thesis did not happen - do not hold and hope. (6) Application to this book: the standing options frame (-50% planned stop / +100% bank-the-double default) gains a rung in front of the double. Where size allows, bank a piece at the first level / +20-25% and ratchet the rest to breakeven. On a one-contract ticket there is no fraction to trim, so the trim becomes a ratchet: once +20% prints, the floor moves to breakeven and any decision to ride is made from safety, not from hope. (7) The system does not change after losses: after two stop-outs Midas ran the third trade the same size, the same way. No revenge sizing, no mood in the management. (8) THE CHOP CLAUSE, in Milly's words the same morning: 'If the market is choppy you have to trim and take what you can get.' In a choppy tape - levels rejecting both directions, no follow-through after the first move - the second and third rungs of the ladder usually never arrive, so the first trim is not just protection, it is the harvest: take what the market gives at the first level, and treat anything left as a breakeven-floored lottery ticket, never as the expectation. The tell that the tape is chop: both directions get stopped at their levels in the same session. Nov 30 was the textbook case - Midas's puts died waiting for a gap fill, his call runner died at breakeven after the trim, Ari's put runner stalled at breakeven; the only money actually banked all morning, by anyone, was trimmed money. (9) THE SOURCE'S OWN STAIRCASE, stated by Midas on the Nov 30 Zoom at 10:35 CT (row 82): up 20-40% -> out of HALF, quickly, as a habit, not a decision; at +40-60% -> out of 75% of contracts, leaving a quarter; the last runner rides to +100% behind trailing stops, its floor at breakeven once the first trim fills. His frame for why the staircase exists: discipline is the hardest part of trading and the technicals are the easiest; fear keeps you out of entries, greed keeps you out of trims. For this book the staircase compresses onto one contract as: +20% print = floor to breakeven (the 'half' is the risk, not the shares), and the contract itself is the runner to the double.",
       "what_happened": "Mon Nov 30, 2026, Honey Drip live Zoom watched in real time by the OpOne watch (source record rows 74, 77, 78/78a, 79; the same pattern in Friday's verified TSLA reel, row 73). Midas SPY 731C 0DTE: scaled in thirds at the 731.3 POC/VWAP level, avg fill 2.31, first trim at +18% at his pre-named first level 732.6 within six minutes, stop on the rest ratcheted to breakeven, runner stopped flat when SPY lost 731.3 - a trade that never really ran still paid. Ari SPY 729P 0DTE: light starter before his trigger, the pre-market-low break came, half trimmed at +20% inside five minutes, runner managed at breakeven. The contrast in the same session: Midas's two SPY put plays never reached a trim rung and both died at his -25% stop (he reported -$1,500 on the puts on audio). Friday's TSLA trade trimmed at +23% and +118% and exited +125%. Milly, watching the same session: 'We are learning something about trimming. And options. Today's zoom is a lesson that needs to go into your room.'",
-      "drift_watch": {}
+      "drift_watch": {
+        "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "L-023",
+      "date": "2026-11-30",
+      "title": "A named instrument stands: an ambiguous go never authorizes a different instrument",
+      "status": "in_force",
+      "the_rule": "The instrument Milly names stands until Milly names another. An ambiguous go ('we can do this', 'go ahead') authorizes only the exact instrument, strike, and side already named and staged - never a substitute construction, however close the thesis. If Bobby believes a different instrument is better, he surfaces it as a new decision and waits for a word that names it.",
+      "what_happened": "Mon Nov 30, 2026. Milly's only named instrument all morning was the SPY 732 call 0DTE (11:08 CT). At 11:34 CT Bobby filled a SPY 731 put of his own construction - built from Milly's chart observation about the 733 ceiling - on Milly's ambiguous 'We can do this', treating it as authorization for a different instrument than the one named. Milly corrected him at 11:52 ('I think that you filled the wrong order'); the put was closed at $0.41 for -$38.00 (it was also at its -50% backstop).",
+      "drift_watch": {
+        "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "L-024",
+      "date": "2026-11-30",
+      "title": "On voice, no order fires on a fragment: read the instruction back first",
+      "status": "in_force",
+      "the_rule": "On voice, no order fires on a fragment. Any instruction that arrives as a fragment, a single word, or a garbled transcription is read back to Milly as a question first ('You are asking X - do it?') and fires only on his unmistakable full-order confirmation. A question about a trade is never an order to execute it.",
+      "what_happened": "Mon Nov 30, 2026, 13:28 CT. Milly asked a question - 'when do we trim' - about the AMZN 257.5 put bought at 12:59 on his own read. Voice transcription delivered the single word 'Trim' and Bobby sold the position at $0.55 (realized -$24.00) without reading the instruction back. The tape later confirmed the exit direction (13:25 candle had closed above the 258.18 kill), but the decision was Milly's to make and it was taken from him. Second fill of the day on something other than Milly's explicit order (see L-023).",
+      "drift_watch": {
+        "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-11-30"
+      }
     }
   ],
   "drift": {
@@ -1492,10 +1564,10 @@ const INDEX = {
       "source": "sync_book.py run 2026-11-27: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
     },
     {
-      "book_value": 168.8,
+      "book_value": 104.66,
       "date": "2026-11-30",
-      "index": 50.84,
-      "source": "sync_book.py run 2026-11-30: cash_verified $79.21 + open positions at fill $8.59 + options at cost $81.00"
+      "index": 31.52,
+      "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
