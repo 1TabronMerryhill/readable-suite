@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-11-30T08:11:05-06:00" />
-<!-- desk-build v1.5 updated 2026-11-30T08:11:05-06:00 -->
+<meta name="desk-updated" content="2026-11-30T10:11:06-06:00" />
+<!-- desk-build v1.5 updated 2026-11-30T10:11:06-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 8:11 AM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 10:11 AM CT</span></p>
   </footer>
 </div>
 <script>
@@ -3540,6 +3540,15 @@ var RECORD = {
         "status": "holding",
         "last_checked": "2026-11-27"
       }
+    },
+    {
+      "id": "L-022",
+      "date": "2026-11-30",
+      "title": "The trim is the trade: on same-day options the first trim at the first level is what gets paid; the runner is a free look, not the plan",
+      "status": "in_force",
+      "the_rule": "On same-day options, the exit ladder is written before entry and the first rung is a TRIM, not the target: (1) first level named in advance = first trim, in the +18-25% band on 0DTE; the moment the first trim fills, the stop on the rest ratchets to breakeven, so the runner is house money with a level-based stop. (2) Scale in at a level in pieces (Midas: thirds at POC/VWAP) rather than all at once on conviction; size follows the level holding. (3) The working stop is the underlying's level breaking; the premium percentage (-25% in their hands) is the outer backstop, not the trigger. (4) Strike selection for this style is in-the-money or the nearest strike under the price, so delta works from the first tick (Midas's stated method; the firm's AMZN 257.5C-over-260C pick the same morning ran on the same principle). (5) 0DTE premium is rented, not owned: every trade that paid today moved within minutes; everything that chopped bled to its stop. If no trim rung is reached, the thesis did not happen - do not hold and hope. (6) Application to this book: the standing options frame (-50% planned stop / +100% bank-the-double default) gains a rung in front of the double. Where size allows, bank a piece at the first level / +20-25% and ratchet the rest to breakeven. On a one-contract ticket there is no fraction to trim, so the trim becomes a ratchet: once +20% prints, the floor moves to breakeven and any decision to ride is made from safety, not from hope. (7) The system does not change after losses: after two stop-outs Midas ran the third trade the same size, the same way. No revenge sizing, no mood in the management. (8) THE CHOP CLAUSE, in Milly's words the same morning: 'If the market is choppy you have to trim and take what you can get.' In a choppy tape - levels rejecting both directions, no follow-through after the first move - the second and third rungs of the ladder usually never arrive, so the first trim is not just protection, it is the harvest: take what the market gives at the first level, and treat anything left as a breakeven-floored lottery ticket, never as the expectation. The tell that the tape is chop: both directions get stopped at their levels in the same session. Nov 30 was the textbook case - Midas's puts died waiting for a gap fill, his call runner died at breakeven after the trim, Ari's put runner stalled at breakeven; the only money actually banked all morning, by anyone, was trimmed money.",
+      "what_happened": "Mon Nov 30, 2026, Honey Drip live Zoom watched in real time by the OpOne watch (source record rows 74, 77, 78/78a, 79; the same pattern in Friday's verified TSLA reel, row 73). Midas SPY 731C 0DTE: scaled in thirds at the 731.3 POC/VWAP level, avg fill 2.31, first trim at +18% at his pre-named first level 732.6 within six minutes, stop on the rest ratcheted to breakeven, runner stopped flat when SPY lost 731.3 - a trade that never really ran still paid. Ari SPY 729P 0DTE: light starter before his trigger, the pre-market-low break came, half trimmed at +20% inside five minutes, runner managed at breakeven. The contrast in the same session: Midas's two SPY put plays never reached a trim rung and both died at his -25% stop (he reported -$1,500 on the puts on audio). Friday's TSLA trade trimmed at +23% and +118% and exited +125%. Milly, watching the same session: 'We are learning something about trimming. And options. Today's zoom is a lesson that needs to go into your room.'",
+      "drift_watch": {}
     }
   ],
   "drift": {
