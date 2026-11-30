@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-11-30T13:32:39-06:00" />
-<!-- desk-build v1.5 updated 2026-11-30T13:32:39-06:00 -->
+<meta name="desk-updated" content="2026-11-30T15:14:53-06:00" />
+<!-- desk-build v1.5 updated 2026-11-30T15:14:53-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -839,8 +839,8 @@
     </div>
     <p class="tab-skill"><b>Graph trains the memory.</b></p>
     <div class="graph-stats">
-      <div class="gstat"><div class="v" id="gsNodes">312</div><div class="k">Nodes in the full graph</div></div>
-      <div class="gstat"><div class="v" id="gsEdges">176</div><div class="k">Edges in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsNodes">317</div><div class="k">Nodes in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsEdges">181</div><div class="k">Edges in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsLive">0</div><div class="k">Live patterns. None has earned it yet</div></div>
       <div class="gstat"><div class="v" id="gsConn">16</div><div class="k">Connector candidates waiting</div></div>
     </div>
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 1:32 PM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 3:14 PM CT</span></p>
   </footer>
 </div>
 <script>
@@ -1635,7 +1635,7 @@ var COMPOUNDING = {
     }
   ]
 };
-var CASH_AS_OF = "2026-11-30T13:29:00-06:00";
+var CASH_AS_OF = "2026-11-30T15:15:00-06:00";
 /* === END POSITIONS SYNC === */
 /* Gold state. The GLD position closed Nov 9, 2026, so GLD is NOT a live
    position and never gets a position card with a per-share price. Gold
@@ -1647,8 +1647,25 @@ var GOLD = { spot:4090, entry:4040, target:4090, stop:4000,
 /* === CLOSED SYNC (generated; do not hand-edit) === */
 var CLOSED = [
   {
+    "symbol": "SPY",
+    "instrument": "SPY Nov 30 2026 $760 call",
+    "qty": 1,
+    "entry_date": "2026-11-27",
+    "entry_price": 0.02,
+    "exit_date": "2026-11-30",
+    "exit_price": 0.0,
+    "capital_committed": 2.04,
+    "realized_usd": -2.04,
+    "realized_pct": -100.0,
+    "exit_event": "Expired worthless at the Nov 30 close (SPY $732.92; strike $760 never threatened)",
+    "lesson": "L-022",
+    "process_followed": true,
+    "entry_order_id": "6b09c4b8-6bff-49fb-84e3-549efef5c3c4",
+    "exit_order_id": "expiry-2026-11-30-spy-760c"
+  },
+  {
     "symbol": "AMZN",
-    "instrument": "AMZN 2026-11-30 $257.5 put",
+    "instrument": "AMZN Nov 30 2026 $257.5 put",
     "qty": 1,
     "entry_date": "2026-11-30",
     "entry_price": 0.79,
@@ -1657,26 +1674,26 @@ var CLOSED = [
     "capital_committed": 79.0,
     "realized_usd": -24.0,
     "realized_pct": -30.38,
-    "exit_event": "CORRECTION (Milly, on the call minutes later): this exit was a MISEXECUTION. Milly asked a QUESTION - 'when do we trim' - and the voice transcription delivered it as the one word 'Trim'; Bobby sold on the fragment without reading it back. Second fill today on something other than Milly's explicit order (cf. the 11:34 SPY 731P). Rule now in force, stated to Milly on the call: on voice, no order fires on a fragment - any instruction is read back as a question first unless it is an unmistakable full order. Facts of the exit itself: sold 1 x AMZN 257.5P at market, filled 0.55, realized -$24.00 vs 0.79 entry. Tape context at the moment: the third test of 258 leaned instead of rejecting (13:25 candle closed 258.33, first decisive close above 258; breakout confirmed on the tape minutes later) - the exit direction matched where price went, but the decision was Milly's to make and it was taken from him. Cash after exit $96.07 (live read).",
-    "lesson": "",
-    "process_followed": null,
+    "exit_event": "Sold at $0.55 on a misexecution - a voice fragment ('Trim') fired without read-back of Milly's question 'when do we trim'",
+    "lesson": "L-024",
+    "process_followed": false,
     "entry_order_id": "6b0dc78c-2620-4e0d-841c-cf5e8c9347ce",
     "exit_order_id": "6b0dce3f-e3a2-4825-96e5-1a78bfc38aa9"
   },
   {
     "symbol": "SPY",
-    "instrument": "SPY 2026-11-30 $731 put",
+    "instrument": "SPY Nov 30 2026 $760 call",
     "qty": 1,
     "entry_date": "2026-11-30",
     "entry_price": 0.79,
     "exit_date": "2026-11-30",
     "exit_price": 0.41,
-    "capital_committed": 79.0,
-    "realized_usd": -38.0,
-    "realized_pct": -48.1,
-    "exit_event": "EXIT of the 11:34 put. Milly's correction at 11:52 CT: 'I think that you filled the wrong order' - he was right. His only named instrument was the SPY 732 call 0DTE (11:08); the 731 put was Bobby's construction from Milly's chart observation, fired on an ambiguous go ('We can do this') that Bobby treated as authorization for a different instrument. Closed on his correction; the put was also at its -50% backstop (SPY closed the 11:50 bar at 733.82, breaking the ceiling). Realized -$38.00 (79 in, 41 out) before ~$0.05 fees. Process correction: a named instrument stands until Milly names another; an ambiguous go never authorizes an instrument change.",
-    "lesson": "",
-    "process_followed": null,
+    "capital_committed": 2.04,
+    "realized_usd": -2.04,
+    "realized_pct": -100.0,
+    "exit_event": "Expired worthless at the Nov 30 close (SPY $732.92; strike $760 never threatened)",
+    "lesson": "L-022",
+    "process_followed": true,
     "entry_order_id": "6b0db393-9d46-4411-85ca-39eb8413605c",
     "exit_order_id": "6b0db7fe-de8b-4f2a-ac1d-af886fc55da1"
   },
@@ -1838,6 +1855,30 @@ var WIRE = [
   },
   {
     "time": "2026-11-30",
+    "headline": "Bought SPY Nov 30 731 put x1 at $0.79 (premium $79, fees $0) at 11:34 CT on Bobby's sixth-rejection construction. Order 6b0db393-9d46-4411-85ca-39eb8413605c. Milly's only named instrument was the SPY 732 call; this put was not it (see exit outcome and L-023).",
+    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
+    "refs": [
+      "outcome:2026-11-30-spy-731p-fill"
+    ]
+  },
+  {
+    "time": "2026-11-30",
+    "headline": "Sold SPY Nov 30 731 put x1 at $0.41 at 11:52 CT on Milly's correction ('I think that you filled the wrong order') - he was right. Cost $79, proceeds $41; realized -$38.00 before ~$0.05 fees. The put was also at its -50% backstop (SPY closed the 11:50 bar at 733.82, through the 733.83 ceiling). Position closed. Order 6b0db7fe-de8b-4f2a-ac1d-af886fc55da1. Lesson L-023.",
+    "verdict": "Result: closed_exit (real_fill, feed robinhood_mcp).",
+    "refs": [
+      "outcome:2026-11-30-spy-731p-exit"
+    ]
+  },
+  {
+    "time": "2026-11-30",
+    "headline": "Bought AMZN Nov 30 257.5 put x1 at $0.79 (premium $79) at 12:59 CT on Milly's word ('we gotta take it'), his own read: AMZN rejected at 258 all day, fade target 256, kill a 5m close above 258.18 or premium -50%. Order 6b0dc78c-2620-4e0d-841c-cf5e8c9347ce.",
+    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
+    "refs": [
+      "outcome:2026-11-30-amzn-2575p-fill"
+    ]
+  },
+  {
+    "time": "2026-11-30",
     "headline": "BBVA EDGAR dossier refreshed",
     "verdict": "EDGAR dossier on file. Sector: Commercial Banks, NEC. Latest annual 20-F filed 2026-02-20; latest quarterly  filed .",
     "refs": [
@@ -1869,35 +1910,11 @@ var WIRE = [
     ]
   },
   {
-    "time": "2026-11-27",
-    "headline": "Bought SPY Nov 30 760 call x1 at $0.02 (premium $2, fees $0.04, $2.04 all-in) on Milly's direct order on Bobby's book (MCP account), out of the Dec 4 cheap-ticket hunt. Order 6b09c4b8-6bff-49fb-84e3-549efef5c3c4, filled 11:58 CT Nov 27. Position open into Monday Nov 30 expiry; exit rule not yet set (Milly to pick before Monday's open). SPY closed Nov 27 at $728.32 (Finnhub); strike needs +4.4% by Monday's close.",
-    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-    "refs": [
-      "outcome:2026-11-27-spy-760c-fill"
-    ]
-  },
-  {
-    "time": "2026-11-27",
-    "headline": "ANET Trigger A completed on its daily terms Fri Nov 27 (shortened session, 12:00 CT close): Finnhub open $170.13 printed inside the $168-$172 flush zone, day low $166.86 flushed through it, and the official close $174.73 closed back above the $170.40 reclaim line (day high $175.09; prior close $163.99, so price entered the zone from below at the open). The package stop is close-judged at $156 and never approached. No order was placed by this sync: Trigger A carries 'Milly's word still required' in levels-watch.json, and the real fill, when it lands in the ledger, gets its own real_fill outcome. Signal outcome for the brief slot only.",
-    "verdict": "Result: triggered (signal_only, feed finnhub).",
-    "refs": [
-      "outcome:2026-11-27-anet-slot"
-    ]
-  },
-  {
     "time": "2026-11-26",
     "headline": "Whole-market scan 2026-11-26: 462 passed",
     "verdict": "Universe 4,782 quoted; 462 passed (gem 125, deep 142, crash 195). Top of the screen: MSFT, AMZN, PANW, TXN, PEP, ABNB, EQIX, MNST.",
     "refs": [
       "scan:2026-11-26"
-    ]
-  },
-  {
-    "time": "2026-11-25",
-    "headline": "Bought NVDA Nov 25 135 put x1 at $0.45 (premium $45, fees $0.04) as leg 1 of Milly's owner-directed same-day hedge (disarm overridden for this trade only, L-020). Order 6b06f5de-f50e-424b-b6be-a7847d7074ba, filled 08:51 CT.",
-    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-    "refs": [
-      "outcome:2026-11-25-nvda-135p-fill"
     ]
   },
   {
@@ -1920,8 +1937,8 @@ var BRIEF_META = {
 /* === GRAPHMETA SYNC (generated; do not hand-edit) === */
 var GRAPHMETA = {
   "generated": "2026-11-30",
-  "nodes": 312,
-  "edges": 176,
+  "nodes": 317,
+  "edges": 181,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
@@ -3172,15 +3189,15 @@ var BOOK={ total:172.00, cash:163.41, equity:8.59, count:5, symbols:"ABBV, BAC, 
 var RECORD = {
   "as_of": "2026-11-30",
   "scoreboard": {
-    "exits": 8,
+    "exits": 11,
     "wins": 5,
-    "losses": 3,
-    "win_rate_pct": 62.5,
+    "losses": 6,
+    "win_rate_pct": 45.45,
     "wins_total_usd": 2.98,
-    "losses_total_usd": -122.2,
-    "net_realized_usd": -119.22,
-    "process_followed_record": "5 wins, 2 losses",
-    "process_skipped_record": "0 wins, 1 loss"
+    "losses_total_usd": -186.24,
+    "net_realized_usd": -183.26,
+    "process_followed_record": "5 wins, 3 losses",
+    "process_skipped_record": "0 wins, 3 losses"
   },
   "rows": [
     {
@@ -3278,6 +3295,42 @@ var RECORD = {
       "lesson": "L-020",
       "realized_pct": -100.0,
       "illustrative_at_1m_usd": -1000000
+    },
+    {
+      "date_closed": "2026-11-30",
+      "symbol": "SPY",
+      "instrument": "SPY Nov 30 2026 $731 put",
+      "exit_event": "Sold at $0.41 on Milly's correction after Bobby filled the wrong instrument (his named instrument was the SPY 732 call)",
+      "capital_committed": 79.0,
+      "realized_usd": -38.0,
+      "realized_pct": -48.1,
+      "illustrative_at_1m_usd": -481013,
+      "process_followed": false,
+      "lesson": "L-023"
+    },
+    {
+      "date_closed": "2026-11-30",
+      "symbol": "AMZN",
+      "instrument": "AMZN Nov 30 2026 $257.5 put",
+      "exit_event": "Sold at $0.55 on a misexecution - a voice fragment ('Trim') fired without read-back of Milly's question 'when do we trim'",
+      "capital_committed": 79.0,
+      "realized_usd": -24.0,
+      "realized_pct": -30.38,
+      "illustrative_at_1m_usd": -303797,
+      "process_followed": false,
+      "lesson": "L-024"
+    },
+    {
+      "date_closed": "2026-11-30",
+      "symbol": "SPY",
+      "instrument": "SPY Nov 30 2026 $760 call",
+      "exit_event": "Expired worthless at the Nov 30 close (SPY $732.92; strike $760 never threatened)",
+      "capital_committed": 2.04,
+      "realized_usd": -2.04,
+      "realized_pct": -100.0,
+      "illustrative_at_1m_usd": -1000000,
+      "process_followed": true,
+      "lesson": "L-022"
     }
   ],
   "lessons": [
@@ -3292,7 +3345,7 @@ var RECORD = {
         "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3306,7 +3359,7 @@ var RECORD = {
         "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3320,7 +3373,7 @@ var RECORD = {
         "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3334,7 +3387,7 @@ var RECORD = {
         "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3348,7 +3401,7 @@ var RECORD = {
         "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3362,7 +3415,7 @@ var RECORD = {
         "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3376,7 +3429,7 @@ var RECORD = {
         "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3390,7 +3443,7 @@ var RECORD = {
         "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3404,7 +3457,7 @@ var RECORD = {
         "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3418,7 +3471,7 @@ var RECORD = {
         "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3432,7 +3485,7 @@ var RECORD = {
         "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3446,7 +3499,7 @@ var RECORD = {
         "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3460,7 +3513,7 @@ var RECORD = {
         "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3474,7 +3527,7 @@ var RECORD = {
         "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3488,7 +3541,7 @@ var RECORD = {
         "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3502,7 +3555,7 @@ var RECORD = {
         "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3516,7 +3569,7 @@ var RECORD = {
         "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3530,7 +3583,7 @@ var RECORD = {
         "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3544,7 +3597,7 @@ var RECORD = {
         "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3558,7 +3611,7 @@ var RECORD = {
         "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3572,7 +3625,7 @@ var RECORD = {
         "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-11-27"
+        "last_checked": "2026-11-30"
       }
     },
     {
@@ -3582,7 +3635,40 @@ var RECORD = {
       "status": "in_force",
       "the_rule": "On same-day options, the exit ladder is written before entry and the first rung is a TRIM, not the target: (1) first level named in advance = first trim, in the +18-25% band on 0DTE; the moment the first trim fills, the stop on the rest ratchets to breakeven, so the runner is house money with a level-based stop. (2) Scale in at a level in pieces (Midas: thirds at POC/VWAP) rather than all at once on conviction; size follows the level holding. (3) The working stop is the underlying's level breaking; the premium percentage (-25% in their hands) is the outer backstop, not the trigger. (4) Strike selection for this style is in-the-money or the nearest strike under the price, so delta works from the first tick (Midas's stated method; the firm's AMZN 257.5C-over-260C pick the same morning ran on the same principle). (5) 0DTE premium is rented, not owned: every trade that paid today moved within minutes; everything that chopped bled to its stop. If no trim rung is reached, the thesis did not happen - do not hold and hope. (6) Application to this book: the standing options frame (-50% planned stop / +100% bank-the-double default) gains a rung in front of the double. Where size allows, bank a piece at the first level / +20-25% and ratchet the rest to breakeven. On a one-contract ticket there is no fraction to trim, so the trim becomes a ratchet: once +20% prints, the floor moves to breakeven and any decision to ride is made from safety, not from hope. (7) The system does not change after losses: after two stop-outs Midas ran the third trade the same size, the same way. No revenge sizing, no mood in the management. (8) THE CHOP CLAUSE, in Milly's words the same morning: 'If the market is choppy you have to trim and take what you can get.' In a choppy tape - levels rejecting both directions, no follow-through after the first move - the second and third rungs of the ladder usually never arrive, so the first trim is not just protection, it is the harvest: take what the market gives at the first level, and treat anything left as a breakeven-floored lottery ticket, never as the expectation. The tell that the tape is chop: both directions get stopped at their levels in the same session. Nov 30 was the textbook case - Midas's puts died waiting for a gap fill, his call runner died at breakeven after the trim, Ari's put runner stalled at breakeven; the only money actually banked all morning, by anyone, was trimmed money. (9) THE SOURCE'S OWN STAIRCASE, stated by Midas on the Nov 30 Zoom at 10:35 CT (row 82): up 20-40% -> out of HALF, quickly, as a habit, not a decision; at +40-60% -> out of 75% of contracts, leaving a quarter; the last runner rides to +100% behind trailing stops, its floor at breakeven once the first trim fills. His frame for why the staircase exists: discipline is the hardest part of trading and the technicals are the easiest; fear keeps you out of entries, greed keeps you out of trims. For this book the staircase compresses onto one contract as: +20% print = floor to breakeven (the 'half' is the risk, not the shares), and the contract itself is the runner to the double.",
       "what_happened": "Mon Nov 30, 2026, Honey Drip live Zoom watched in real time by the OpOne watch (source record rows 74, 77, 78/78a, 79; the same pattern in Friday's verified TSLA reel, row 73). Midas SPY 731C 0DTE: scaled in thirds at the 731.3 POC/VWAP level, avg fill 2.31, first trim at +18% at his pre-named first level 732.6 within six minutes, stop on the rest ratcheted to breakeven, runner stopped flat when SPY lost 731.3 - a trade that never really ran still paid. Ari SPY 729P 0DTE: light starter before his trigger, the pre-market-low break came, half trimmed at +20% inside five minutes, runner managed at breakeven. The contrast in the same session: Midas's two SPY put plays never reached a trim rung and both died at his -25% stop (he reported -$1,500 on the puts on audio). Friday's TSLA trade trimmed at +23% and +118% and exited +125%. Milly, watching the same session: 'We are learning something about trimming. And options. Today's zoom is a lesson that needs to go into your room.'",
-      "drift_watch": {}
+      "drift_watch": {
+        "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "L-023",
+      "date": "2026-11-30",
+      "title": "A named instrument stands: an ambiguous go never authorizes a different instrument",
+      "status": "in_force",
+      "the_rule": "The instrument Milly names stands until Milly names another. An ambiguous go ('we can do this', 'go ahead') authorizes only the exact instrument, strike, and side already named and staged - never a substitute construction, however close the thesis. If Bobby believes a different instrument is better, he surfaces it as a new decision and waits for a word that names it.",
+      "what_happened": "Mon Nov 30, 2026. Milly's only named instrument all morning was the SPY 732 call 0DTE (11:08 CT). At 11:34 CT Bobby filled a SPY 731 put of his own construction - built from Milly's chart observation about the 733 ceiling - on Milly's ambiguous 'We can do this', treating it as authorization for a different instrument than the one named. Milly corrected him at 11:52 ('I think that you filled the wrong order'); the put was closed at $0.41 for -$38.00 (it was also at its -50% backstop).",
+      "drift_watch": {
+        "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-11-30"
+      }
+    },
+    {
+      "id": "L-024",
+      "date": "2026-11-30",
+      "title": "On voice, no order fires on a fragment: read the instruction back first",
+      "status": "in_force",
+      "the_rule": "On voice, no order fires on a fragment. Any instruction that arrives as a fragment, a single word, or a garbled transcription is read back to Milly as a question first ('You are asking X - do it?') and fires only on his unmistakable full-order confirmation. A question about a trade is never an order to execute it.",
+      "what_happened": "Mon Nov 30, 2026, 13:28 CT. Milly asked a question - 'when do we trim' - about the AMZN 257.5 put bought at 12:59 on his own read. Voice transcription delivered the single word 'Trim' and Bobby sold the position at $0.55 (realized -$24.00) without reading the instruction back. The tape later confirmed the exit direction (13:25 candle had closed above the 258.18 kill), but the decision was Milly's to make and it was taken from him. Second fill of the day on something other than Milly's explicit order (see L-023).",
+      "drift_watch": {
+        "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-11-30"
+      }
     }
   ],
   "drift": {
@@ -3775,10 +3861,10 @@ var INDEX = {
       "source": "sync_book.py run 2026-11-27: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
     },
     {
-      "book_value": 168.8,
+      "book_value": 104.66,
       "date": "2026-11-30",
-      "index": 50.84,
-      "source": "sync_book.py run 2026-11-30: cash_verified $79.21 + open positions at fill $8.59 + options at cost $81.00"
+      "index": 31.52,
+      "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -4449,44 +4535,44 @@ var INSIGHTS = [
     "lesson": "Buys run on the program cadence (dca-program.md). Protection is judged on official closes, never intraday prints."
   },
   {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "tag": "SPY",
     "title": "SPY: filled open",
-    "body": "Bought SPY Nov 30 760 call x1 at $0.02 (premium $2, fees $0.04, $2.04 all-in) on Milly's direct order on Bobby's book (MCP account), out of the Dec 4 cheap-ticket hunt. Order 6b09c4b8-6bff-49fb-84e3-549efef5c3c4, filled 11:58 CT Nov 27. Position open into Monday Nov 30 expiry; exit rule not yet set (Milly to pick before Monday's open). SPY closed Nov 27 at $728.32 (Finnhub); strike needs +4.4% by Monday's close.",
-    "evidence": "Graph: outcome:2026-11-27-spy-760c-fill. Feed: robinhood_mcp.",
-    "lesson": "Recorded in the graph at the daily book sync. The governing lessons live on the Record tab."
+    "body": "Bought SPY Nov 30 731 put x1 at $0.79 (premium $79, fees $0) at 11:34 CT on Bobby's sixth-rejection construction. Order 6b0db393-9d46-4411-85ca-39eb8413605c. Milly's only named instrument was the SPY 732 call; this put was not it (see exit outcome and L-023).",
+    "evidence": "Graph: outcome:2026-11-30-spy-731p-fill. Feed: robinhood_mcp.",
+    "lesson": "Lesson L-022 \u2014 see the Record tab for the full entry."
   },
   {
-    "date": "2026-11-25",
-    "tag": "NVDA",
-    "title": "NVDA: filled open",
-    "body": "Bought NVDA Nov 25 135 put x1 at $0.45 (premium $45, fees $0.04) as leg 1 of Milly's owner-directed same-day hedge (disarm overridden for this trade only, L-020). Order 6b06f5de-f50e-424b-b6be-a7847d7074ba, filled 08:51 CT.",
-    "evidence": "Graph: outcome:2026-11-25-nvda-135p-fill. Feed: robinhood_mcp.",
-    "lesson": "Lesson L-020 \u2014 see the Record tab for the full entry."
+    "date": "2026-11-30",
+    "tag": "SPY",
+    "title": "SPY: closed exit",
+    "body": "Sold SPY Nov 30 731 put x1 at $0.41 at 11:52 CT on Milly's correction ('I think that you filled the wrong order') - he was right. Cost $79, proceeds $41; realized -$38.00 before ~$0.05 fees. The put was also at its -50% backstop (SPY closed the 11:50 bar at 733.82, through the 733.83 ceiling). Position closed. Order 6b0db7fe-de8b-4f2a-ac1d-af886fc55da1. Lesson L-023.",
+    "evidence": "Graph: outcome:2026-11-30-spy-731p-exit. Feed: robinhood_mcp.",
+    "lesson": "Lesson L-022 \u2014 see the Record tab for the full entry."
   },
   {
-    "date": "2026-11-25",
-    "tag": "NVDA",
-    "title": "NVDA: filled open",
-    "body": "Bought NVDA Nov 25 155 call x1 at $0.09 (premium $9, fees $0.04) as leg 2 of Milly's owner-directed same-day hedge (L-020). Order 6b06f5e1-a081-407f-8191-e1b3a6ffc366, filled 08:51 CT.",
-    "evidence": "Graph: outcome:2026-11-25-nvda-155c-fill. Feed: robinhood_mcp.",
-    "lesson": "Lesson L-020 \u2014 see the Record tab for the full entry."
+    "date": "2026-11-30",
+    "tag": "AMZN",
+    "title": "AMZN: filled open",
+    "body": "Bought AMZN Nov 30 257.5 put x1 at $0.79 (premium $79) at 12:59 CT on Milly's word ('we gotta take it'), his own read: AMZN rejected at 258 all day, fade target 256, kill a 5m close above 258.18 or premium -50%. Order 6b0dc78c-2620-4e0d-841c-cf5e8c9347ce.",
+    "evidence": "Graph: outcome:2026-11-30-amzn-2575p-fill. Feed: robinhood_mcp.",
+    "lesson": "Lesson L-024 \u2014 see the Record tab for the full entry."
   },
   {
-    "date": "2026-11-25",
-    "tag": "NVDA",
-    "title": "NVDA: closed exit",
-    "body": "Sold NVDA Nov 25 155 call x1 at $0.01 on Milly's word before expiry (order 6b0747f5-f852-47c0-96d4-29f689da565d, 14:41 CT) as NVDA stabilized ~$146 and never threatened the strike. Cost $9.04, proceeds $1.00 less $0.04 fees; realized -$8.08. Position closed.",
-    "evidence": "Graph: outcome:2026-11-25-nvda-155c-exit. Feed: robinhood_mcp.",
-    "lesson": "Lesson L-020 \u2014 see the Record tab for the full entry."
+    "date": "2026-11-30",
+    "tag": "AMZN",
+    "title": "AMZN: closed exit",
+    "body": "Sold AMZN Nov 30 257.5 put x1 at $0.55 at 13:28 CT - a MISEXECUTION: Milly asked 'when do we trim' and voice transcription delivered the fragment 'Trim'; Bobby sold without reading it back. Realized -$24.00 vs the $0.79 entry. Tape context: the 13:25 candle had closed 258.33 (first decisive close above the 258.18 kill), so the exit direction matched the tape, but the decision was Milly's and was taken from him. Position closed. Order 6b0dce3f-e3a2-4825-96e5-1a78bfc38aa9. Lesson L-024.",
+    "evidence": "Graph: outcome:2026-11-30-amzn-2575p-exit. Feed: robinhood_mcp.",
+    "lesson": "Lesson L-024 \u2014 see the Record tab for the full entry."
   },
   {
-    "date": "2026-11-25",
-    "tag": "NVDA",
-    "title": "NVDA: expired worthless",
-    "body": "NVDA Nov 25 135 put expired worthless: no bid at any price into the close and Finnhub NVDA closed $149.30 (day range $141.17-$150.37), never threatening the $135 strike. Cost $45.04, proceeds $0; realized -$45.04. Combined hedge net -$53.12 on $54.08 all-in, inside the $100 daily loss limit. Lesson L-020.",
-    "evidence": "Graph: outcome:2026-11-25-nvda-135p-expiry. Feed: finnhub.",
-    "lesson": "Lesson L-020 \u2014 see the Record tab for the full entry."
+    "date": "2026-11-30",
+    "tag": "SPY",
+    "title": "SPY: expired worthless",
+    "body": "SPY Nov 30 760 call expired worthless: Finnhub SPY closed Nov 30 at $732.92 (day high $735.74), never threatening the $760 strike. Cost $2.04 all-in, proceeds $0; realized -$2.04. Position closed by expiry.",
+    "evidence": "Graph: outcome:2026-11-30-spy-760c-expiry. Feed: finnhub.",
+    "lesson": "Lesson L-022 \u2014 see the Record tab for the full entry."
   }
 ];
 var OPENQ = [
