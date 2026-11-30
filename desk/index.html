@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-11-30T10:41:02-06:00" />
-<!-- desk-build v1.5 updated 2026-11-30T10:41:02-06:00 -->
+<meta name="desk-updated" content="2026-11-30T11:44:40-06:00" />
+<!-- desk-build v1.5 updated 2026-11-30T11:44:40-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 10:41 AM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 11:44 AM CT</span></p>
   </footer>
 </div>
 <script>
@@ -1635,7 +1635,7 @@ var COMPOUNDING = {
     }
   ]
 };
-var CASH_AS_OF = "2026-11-27T15:14:23-06:00";
+var CASH_AS_OF = "2026-11-30T11:35:00-06:00";
 /* === END POSITIONS SYNC === */
 /* Gold state. The GLD position closed Nov 9, 2026, so GLD is NOT a live
    position and never gets a position card with a per-share price. Gold
@@ -3635,8 +3635,8 @@ var RECORD = {
 var INDEX = {
   "inception": "2026-11-06",
   "base": 100.0,
-  "units": 2.338248,
-  "total_contributions": 238.11,
+  "units": 3.320342,
+  "total_contributions": 288.02,
   "points": [
     {
       "book_value": 78.11,
@@ -3741,10 +3741,10 @@ var INDEX = {
       "source": "sync_book.py run 2026-11-27: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
     },
     {
-      "book_value": 118.84,
+      "book_value": 168.8,
       "date": "2026-11-30",
-      "index": 50.82,
-      "source": "sync_book.py run 2026-11-30: cash_verified $108.25 + open positions at fill $8.59 + options at cost $2.00"
+      "index": 50.84,
+      "source": "sync_book.py run 2026-11-30: cash_verified $79.21 + open positions at fill $8.59 + options at cost $81.00"
     }
   ],
   "deposits": [
@@ -3773,6 +3773,14 @@ var INDEX = {
       "reversed": "2026-11-14",
       "source": "Instant Deposit Nov 11, 2026 (Robinhood email 18:15 UTC; settles Nov 18); pre-deposit book $172.00 = cash $163.41 + equity $8.59, live read 11:23 CT (ledger.json cash_verified)",
       "units_issued": 1.767274
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 49.91,
+      "pre_book_value": null,
+      "index_at_issue": 50.82,
+      "units_issued": 0.982094,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
