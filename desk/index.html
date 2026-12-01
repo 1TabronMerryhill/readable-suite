@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-11-30T15:14:53-06:00" />
-<!-- desk-build v1.5 updated 2026-11-30T15:14:53-06:00 -->
+<meta name="desk-updated" content="2026-12-01T08:01:04-06:00" />
+<!-- desk-build v1.5 updated 2026-12-01T08:01:04-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -823,9 +823,9 @@
     <div class="sec-head">
       <span class="sec-num">05</span>
       <h2 class="sec-title">The Brief</h2>
-      <p class="sec-note" id="briefDateLine">2026-11-30. The overall read first, then the day's slots in order. Refreshed with the daily book sync.</p>
+      <p class="sec-note" id="briefDateLine">2026-12-01. The overall read first, then the day's slots in order. Refreshed with the daily book sync.</p>
     </div>
-    <p class="brief-overall" id="briefOverall">OpOne connection loop 2026-11-30 (L-014 slot-hunt freshness write).</p>
+    <p class="brief-overall" id="briefOverall">OpOne Capital daily brief run, Tue Dec 1, 2026 06:00 CT. Sources: BRIEF.md; all trade packages on file; dca-program.md; levels-watch.json; candidates-2026-11-30.md; scan-2026-11-30-summary.txt BY SECTOR; sector-board-data.json; ledger.json; track-record.json; knowledge-graph/facts/outcomes.json; #opone-capital history (bot CLI read); fresh TA pull (Yahoo daily history) this morning; news/finance searches this morning (Reuters premarket, Finnhub quote snapshots).</p>
     <div class="slots" id="slotList"></div>
     <button class="tab-next" data-next="glance" type="button"><span class="nx">Next: Glance.</span> Start the loop at step 1.</button>
   </section>
@@ -839,7 +839,7 @@
     </div>
     <p class="tab-skill"><b>Graph trains the memory.</b></p>
     <div class="graph-stats">
-      <div class="gstat"><div class="v" id="gsNodes">317</div><div class="k">Nodes in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsNodes">318</div><div class="k">Nodes in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsEdges">181</div><div class="k">Edges in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsLive">0</div><div class="k">Live patterns. None has earned it yet</div></div>
       <div class="gstat"><div class="v" id="gsConn">16</div><div class="k">Connector candidates waiting</div></div>
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Nov 30, 2026, 3:14 PM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 1, 2026, 8:01 AM CT</span></p>
   </footer>
 </div>
 <script>
@@ -1846,6 +1846,30 @@ var CONDITIONALS = [
 /* === WIRE SYNC (generated; do not hand-edit) === */
 var WIRE = [
   {
+    "time": "2026-12-01",
+    "headline": "ANET EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Computer Communications Equipment. Latest annual 10-K filed 2026-02-17; latest quarterly 10-Q filed 2026-11-04.",
+    "refs": [
+      "dossier:ANET"
+    ]
+  },
+  {
+    "time": "2026-12-01",
+    "headline": "BP EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Petroleum Refining. Latest annual 20-F filed 2026-03-06; latest quarterly  filed .",
+    "refs": [
+      "dossier:BP"
+    ]
+  },
+  {
+    "time": "2026-12-01",
+    "headline": "BUD EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Malt Beverages. Latest annual 20-F filed 2026-03-03; latest quarterly  filed .",
+    "refs": [
+      "dossier:BUD"
+    ]
+  },
+  {
     "time": "2026-11-30",
     "headline": "Whole-market scan 2026-11-30: 1176 passed",
     "verdict": "Universe 11,841 quoted; 1,176 passed (gem 412, deep 400, crash 364). Top of the screen: MSFT, AMZN, META, TSLA, JPM, XOM, PLTR, CVX.",
@@ -1878,30 +1902,6 @@ var WIRE = [
     ]
   },
   {
-    "time": "2026-11-30",
-    "headline": "BBVA EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Commercial Banks, NEC. Latest annual 20-F filed 2026-02-20; latest quarterly  filed .",
-    "refs": [
-      "dossier:BBVA"
-    ]
-  },
-  {
-    "time": "2026-11-30",
-    "headline": "LMT EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Guided Missiles & Space Vehicles & Parts. Latest annual 10-K filed 2026-01-29; latest quarterly 10-Q filed 2026-10-22.",
-    "refs": [
-      "dossier:LMT"
-    ]
-  },
-  {
-    "time": "2026-11-30",
-    "headline": "LOW EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Retail-Lumber & Other Building Materials Dealers. Latest annual 10-K filed 2026-03-23; latest quarterly 10-Q filed 2026-11-25.",
-    "refs": [
-      "dossier:LOW"
-    ]
-  },
-  {
     "time": "2026-11-27",
     "headline": "Whole-market scan 2026-11-27: 1204 passed",
     "verdict": "Universe 11,846 quoted; 1,204 passed (gem 412, deep 404, crash 388). Top of the screen: MSFT, AMZN, JPM, XOM, CVX, MRK, GE, PANW.",
@@ -1928,16 +1928,47 @@ var WIRE = [
     ]
   }
 ];
-var SLOTS = [];
+var SLOTS = [
+  {
+    "slot": 1,
+    "symbol": "ANET \u2014 Trigger A tranche, longer-horizon package trade (NOT a day trade)",
+    "call": "long, fractional shares, Robinhood, PENDING its written retest condition; LIVE DECISION FOR THE OPEN",
+    "note": "long, fractional shares, Robinhood \u00b7 entry Trigger A completed Fri Nov 27 (flush $168-$172, close back above $170.40). Mon Nov 30 open $178.72 gapped above the $178 no-chase cap \u2014 no fill. Per the Nov 30 brief's written discipline: buy $31 at the next open after a retest CLOSE at or below $172, no chase above $178. \u00b7 target None \u00b7 stop daily close below $156.00 (close-judged). MSFT/META capex digestion or a named titan socket lost to Spectrum-X/Broadcom; guidance cut; non-GAAP gross margin guided below 62%; weekly close below $156"
+  },
+  {
+    "slot": 2,
+    "symbol": "INDEXPUT \u2014 SPY/QQQ index-short puts, standing day-trade package",
+    "call": "long put, one contract, SPY or QQQ (never both the same day), STOOD DOWN today by the package's own mechanical test (sequence leg fails on Mon Nov 30 closes); NOT a takeable slot; written levels stale under the refresh rule, re-basing owed",
+    "note": "long put, one contract, SPY or QQQ (never both the same day) \u00b7 entry Only on a testable morning (all five package conditions) plus a written trigger: failed reclaim or breakdown on 30-minute closes, per levels to be re-based \u00b7 target None \u00b7 stop premium mark at or below 50% of entry premium. 30-minute close back above the zone top (failed-reclaim trade) or back above the broken level (breakdown trade)"
+  },
+  {
+    "slot": 3,
+    "symbol": "DCA CORE \u2014 GOOGL, ABBV, BAC, CVX, SPY (program sleeve; NOT day-trade slots)",
+    "call": "long, fractional shares, weekly cadence, Robinhood, Cadence per dca-program.md standing instruction. NO BUY TIME at Mon Nov 30 closes: GOOGL flag OFF (check 3 fails, close $295.16 above the $292.80 passing price); BAC partial (check 3, 18.9% below ~$60 worth, passing price $48.00); ABBV and CVX fail. All five names: HOLD.",
+    "note": "long, fractional shares, weekly cadence, Robinhood \u00b7 entry Standing weekly cycle (week-1 fills Nov 11: GOOGL $2.15, ABBV $2.15, BAC $2.15, CVX $1.07, SPY $1.07). No buy-time double active for the next cycle. \u00b7 target None \u00b7 stop Program protections, close-judged: rotation exit on two consecutive closes 25% under program cost (GOOGL $220.19, BAC $38.03); disaster exit on one close 40% under cost (GOOGL $176.15, BAC $30.43). Any name's package belief-breaker trips: that name's buys stop, it exits per the program, flow converts to SPY"
+  },
+  {
+    "slot": 4,
+    "symbol": "NVDA \u2014 long package DISARMED (Nov 24 re-underwrite: STAY DISARMED)",
+    "call": "none today, PIPELINE ONLY \u2014 not a slot. Nothing held, nothing armed. Re-arming is Milly's call; the Nov 17 DSO kill is unanswered. Price $152.55 above the rebuilt $150.00 early-entry rung does not re-arm the package.",
+    "note": "none today \u00b7 entry none \u2014 no rung arms while the package is disarmed \u00b7 target None \u00b7 stop none (no position). Package stand-down governs; original-package kills on file (DSO fired Nov 17). Huang House interview Dec 1 (closed door), Senate Banking testimony Dec 3 \u2014 live event window; check 2 cannot pass inside it."
+  },
+  {
+    "slot": 5,
+    "symbol": "BE \u2014 swing package (Nov 27: NO SLOT verdict; swing rung written, not armed)",
+    "call": "none today, PIPELINE ONLY \u2014 not a slot. Swing trigger (daily close above $167.84) PRINTED Mon Nov 30 (close $192.42, +18.03%); target 1 ($185) printed the same day; premarket Dec 1 ~$201 at target 2 ($201.93). Slot coherence fails (T1 behind any available entry) and four prices are incomplete (disaster, load_the_boat pending) \u2014 no slot, no chase. Arming takes Milly's word.",
+    "note": "none today \u00b7 entry Written live levels: early entry $127 (starter size only, not printed); swing trigger $167.84 (printed Mon Nov 30) \u00b7 target None \u00b7 stop written swing terms: daily close back below $160.57. Package Section 10 thesis kills govern the name's standing; a close below $137.00 ends the bounce structure. None fired."
+  }
+];
 var BRIEF_META = {
-  "date": "2026-11-30",
-  "overall": "OpOne connection loop 2026-11-30 (L-014 slot-hunt freshness write)."
+  "date": "2026-12-01",
+  "overall": "OpOne Capital daily brief run, Tue Dec 1, 2026 06:00 CT. Sources: BRIEF.md; all trade packages on file; dca-program.md; levels-watch.json; candidates-2026-11-30.md; scan-2026-11-30-summary.txt BY SECTOR; sector-board-data.json; ledger.json; track-record.json; knowledge-graph/facts/outcomes.json; #opone-capital history (bot CLI read); fresh TA pull (Yahoo daily history) this morning; news/finance searches this morning (Reuters premarket, Finnhub quote snapshots)."
 };
 /* === END WIRE SYNC === */
 /* === GRAPHMETA SYNC (generated; do not hand-edit) === */
 var GRAPHMETA = {
-  "generated": "2026-11-30",
-  "nodes": 317,
+  "generated": "2026-12-01",
+  "nodes": 318,
   "edges": 181,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -3187,7 +3218,7 @@ var BOOK={ total:172.00, cash:163.41, equity:8.59, count:5, symbols:"ABBV, BAC, 
   attention:"Book synced from the ledger by sync_book.py. Nothing else needs you.", cashAsOf:"" };
 /* === RECORD SYNC (generated; do not hand-edit) === */
 var RECORD = {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "scoreboard": {
     "exits": 11,
     "wins": 5,
@@ -3669,6 +3700,20 @@ var RECORD = {
         "status": "holding",
         "last_checked": "2026-11-30"
       }
+    },
+    {
+      "id": "L-025",
+      "date": "2026-12-01",
+      "title": "The confirmation system: nothing fires without Milly's explicit yes",
+      "status": "in_force",
+      "the_rule": "THE CONFIRMATION SYSTEM, five points, all binding: (1) Nothing trades on an inference \u2014 analysis is free, a fill needs an explicit confirmed instruction. (2) Voice read-back \u2014 any trade-shaped words are read back verbatim as a question ('You said sell the Amazon put \u2014 is that an order?') and nothing fires until he says yes. (3) Questions are never orders \u2014 anything that could be asking when/whether is treated as asking. (4) Only Milly's voice is Milly \u2014 background voices are ignored, and flagged to him if trade-shaped. (5) The named instrument stands until he names a change.",
+      "what_happened": "Mon Nov 30, 2026. Two fills on unconfirmed direction cost $62 realized: a SPY 731 put filled on an ambiguous 'We can do this' when the only named instrument was the SPY 732 call (L-023), and an AMZN 257.5 put sold on the voice fragment 'Trim' when Milly had asked a question, 'when do we trim' (L-024). Milly: 'We need a better system of doing this.' Bobby proposed five points Nov 30 13:44 CT. Milly adopted them as written Dec 1, 2026 ('I like that so continue to move forward'), with his correction carried in: the problem is not turning his words into a trade, it is executing a trade without his word.",
+      "drift_watch": {
+        "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
     }
   ],
   "drift": {
@@ -3865,6 +3910,12 @@ var INDEX = {
       "date": "2026-11-30",
       "index": 31.52,
       "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-01",
+      "book_value": 104.66,
+      "index": 31.52,
+      "source": "sync_book.py run 2026-12-01: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -4519,11 +4570,11 @@ var INSIGHTS = [
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "tag": "Dossiers",
-    "title": "117 EDGAR dossiers on file; 10 refreshed 2026-11-30",
-    "body": "Newest dossiers: BBVA, LMT, LOW, MDT, META, MFG, PH, PLD, PLTR, TSLA. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-11-30.",
+    "title": "118 EDGAR dossiers on file; 10 refreshed 2026-12-01",
+    "body": "Newest dossiers: ANET, BP, BUD, CNQ, CRWD, ENB, EQNR, GSK, IBKR, PSX. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-01.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
   },
   {
