@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T08:01:04.823716-06:00",
+ "generated": "2026-12-01T10:41:03.736238-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
    "total": 104.66,
-   "cash": 96.07,
+   "cash": 27.07,
    "equity": 8.59,
-   "options_at_cost": 0,
-   "positions": 5
+   "options_at_cost": 69.0,
+   "positions": 6
   },
   "paper": {
    "total": 23.44,
@@ -94,7 +94,21 @@
    "filled_at": ""
   }
  ],
- "options": [],
+ "options": [
+  {
+   "symbol": "SPY",
+   "instrument": "SPY 2026-12-01 $736 put",
+   "bucket": "leaps_options",
+   "qty": 1,
+   "premium": 0.69,
+   "at_cost": 69.0,
+   "stop": 0.34,
+   "target": 1.38,
+   "kill": "see trade record",
+   "order_id": "6b0ef849-f344-4a99-8049-0cf0a2137534",
+   "filled_at": "2026-12-01"
+  }
+ ],
  "closed": [
   {
    "symbol": "SPY",
@@ -872,7 +886,7 @@
    }
   ]
  },
- "cash_as_of": "2026-11-30T15:15:00-06:00",
+ "cash_as_of": "2026-12-01T10:40:00-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
   "as_of": "2026-12-01",
@@ -1567,8 +1581,8 @@
     "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
    },
    {
-    "date": "2026-12-01",
     "book_value": 104.66,
+    "date": "2026-12-01",
     "index": 31.52,
     "source": "sync_book.py run 2026-12-01: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
    }
