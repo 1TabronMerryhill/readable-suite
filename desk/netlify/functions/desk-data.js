@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 96.07,
-  "cash_as_of": "2026-11-30T15:15:00-06:00",
+  "cash": 27.07,
+  "cash_as_of": "2026-12-01T10:40:00-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -93,7 +93,21 @@ const BOOK = {
       "filled_at": ""
     }
   ],
-  "options": [],
+  "options": [
+    {
+      "symbol": "SPY",
+      "instrument": "SPY 2026-12-01 $736 put",
+      "bucket": "leaps_options",
+      "qty": 1,
+      "premium": 0.69,
+      "at_cost": 69.0,
+      "stop": 0.34,
+      "target": 1.38,
+      "kill": "see trade record",
+      "order_id": "6b0ef849-f344-4a99-8049-0cf0a2137534",
+      "filled_at": "2026-12-01"
+    }
+  ],
   "closed": [
     {
       "symbol": "SPY",
