@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T10:41:03.736238-06:00",
+ "generated": "2026-12-01T10:51:35.191572-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
-   "total": 104.66,
-   "cash": 27.07,
+   "total": 74.66,
+   "cash": 66.07,
    "equity": 8.59,
-   "options_at_cost": 69.0,
-   "positions": 6
+   "options_at_cost": 0,
+   "positions": 5
   },
   "paper": {
    "total": 23.44,
@@ -94,22 +94,25 @@
    "filled_at": ""
   }
  ],
- "options": [
+ "options": [],
+ "closed": [
   {
    "symbol": "SPY",
    "instrument": "SPY 2026-12-01 $736 put",
-   "bucket": "leaps_options",
    "qty": 1,
-   "premium": 0.69,
-   "at_cost": 69.0,
-   "stop": 0.34,
-   "target": 1.38,
-   "kill": "see trade record",
-   "order_id": "6b0ef849-f344-4a99-8049-0cf0a2137534",
-   "filled_at": "2026-12-01"
-  }
- ],
- "closed": [
+   "entry_date": "2026-12-01",
+   "entry_price": 0.69,
+   "exit_date": "2026-12-01",
+   "exit_price": 0.39,
+   "capital_committed": 69.0,
+   "realized_usd": -30.0,
+   "realized_pct": -43.48,
+   "exit_event": "STOP EXIT per the pre-worded frame Milly approved with his entry word (L-011: a pre-worded exit is an order). The 10:45 CT 5m candle closed 738.86, back above 738 - the written stop. Bobby sold the same minute at the $0.39 bid (limit), filled $39. Entry $0.69 (execution 26), exit $0.39, realized -$30. Trim rung check: the only verified above-rung quote ($0.89 bid / $0.90 ask) was at 10:38 CT, BEFORE the 10:39 fill existed, so it was never available to the position; no post-fill quote pulled reached the $0.83 rung before the stop printed (position lived 11 minutes). Monitoring lesson: a one-contract 0DTE position needs continuous mark watching, not 5-minute checks, for the rung to be catchable. Thesis read: the bounce did NOT complete down; buyers reclaimed the box again, same as the 10:25 reclaim. Cash after exit $66.07 derived, re-verify at 15:15 sync.",
+   "lesson": "",
+   "process_followed": null,
+   "entry_order_id": "6b0ef849-f344-4a99-8049-0cf0a2137534",
+   "exit_order_id": "6b0efad9-b26b-4bc3-932a-a5f21bbe18c0"
+  },
   {
    "symbol": "SPY",
    "instrument": "SPY Nov 30 2026 $760 call",
@@ -886,7 +889,7 @@
    }
   ]
  },
- "cash_as_of": "2026-12-01T10:40:00-06:00",
+ "cash_as_of": "2026-12-01T10:51:00-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
   "as_of": "2026-12-01",
