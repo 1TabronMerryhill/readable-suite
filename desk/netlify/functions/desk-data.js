@@ -889,7 +889,7 @@ const BOOK = {
 
 // === RECORD SYNC (generated; do not hand-edit) ===
 const RECORD = {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "scoreboard": {
     "exits": 11,
     "wins": 5,
@@ -1371,6 +1371,20 @@ const RECORD = {
         "status": "holding",
         "last_checked": "2026-11-30"
       }
+    },
+    {
+      "id": "L-025",
+      "date": "2026-12-01",
+      "title": "The confirmation system: nothing fires without Milly's explicit yes",
+      "status": "in_force",
+      "the_rule": "THE CONFIRMATION SYSTEM, five points, all binding: (1) Nothing trades on an inference \u2014 analysis is free, a fill needs an explicit confirmed instruction. (2) Voice read-back \u2014 any trade-shaped words are read back verbatim as a question ('You said sell the Amazon put \u2014 is that an order?') and nothing fires until he says yes. (3) Questions are never orders \u2014 anything that could be asking when/whether is treated as asking. (4) Only Milly's voice is Milly \u2014 background voices are ignored, and flagged to him if trade-shaped. (5) The named instrument stands until he names a change.",
+      "what_happened": "Mon Nov 30, 2026. Two fills on unconfirmed direction cost $62 realized: a SPY 731 put filled on an ambiguous 'We can do this' when the only named instrument was the SPY 732 call (L-023), and an AMZN 257.5 put sold on the voice fragment 'Trim' when Milly had asked a question, 'when do we trim' (L-024). Milly: 'We need a better system of doing this.' Bobby proposed five points Nov 30 13:44 CT. Milly adopted them as written Dec 1, 2026 ('I like that so continue to move forward'), with his correction carried in: the problem is not turning his words into a trade, it is executing a trade without his word.",
+      "drift_watch": {
+        "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
     }
   ],
   "drift": {
@@ -1568,6 +1582,12 @@ const INDEX = {
       "date": "2026-11-30",
       "index": 31.52,
       "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-01",
+      "book_value": 104.66,
+      "index": 31.52,
+      "source": "sync_book.py run 2026-12-01: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
