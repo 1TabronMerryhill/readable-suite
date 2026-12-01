@@ -1584,8 +1584,8 @@ const INDEX = {
       "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
     },
     {
-      "date": "2026-12-01",
       "book_value": 104.66,
+      "date": "2026-12-01",
       "index": 31.52,
       "source": "sync_book.py run 2026-12-01: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
     }
