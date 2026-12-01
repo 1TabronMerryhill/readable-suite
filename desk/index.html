@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-12-01T10:51:35-06:00" />
-<!-- desk-build v1.5 updated 2026-12-01T10:51:35-06:00 -->
+<meta name="desk-updated" content="2026-12-01T15:14:07-06:00" />
+<!-- desk-build v1.5 updated 2026-12-01T15:14:07-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -839,8 +839,8 @@
     </div>
     <p class="tab-skill"><b>Graph trains the memory.</b></p>
     <div class="graph-stats">
-      <div class="gstat"><div class="v" id="gsNodes">318</div><div class="k">Nodes in the full graph</div></div>
-      <div class="gstat"><div class="v" id="gsEdges">181</div><div class="k">Edges in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsNodes">320</div><div class="k">Nodes in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsEdges">183</div><div class="k">Edges in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsLive">0</div><div class="k">Live patterns. None has earned it yet</div></div>
       <div class="gstat"><div class="v" id="gsConn">16</div><div class="k">Connector candidates waiting</div></div>
     </div>
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 1, 2026, 10:51 AM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 1, 2026, 3:14 PM CT</span></p>
   </footer>
 </div>
 <script>
@@ -1635,7 +1635,7 @@ var COMPOUNDING = {
     }
   ]
 };
-var CASH_AS_OF = "2026-12-01T10:51:00-06:00";
+var CASH_AS_OF = "2026-12-01T15:14:07-06:00";
 /* === END POSITIONS SYNC === */
 /* Gold state. The GLD position closed Nov 9, 2026, so GLD is NOT a live
    position and never gets a position card with a per-share price. Gold
@@ -1864,6 +1864,22 @@ var CONDITIONALS = [
 var WIRE = [
   {
     "time": "2026-12-01",
+    "headline": "Bought SPY Dec 1 736 put x1 at $0.69 (premium $69) at 10:39 CT under the full L-025 confirmation sequence on Milly's word (his read: 738 ceiling tested repeatedly, bounce completing down toward 736/735; read-back given, 'The put is live' not treated as a yes, fresh quote and direct question, his 'Yes' at 10:39). Frame written before entry: stop a completed 5m close back above 738, trim rung +20% ($0.83) ratchets the floor to breakeven, targets 735 then the 733.44 session low, kill a completed close above 739.61, flat by 2:45 PM CT. Order 6b0ef849-f344-4a99-8049-0cf0a2137534.",
+    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
+    "refs": [
+      "outcome:2026-12-01-spy-736p-fill"
+    ]
+  },
+  {
+    "time": "2026-12-01",
+    "headline": "Sold SPY Dec 1 736 put x1 at $0.39 at 10:50 CT on the pre-worded stop: the 10:45 CT 5m candle closed 738.86, back above 738. Cost $69, proceeds $39; realized -$30.00. The +20% trim rung never printed post-fill (the $0.89 bid / $0.90 ask at 10:38 CT predated the 10:39 fill). Milly disputed the exit the same morning - a one-level stop on a choppy box was too tight - and L-026 was written from it: on Milly-directed options, exits are decided in the moment and Bobby is the stop. Position closed. Order 6b0efad9-b26b-4bc3-932a-a5f21bbe18c0.",
+    "verdict": "Result: closed_stop (real_fill, feed robinhood_mcp).",
+    "refs": [
+      "outcome:2026-12-01-spy-736p-exit"
+    ]
+  },
+  {
+    "time": "2026-12-01",
     "headline": "ANET EDGAR dossier refreshed",
     "verdict": "EDGAR dossier on file. Sector: Computer Communications Equipment. Latest annual 10-K filed 2026-02-17; latest quarterly 10-Q filed 2026-11-04.",
     "refs": [
@@ -1900,22 +1916,6 @@ var WIRE = [
     "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
     "refs": [
       "outcome:2026-11-30-spy-731p-fill"
-    ]
-  },
-  {
-    "time": "2026-11-30",
-    "headline": "Sold SPY Nov 30 731 put x1 at $0.41 at 11:52 CT on Milly's correction ('I think that you filled the wrong order') - he was right. Cost $79, proceeds $41; realized -$38.00 before ~$0.05 fees. The put was also at its -50% backstop (SPY closed the 11:50 bar at 733.82, through the 733.83 ceiling). Position closed. Order 6b0db7fe-de8b-4f2a-ac1d-af886fc55da1. Lesson L-023.",
-    "verdict": "Result: closed_exit (real_fill, feed robinhood_mcp).",
-    "refs": [
-      "outcome:2026-11-30-spy-731p-exit"
-    ]
-  },
-  {
-    "time": "2026-11-30",
-    "headline": "Bought AMZN Nov 30 257.5 put x1 at $0.79 (premium $79) at 12:59 CT on Milly's word ('we gotta take it'), his own read: AMZN rejected at 258 all day, fade target 256, kill a 5m close above 258.18 or premium -50%. Order 6b0dc78c-2620-4e0d-841c-cf5e8c9347ce.",
-    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-    "refs": [
-      "outcome:2026-11-30-amzn-2575p-fill"
     ]
   },
   {
@@ -1985,8 +1985,8 @@ var BRIEF_META = {
 /* === GRAPHMETA SYNC (generated; do not hand-edit) === */
 var GRAPHMETA = {
   "generated": "2026-12-01",
-  "nodes": 318,
-  "edges": 181,
+  "nodes": 320,
+  "edges": 183,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
@@ -3731,6 +3731,118 @@ var RECORD = {
         "status": "holding",
         "last_checked": "2026-12-01"
       }
+    },
+    {
+      "id": "L-026",
+      "date": "2026-12-01",
+      "title": "Exits are decided in the moment: Bobby is the stop, not a level alone",
+      "status": "in_force",
+      "the_rule": "On Milly-directed same-day options, no exit fires on a level alone. The frame is still written before entry (L-022 trim ladder, targets, kill), but its levels are ALERT triggers, not auto-executions: the moment a frame level prints, Bobby alerts Milly with the exit recommendation and the ask in the same message (L-005) and executes only on Milly's word in that moment. Widen the room: a stop set one level away from a choppy box is too tight for the space; the frame's stop sits further out or is replaced by Milly's in-the-moment call, and the trade is given the day to perform. AMENDS L-011: its auto-execution reading no longer applies to Milly-directed options exits; it stands for pre-worded equity legs (the MU $780 case) unless Milly says otherwise. L-022's trim ladder stays the guide for what to take when he decides; L-025 still governs entries. Not yet tested on a live position.",
+      "what_happened": "Tue Dec 1, 2026. The SPY 736 put (execution 26, entry $0.69 on Milly's read) was sold at 10:50 CT for $0.39 (realized -$30) on the pre-worded frame: a completed 5-minute close back above 738. Milly disputed the exit on the call: the day was not over, the trade had not been given a chance to perform, and the stop 'doesn't even make sense' to him. SPY then fell back to 737.28 and below through the late morning, and he named the cause himself: 'I think I have to have a bigger risk tolerance for this space... the risk tolerance is not grand enough... I think we gotta widen the room a little bit.' His decision, in his words: 'you can be the stop. Instead of letting Robinhood do it, we can decide to stop out ourself or trim ourselves because we can decide in the instant... let's ride this one out.' He agreed to the framing that he decides the exit in the moment and there is no automatic stop. He also noted the late-morning tape had thinned: the earlier moves hit their marks on great volume, the volume then shifted and there was not much. He chose to wait until tomorrow for a better setup; nothing was re-entered, book flat, cash $66.07.",
+      "drift_watch": {
+        "watching_for": "Any Milly-directed options exit executed on a level print without Milly's word in that moment, or any frame written with a one-level-away stop on a choppy box without the widen-the-room call made explicit.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-027",
+      "date": "2026-12-01",
+      "title": "Trim early, sell the majority when volume dies",
+      "status": "in_force",
+      "the_rule": "On a 0DTE, the trade is the trims, not the hold. First trims land inside minutes; when volume dies, the majority goes. Waiting for the home run on a dying move gives the premium back. Live form of L-022 clauses (8) and (9).",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session. Midas, SPY 735C 0DTE @ 1.74 (ENTRY 09:22), stop at the 734 LEVEL not a % stop, target ~735.3. Trims +8% and +15% by 09:25. 09:31: sell majority, volume dying, fine to fully sell at 32%. Clean win, fully text-scorable.",
+      "drift_watch": {
+        "watching_for": "A 0DTE position held past dying volume with no majority sale, or a first trim waited on past the +20-40% band.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-028",
+      "date": "2026-12-01",
+      "title": "Runners ride to the named target on a breakeven stop; exit when it prints",
+      "status": "in_force",
+      "the_rule": "The runner has a job (the named target) and a floor (breakeven after the first trims). It is not sold on a wobble and not held past the target; exit is the target printing. The paper cut is the follower\u2019s control, not the caller\u2019s conviction: never score the caller on the follower\u2019s cut. A target that never prints leaves an open position, not a win.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session. Ari, TSLA 427.5C, avg 2.23. Trims +13% (08:58), +12% (09:18), +25% (09:20). 09:34 runners to break-even stop. 10:05 holding last runners, going for the 100% play. 10:34 out of remaining contracts, 100% on TSLA. Same trade: 09:06 Ari offered an optional paper-cut exit at -17%; 09:13 personally holding. Midas SPY 739s target 739.85 never printed (session high 739.61); runners left open, no closing post.",
+      "drift_watch": {
+        "watching_for": "A runner sold before its named target on a wobble, held past its printed target, or a paper-cut offer read as the caller losing conviction.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-029",
+      "date": "2026-12-01",
+      "title": "The level is the stop, not the percent",
+      "status": "in_force",
+      "the_rule": "The working stop is the underlying's level breaking. The premium percent (-25% in their hands) is only the outer backstop. A position is out when the level breaks, not when a percent prints. This is the callers' own-words confirmation of L-022 clause 3.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari on TSLA (00:48:06): 'It is not about the percent down, folks. It is about the level that did not break.' Midas on the SPY 735C (00:51:51): 'I am not even doing a percentage. Stop. I am using a level for this. The level is 734. 734 is my stop on it. My average is 174.' Both callers, same session, same doctrine in their own words.",
+      "drift_watch": {
+        "watching_for": "A stop fired on a percent while the level held, or a level break ignored because the percent had not printed.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-030",
+      "date": "2026-12-01",
+      "title": "A wick above resistance is a watch, not an entry",
+      "status": "in_force",
+      "the_rule": "A wick above a level is buyers trying, not buyers through. The entry waits for the candle close above the level with volume. Do not enter on the wick.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari on TSLA (00:07:33-00:07:51): a wick above resistance 'gives me a resistance point. If it wicks above resistance, that means the buyers are trying to get above resistance. But they have yet to get above resistance.' Entry waited for the close above the level: TSLA above 420, a 5-minute candle closure above it (00:21:04).",
+      "drift_watch": {
+        "watching_for": "An entry taken on a wick that never closed above the level.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-031",
+      "date": "2026-12-01",
+      "title": "Never full size on the first entry; trim means out of half",
+      "status": "in_force",
+      "the_rule": "First entry is never full size \u2014 scale in at levels. A trim is not taking profit; a trim is getting out of HALF (or more) at the level. The remaining half rides to the target.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari (00:14:29): 'Always, never, never go full size, first entry.' (00:49:00): 'Trim do not mean take profit. You should be out of half up here.' (00:50:58): 'I am out of more than half, though, folks.' TSLA first entry half size at avg 2.54, add later, avg 2.23; trims banked the move.",
+      "drift_watch": {
+        "watching_for": "A first entry taken full size, or a trim so small it leaves the position effectively untrimmed.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-032",
+      "date": "2026-12-01",
+      "title": "No breakdown without volume",
+      "status": "in_force",
+      "the_rule": "A breakdown with no volume behind it is not a breakdown to trade \u2014 it is a sweep that can reverse off the next level (200MA on the 5-minute in this session's case). Volume confirms the break; without it, stay out.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Midas (00:44:28-00:44:35): 'Damn, no volume on that, though... Yeah, I am not taking no more breakdowns without volume. That is it.' Ari (00:57:03): SPY 'broke down with low volume, then hit the 200MA on the 5 minute, and bounced.' The low-volume SPY breakdown reversed off the 200MA.",
+      "drift_watch": {
+        "watching_for": "A breakdown traded with no volume confirmation.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-033",
+      "date": "2026-12-01",
+      "title": "SPY is the gauge; strength against a falling SPY is the signal",
+      "status": "in_force",
+      "the_rule": "Read every name against SPY. A name that holds (or rises) while SPY falls is showing relative strength \u2014 that is the long worth taking. A name that falls with SPY is just the market. Nothing is guaranteed; chop still rules.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari (00:45:16-00:45:54): 'We use SPY to gauge what other stocks are doing. So, if SPY is generally going down, that means, for the most part, other stocks should go down... But when you see a stock being strong, when SPY goes down, that is kind of an indicator that it is strong.' TSLA held up while SPY washed, and ran to +100% on the day.",
+      "drift_watch": {
+        "watching_for": "A long taken on a name that is only rising with SPY, or a strong name sold because SPY dipped.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
     }
   ],
   "drift": {
@@ -4603,6 +4715,22 @@ var INSIGHTS = [
     "lesson": "Buys run on the program cadence (dca-program.md). Protection is judged on official closes, never intraday prints."
   },
   {
+    "date": "2026-12-01",
+    "tag": "SPY",
+    "title": "SPY: filled open",
+    "body": "Bought SPY Dec 1 736 put x1 at $0.69 (premium $69) at 10:39 CT under the full L-025 confirmation sequence on Milly's word (his read: 738 ceiling tested repeatedly, bounce completing down toward 736/735; read-back given, 'The put is live' not treated as a yes, fresh quote and direct question, his 'Yes' at 10:39). Frame written before entry: stop a completed 5m close back above 738, trim rung +20% ($0.83) ratchets the floor to breakeven, targets 735 then the 733.44 session low, kill a completed close above 739.61, flat by 2:45 PM CT. Order 6b0ef849-f344-4a99-8049-0cf0a2137534.",
+    "evidence": "Graph: outcome:2026-12-01-spy-736p-fill. Feed: robinhood_mcp.",
+    "lesson": "Recorded in the graph at the daily book sync. The governing lessons live on the Record tab."
+  },
+  {
+    "date": "2026-12-01",
+    "tag": "SPY",
+    "title": "SPY: closed stop",
+    "body": "Sold SPY Dec 1 736 put x1 at $0.39 at 10:50 CT on the pre-worded stop: the 10:45 CT 5m candle closed 738.86, back above 738. Cost $69, proceeds $39; realized -$30.00. The +20% trim rung never printed post-fill (the $0.89 bid / $0.90 ask at 10:38 CT predated the 10:39 fill). Milly disputed the exit the same morning - a one-level stop on a choppy box was too tight - and L-026 was written from it: on Milly-directed options, exits are decided in the moment and Bobby is the stop. Position closed. Order 6b0efad9-b26b-4bc3-932a-a5f21bbe18c0.",
+    "evidence": "Graph: outcome:2026-12-01-spy-736p-exit. Feed: robinhood_mcp.",
+    "lesson": "Recorded in the graph at the daily book sync. The governing lessons live on the Record tab."
+  },
+  {
     "date": "2026-11-30",
     "tag": "SPY",
     "title": "SPY: filled open",
@@ -4625,22 +4753,6 @@ var INSIGHTS = [
     "body": "Bought AMZN Nov 30 257.5 put x1 at $0.79 (premium $79) at 12:59 CT on Milly's word ('we gotta take it'), his own read: AMZN rejected at 258 all day, fade target 256, kill a 5m close above 258.18 or premium -50%. Order 6b0dc78c-2620-4e0d-841c-cf5e8c9347ce.",
     "evidence": "Graph: outcome:2026-11-30-amzn-2575p-fill. Feed: robinhood_mcp.",
     "lesson": "Lesson L-024 \u2014 see the Record tab for the full entry."
-  },
-  {
-    "date": "2026-11-30",
-    "tag": "AMZN",
-    "title": "AMZN: closed exit",
-    "body": "Sold AMZN Nov 30 257.5 put x1 at $0.55 at 13:28 CT - a MISEXECUTION: Milly asked 'when do we trim' and voice transcription delivered the fragment 'Trim'; Bobby sold without reading it back. Realized -$24.00 vs the $0.79 entry. Tape context: the 13:25 candle had closed 258.33 (first decisive close above the 258.18 kill), so the exit direction matched the tape, but the decision was Milly's and was taken from him. Position closed. Order 6b0dce3f-e3a2-4825-96e5-1a78bfc38aa9. Lesson L-024.",
-    "evidence": "Graph: outcome:2026-11-30-amzn-2575p-exit. Feed: robinhood_mcp.",
-    "lesson": "Lesson L-024 \u2014 see the Record tab for the full entry."
-  },
-  {
-    "date": "2026-11-30",
-    "tag": "SPY",
-    "title": "SPY: expired worthless",
-    "body": "SPY Nov 30 760 call expired worthless: Finnhub SPY closed Nov 30 at $732.92 (day high $735.74), never threatening the $760 strike. Cost $2.04 all-in, proceeds $0; realized -$2.04. Position closed by expiry.",
-    "evidence": "Graph: outcome:2026-11-30-spy-760c-expiry. Feed: finnhub.",
-    "lesson": "Lesson L-022 \u2014 see the Record tab for the full entry."
   }
 ];
 var OPENQ = [
