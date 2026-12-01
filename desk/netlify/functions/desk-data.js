@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 66.07,
-  "cash_as_of": "2026-12-01T10:51:00-06:00",
+  "cash": 66.02,
+  "cash_as_of": "2026-12-01T15:14:07-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -1398,6 +1398,118 @@ const RECORD = {
       "what_happened": "Mon Nov 30, 2026. Two fills on unconfirmed direction cost $62 realized: a SPY 731 put filled on an ambiguous 'We can do this' when the only named instrument was the SPY 732 call (L-023), and an AMZN 257.5 put sold on the voice fragment 'Trim' when Milly had asked a question, 'when do we trim' (L-024). Milly: 'We need a better system of doing this.' Bobby proposed five points Nov 30 13:44 CT. Milly adopted them as written Dec 1, 2026 ('I like that so continue to move forward'), with his correction carried in: the problem is not turning his words into a trade, it is executing a trade without his word.",
       "drift_watch": {
         "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-026",
+      "date": "2026-12-01",
+      "title": "Exits are decided in the moment: Bobby is the stop, not a level alone",
+      "status": "in_force",
+      "the_rule": "On Milly-directed same-day options, no exit fires on a level alone. The frame is still written before entry (L-022 trim ladder, targets, kill), but its levels are ALERT triggers, not auto-executions: the moment a frame level prints, Bobby alerts Milly with the exit recommendation and the ask in the same message (L-005) and executes only on Milly's word in that moment. Widen the room: a stop set one level away from a choppy box is too tight for the space; the frame's stop sits further out or is replaced by Milly's in-the-moment call, and the trade is given the day to perform. AMENDS L-011: its auto-execution reading no longer applies to Milly-directed options exits; it stands for pre-worded equity legs (the MU $780 case) unless Milly says otherwise. L-022's trim ladder stays the guide for what to take when he decides; L-025 still governs entries. Not yet tested on a live position.",
+      "what_happened": "Tue Dec 1, 2026. The SPY 736 put (execution 26, entry $0.69 on Milly's read) was sold at 10:50 CT for $0.39 (realized -$30) on the pre-worded frame: a completed 5-minute close back above 738. Milly disputed the exit on the call: the day was not over, the trade had not been given a chance to perform, and the stop 'doesn't even make sense' to him. SPY then fell back to 737.28 and below through the late morning, and he named the cause himself: 'I think I have to have a bigger risk tolerance for this space... the risk tolerance is not grand enough... I think we gotta widen the room a little bit.' His decision, in his words: 'you can be the stop. Instead of letting Robinhood do it, we can decide to stop out ourself or trim ourselves because we can decide in the instant... let's ride this one out.' He agreed to the framing that he decides the exit in the moment and there is no automatic stop. He also noted the late-morning tape had thinned: the earlier moves hit their marks on great volume, the volume then shifted and there was not much. He chose to wait until tomorrow for a better setup; nothing was re-entered, book flat, cash $66.07.",
+      "drift_watch": {
+        "watching_for": "Any Milly-directed options exit executed on a level print without Milly's word in that moment, or any frame written with a one-level-away stop on a choppy box without the widen-the-room call made explicit.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-027",
+      "date": "2026-12-01",
+      "title": "Trim early, sell the majority when volume dies",
+      "status": "in_force",
+      "the_rule": "On a 0DTE, the trade is the trims, not the hold. First trims land inside minutes; when volume dies, the majority goes. Waiting for the home run on a dying move gives the premium back. Live form of L-022 clauses (8) and (9).",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session. Midas, SPY 735C 0DTE @ 1.74 (ENTRY 09:22), stop at the 734 LEVEL not a % stop, target ~735.3. Trims +8% and +15% by 09:25. 09:31: sell majority, volume dying, fine to fully sell at 32%. Clean win, fully text-scorable.",
+      "drift_watch": {
+        "watching_for": "A 0DTE position held past dying volume with no majority sale, or a first trim waited on past the +20-40% band.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-028",
+      "date": "2026-12-01",
+      "title": "Runners ride to the named target on a breakeven stop; exit when it prints",
+      "status": "in_force",
+      "the_rule": "The runner has a job (the named target) and a floor (breakeven after the first trims). It is not sold on a wobble and not held past the target; exit is the target printing. The paper cut is the follower\u2019s control, not the caller\u2019s conviction: never score the caller on the follower\u2019s cut. A target that never prints leaves an open position, not a win.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session. Ari, TSLA 427.5C, avg 2.23. Trims +13% (08:58), +12% (09:18), +25% (09:20). 09:34 runners to break-even stop. 10:05 holding last runners, going for the 100% play. 10:34 out of remaining contracts, 100% on TSLA. Same trade: 09:06 Ari offered an optional paper-cut exit at -17%; 09:13 personally holding. Midas SPY 739s target 739.85 never printed (session high 739.61); runners left open, no closing post.",
+      "drift_watch": {
+        "watching_for": "A runner sold before its named target on a wobble, held past its printed target, or a paper-cut offer read as the caller losing conviction.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-029",
+      "date": "2026-12-01",
+      "title": "The level is the stop, not the percent",
+      "status": "in_force",
+      "the_rule": "The working stop is the underlying's level breaking. The premium percent (-25% in their hands) is only the outer backstop. A position is out when the level breaks, not when a percent prints. This is the callers' own-words confirmation of L-022 clause 3.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari on TSLA (00:48:06): 'It is not about the percent down, folks. It is about the level that did not break.' Midas on the SPY 735C (00:51:51): 'I am not even doing a percentage. Stop. I am using a level for this. The level is 734. 734 is my stop on it. My average is 174.' Both callers, same session, same doctrine in their own words.",
+      "drift_watch": {
+        "watching_for": "A stop fired on a percent while the level held, or a level break ignored because the percent had not printed.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-030",
+      "date": "2026-12-01",
+      "title": "A wick above resistance is a watch, not an entry",
+      "status": "in_force",
+      "the_rule": "A wick above a level is buyers trying, not buyers through. The entry waits for the candle close above the level with volume. Do not enter on the wick.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari on TSLA (00:07:33-00:07:51): a wick above resistance 'gives me a resistance point. If it wicks above resistance, that means the buyers are trying to get above resistance. But they have yet to get above resistance.' Entry waited for the close above the level: TSLA above 420, a 5-minute candle closure above it (00:21:04).",
+      "drift_watch": {
+        "watching_for": "An entry taken on a wick that never closed above the level.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-031",
+      "date": "2026-12-01",
+      "title": "Never full size on the first entry; trim means out of half",
+      "status": "in_force",
+      "the_rule": "First entry is never full size \u2014 scale in at levels. A trim is not taking profit; a trim is getting out of HALF (or more) at the level. The remaining half rides to the target.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari (00:14:29): 'Always, never, never go full size, first entry.' (00:49:00): 'Trim do not mean take profit. You should be out of half up here.' (00:50:58): 'I am out of more than half, though, folks.' TSLA first entry half size at avg 2.54, add later, avg 2.23; trims banked the move.",
+      "drift_watch": {
+        "watching_for": "A first entry taken full size, or a trim so small it leaves the position effectively untrimmed.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-032",
+      "date": "2026-12-01",
+      "title": "No breakdown without volume",
+      "status": "in_force",
+      "the_rule": "A breakdown with no volume behind it is not a breakdown to trade \u2014 it is a sweep that can reverse off the next level (200MA on the 5-minute in this session's case). Volume confirms the break; without it, stay out.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Midas (00:44:28-00:44:35): 'Damn, no volume on that, though... Yeah, I am not taking no more breakdowns without volume. That is it.' Ari (00:57:03): SPY 'broke down with low volume, then hit the 200MA on the 5 minute, and bounced.' The low-volume SPY breakdown reversed off the 200MA.",
+      "drift_watch": {
+        "watching_for": "A breakdown traded with no volume confirmation.",
+        "relapses_since_lesson": 0,
+        "status": "holding",
+        "last_checked": "2026-12-01"
+      }
+    },
+    {
+      "id": "L-033",
+      "date": "2026-12-01",
+      "title": "SPY is the gauge; strength against a falling SPY is the signal",
+      "status": "in_force",
+      "the_rule": "Read every name against SPY. A name that holds (or rises) while SPY falls is showing relative strength \u2014 that is the long worth taking. A name that falls with SPY is just the market. Nothing is guaranteed; chop still rules.",
+      "what_happened": "Tue Dec 1, 2026, Honey Drip live session, Zoom transcript. Ari (00:45:16-00:45:54): 'We use SPY to gauge what other stocks are doing. So, if SPY is generally going down, that means, for the most part, other stocks should go down... But when you see a stock being strong, when SPY goes down, that is kind of an indicator that it is strong.' TSLA held up while SPY washed, and ran to +100% on the day.",
+      "drift_watch": {
+        "watching_for": "A long taken on a name that is only rising with SPY, or a strong name sold because SPY dipped.",
         "relapses_since_lesson": 0,
         "status": "holding",
         "last_checked": "2026-12-01"
