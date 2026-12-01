@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:14:07.329720-06:00",
+ "generated": "2026-12-01T15:16:42.654377-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -98,7 +98,7 @@
  "closed": [
   {
    "symbol": "SPY",
-   "instrument": "SPY 2026-12-01 $736 put",
+   "instrument": "SPY Dec 1 2026 $736 put",
    "qty": 1,
    "entry_date": "2026-12-01",
    "entry_price": 0.69,
@@ -107,9 +107,9 @@
    "capital_committed": 69.0,
    "realized_usd": -30.0,
    "realized_pct": -43.48,
-   "exit_event": "STOP EXIT per the pre-worded frame Milly approved with his entry word (L-011: a pre-worded exit is an order). The 10:45 CT 5m candle closed 738.86, back above 738 - the written stop. Bobby sold the same minute at the $0.39 bid (limit), filled $39. Entry $0.69 (execution 26), exit $0.39, realized -$30. Trim rung check: the only verified above-rung quote ($0.89 bid / $0.90 ask) was at 10:38 CT, BEFORE the 10:39 fill existed, so it was never available to the position; no post-fill quote pulled reached the $0.83 rung before the stop printed (position lived 11 minutes). Monitoring lesson: a one-contract 0DTE position needs continuous mark watching, not 5-minute checks, for the rung to be catchable. Thesis read: the bounce did NOT complete down; buyers reclaimed the box again, same as the 10:25 reclaim. Cash after exit $66.07 derived, re-verify at 15:15 sync.",
-   "lesson": "",
-   "process_followed": null,
+   "exit_event": "Sold at the pre-worded stop (filled $0.39) after the 10:45 CT 5m candle closed back above 738; Milly disputed the exit the same morning and L-026 was written from it",
+   "lesson": "L-026",
+   "process_followed": true,
    "entry_order_id": "6b0ef849-f344-4a99-8049-0cf0a2137534",
    "exit_order_id": "6b0efad9-b26b-4bc3-932a-a5f21bbe18c0"
   },
@@ -894,14 +894,14 @@
  "record": {
   "as_of": "2026-12-01",
   "scoreboard": {
-   "exits": 11,
+   "exits": 12,
    "wins": 5,
-   "losses": 6,
-   "win_rate_pct": 45.45,
+   "losses": 7,
+   "win_rate_pct": 41.67,
    "wins_total_usd": 2.98,
-   "losses_total_usd": -186.24,
-   "net_realized_usd": -183.26,
-   "process_followed_record": "5 wins, 3 losses",
+   "losses_total_usd": -216.24,
+   "net_realized_usd": -213.26,
+   "process_followed_record": "5 wins, 4 losses",
    "process_skipped_record": "0 wins, 3 losses"
   },
   "rows": [
@@ -1036,6 +1036,18 @@
     "illustrative_at_1m_usd": -1000000,
     "process_followed": true,
     "lesson": "L-022"
+   },
+   {
+    "date_closed": "2026-12-01",
+    "symbol": "SPY",
+    "instrument": "SPY Dec 1 2026 $736 put",
+    "exit_event": "Sold at the pre-worded stop (filled $0.39) after the 10:45 CT 5m candle closed back above 738; Milly disputed the exit the same morning and L-026 was written from it",
+    "capital_committed": 69.0,
+    "realized_usd": -30.0,
+    "realized_pct": -43.48,
+    "illustrative_at_1m_usd": -434783,
+    "process_followed": true,
+    "lesson": "L-026"
    }
   ],
   "lessons": [
@@ -1050,7 +1062,7 @@
      "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1064,7 +1076,7 @@
      "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1078,7 +1090,7 @@
      "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1092,7 +1104,7 @@
      "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1106,7 +1118,7 @@
      "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1120,7 +1132,7 @@
      "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1134,7 +1146,7 @@
      "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1148,7 +1160,7 @@
      "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1162,7 +1174,7 @@
      "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1176,7 +1188,7 @@
      "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1190,7 +1202,7 @@
      "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1204,7 +1216,7 @@
      "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1218,7 +1230,7 @@
      "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1232,7 +1244,7 @@
      "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1246,7 +1258,7 @@
      "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1260,7 +1272,7 @@
      "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1274,7 +1286,7 @@
      "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1288,7 +1300,7 @@
      "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1302,7 +1314,7 @@
      "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1316,7 +1328,7 @@
      "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1330,7 +1342,7 @@
      "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1344,7 +1356,7 @@
      "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1358,7 +1370,7 @@
      "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1372,7 +1384,7 @@
      "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-11-30"
+     "last_checked": "2026-12-01"
     }
    },
    {
@@ -1696,10 +1708,10 @@
     "source": "sync_book.py run 2026-11-30: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
    },
    {
-    "book_value": 104.66,
+    "book_value": 74.61,
     "date": "2026-12-01",
-    "index": 31.52,
-    "source": "sync_book.py run 2026-12-01: cash_verified $96.07 + open positions at fill $8.59 + options at cost $0.00"
+    "index": 22.47,
+    "source": "sync_book.py run 2026-12-01: cash_verified $66.02 + open positions at fill $8.59 + options at cost $0.00"
    }
   ],
   "deposits": [
@@ -1904,7 +1916,7 @@
     "title": "SPY: filled open",
     "body": "Bought SPY Dec 1 736 put x1 at $0.69 (premium $69) at 10:39 CT under the full L-025 confirmation sequence on Milly's word (his read: 738 ceiling tested repeatedly, bounce completing down toward 736/735; read-back given, 'The put is live' not treated as a yes, fresh quote and direct question, his 'Yes' at 10:39). Frame written before entry: stop a completed 5m close back above 738, trim rung +20% ($0.83) ratchets the floor to breakeven, targets 735 then the 733.44 session low, kill a completed close above 739.61, flat by 2:45 PM CT. Order 6b0ef849-f344-4a99-8049-0cf0a2137534.",
     "evidence": "Graph: outcome:2026-12-01-spy-736p-fill. Feed: robinhood_mcp.",
-    "lesson": "Recorded in the graph at the daily book sync. The governing lessons live on the Record tab."
+    "lesson": "Lesson L-026 \u2014 see the Record tab for the full entry."
    },
    {
     "date": "2026-12-01",
@@ -1912,7 +1924,7 @@
     "title": "SPY: closed stop",
     "body": "Sold SPY Dec 1 736 put x1 at $0.39 at 10:50 CT on the pre-worded stop: the 10:45 CT 5m candle closed 738.86, back above 738. Cost $69, proceeds $39; realized -$30.00. The +20% trim rung never printed post-fill (the $0.89 bid / $0.90 ask at 10:38 CT predated the 10:39 fill). Milly disputed the exit the same morning - a one-level stop on a choppy box was too tight - and L-026 was written from it: on Milly-directed options, exits are decided in the moment and Bobby is the stop. Position closed. Order 6b0efad9-b26b-4bc3-932a-a5f21bbe18c0.",
     "evidence": "Graph: outcome:2026-12-01-spy-736p-exit. Feed: robinhood_mcp.",
-    "lesson": "Recorded in the graph at the daily book sync. The governing lessons live on the Record tab."
+    "lesson": "Lesson L-026 \u2014 see the Record tab for the full entry."
    },
    {
     "date": "2026-11-30",
