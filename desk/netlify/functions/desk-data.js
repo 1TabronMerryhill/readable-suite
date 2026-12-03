@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 303.97,
-  "cash_as_of": "2026-12-02T15:15:16-06:00",
+  "cash": 369.77,
+  "cash_as_of": "2026-12-03T15:13:05-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -1666,8 +1666,8 @@ const RECORD = {
 const INDEX = {
   "inception": "2026-11-06",
   "base": 100.0,
-  "units": 14.437387,
-  "total_contributions": 537.82,
+  "units": 17.476648,
+  "total_contributions": 603.62,
   "points": [
     {
       "book_value": 78.11,
@@ -1790,10 +1790,10 @@ const INDEX = {
       "source": "sync_book.py run 2026-12-02: cash_verified $303.97 + open positions at fill $8.59 + options at cost $0.00"
     },
     {
-      "book_value": 312.56,
+      "book_value": 378.36,
       "date": "2026-12-03",
       "index": 21.65,
-      "source": "sync_book.py run 2026-12-03: cash_verified $303.97 + open positions at fill $8.59 + options at cost $0.00"
+      "source": "sync_book.py run 2026-12-03: cash_verified $369.77 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -1838,6 +1838,14 @@ const INDEX = {
       "pre_book_value": null,
       "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level.",
       "units_issued": 11.117045
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 65.8,
+      "pre_book_value": null,
+      "index_at_issue": 21.65,
+      "units_issued": 3.039261,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
