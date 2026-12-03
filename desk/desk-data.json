@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-03T08:01:03.790560-06:00",
+ "generated": "2026-12-03T15:13:05.759656-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
-   "total": 312.56,
-   "cash": 303.97,
+   "total": 378.36,
+   "cash": 369.77,
    "equity": 8.59,
    "options_at_cost": 0,
    "positions": 5
@@ -906,7 +906,7 @@
    }
   ]
  },
- "cash_as_of": "2026-12-02T15:15:16-06:00",
+ "cash_as_of": "2026-12-03T15:13:05-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
   "as_of": "2026-12-03",
@@ -1649,8 +1649,8 @@
  "index": {
   "inception": "2026-11-06",
   "base": 100.0,
-  "units": 14.437387,
-  "total_contributions": 537.82,
+  "units": 17.476648,
+  "total_contributions": 603.62,
   "points": [
    {
     "book_value": 78.11,
@@ -1773,10 +1773,10 @@
     "source": "sync_book.py run 2026-12-02: cash_verified $303.97 + open positions at fill $8.59 + options at cost $0.00"
    },
    {
+    "book_value": 378.36,
     "date": "2026-12-03",
-    "book_value": 312.56,
     "index": 21.65,
-    "source": "sync_book.py run 2026-12-03: cash_verified $303.97 + open positions at fill $8.59 + options at cost $0.00"
+    "source": "sync_book.py run 2026-12-03: cash_verified $369.77 + open positions at fill $8.59 + options at cost $0.00"
    }
   ],
   "deposits": [
@@ -1821,6 +1821,14 @@
     "pre_book_value": null,
     "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level.",
     "units_issued": 11.117045
+   },
+   {
+    "date": "2026-12-03",
+    "amount": 65.8,
+    "pre_book_value": null,
+    "index_at_issue": 21.65,
+    "units_issued": 3.039261,
+    "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
    }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
@@ -1832,6 +1840,22 @@
    "verdict": "Universe 11,856 quoted; 1,182 passed (gem 410, deep 413, crash 359). Top of the screen: MSFT, TSLA, META, JPM, XOM, PLTR, HD, GE.",
    "refs": [
     "scan:2026-12-03"
+   ]
+  },
+  {
+   "time": "2026-12-03",
+   "headline": "ANET Trigger C remained unfilled on Thu Dec 3: no ANET execution exists in ledger.json and no fill was confirmed. The brief put the fill-or-lapse decision to Milly and the slot was NOT a live slot today. Finnhub ANET Dec 3: open $201.48, high $204.66, low $192.51, close $201.15 - target 1 ($217.41) not reached, the close-judged stop (daily close below $172) never approached, no kill fired. Trigger A stays armed on its own terms. Signal only, no position.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-03-anet-slot"
+   ]
+  },
+  {
+   "time": "2026-12-03",
+   "headline": "INDEXPUT stood down Thu Dec 3 and never triggered: the mechanical test failed on Dec 2 closes on two legs (SPY and QQQ above their SMA20s; sequence one of three lower on both, needs two) and no written trigger existed (levels stale under the package refresh rule, re-basing owed). Finnhub Dec 3: SPY open $733.10, high $740.74, low $732.98, close $739.18; QQQ open $663.53, high $675.47, low $663.42, close $672.16. No order placed, no fill in the ledger. A signal that never triggers scores as no trade. Signal only, never a trade.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-03-qqq-indexput-slot"
    ]
   },
   {
@@ -1872,22 +1896,6 @@
    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
    "refs": [
     "outcome:2026-12-02-avgo-3425c-fill"
-   ]
-  },
-  {
-   "time": "2026-12-02",
-   "headline": "AVGO Dec 2 342.5 call closed at $1.10 at 14:30:07 CT by Robinhood's expiring-option process per the broker record (order 6b107fcf-a507-433b-b757-05e1df951310: ref_id none, placed_agent 'expiring_option', agent_initiated false). Cost $122, proceeds $110; realized -$12.00. Milly's named exit (spot $343.38) never fired Bobby's watch - the watch feed's high print in its window was $343.32 - and Milly disputes the broker-tag attribution; who sold it stays open pending a Robinhood support check. Position closed; contract expired Dec 2 (Finnhub AVGO close $340.36, day high $343.88).",
-   "verdict": "Result: closed_broker_autoclose (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-02-avgo-3425c-exit"
-   ]
-  },
-  {
-   "time": "2026-12-02",
-   "headline": "ANET Trigger C's standing-authorized $15.50 buy at today's open did NOT execute: the Robinhood equity order record for Dec 2 is empty (newest equity order remains Nov 11) and no ANET fill exists in the ledger. Finnhub ANET Dec 2: open $194.47, high $199.61, low $193.87, close $198.88 - target 1 ($217.41) not reached, the close-judged stop (daily close below $172) never approached, no kill fired. The Trigger C starter remains unfilled; Trigger A stays armed on its own terms. Signal only, no position.",
-   "verdict": "Result: no_trade (signal_only, feed finnhub).",
-   "refs": [
-    "outcome:2026-12-02-anet-slot"
    ]
   },
   {
@@ -1949,8 +1957,8 @@
  },
  "graph": {
   "generated": "2026-12-03",
-  "nodes": 329,
-  "edges": 187,
+  "nodes": 331,
+  "edges": 189,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
