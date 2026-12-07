@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:16:44.052796-06:00",
+ "generated": "2026-12-07T08:01:14.253997-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1028,7 +1028,7 @@
  "cash_as_of": "2026-12-04T15:16:43-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "scoreboard": {
    "exits": 20,
    "wins": 8,
@@ -2044,6 +2044,38 @@
  },
  "wire": [
   {
+   "time": "2026-12-07",
+   "headline": "Whole-market scan 2026-12-07: 1157 passed",
+   "verdict": "Universe 11,857 quoted; 1,157 passed (gem 391, deep 408, crash 358). Top of the screen: MSFT, AMZN, TSLA, META, JPM, XOM, CSCO, PLTR.",
+   "refs": [
+    "scan:2026-12-07"
+   ]
+  },
+  {
+   "time": "2026-12-07",
+   "headline": "AMZN EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Retail-Catalog & Mail-Order Houses. Latest annual 10-K filed 2026-02-06; latest quarterly 10-Q filed 2026-10-30.",
+   "refs": [
+    "dossier:AMZN"
+   ]
+  },
+  {
+   "time": "2026-12-07",
+   "headline": "DLR EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Real Estate Investment Trusts. Latest annual 10-K filed 2026-02-13; latest quarterly 10-Q filed 2026-10-30.",
+   "refs": [
+    "dossier:DLR"
+   ]
+  },
+  {
+   "time": "2026-12-07",
+   "headline": "ELV EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Hospital & Medical Service Plans. Latest annual 10-K filed 2026-02-06; latest quarterly 10-Q filed 2026-10-21.",
+   "refs": [
+    "dossier:ELV"
+   ]
+  },
+  {
    "time": "2026-12-04",
    "headline": "Whole-market scan 2026-12-04: 1198 passed",
    "verdict": "Universe 11,854 quoted; 1,198 passed (gem 427, deep 411, crash 360). Top of the screen: MSFT, TSLA, META, JPM, XOM, PLTR, CSCO, CVX.",
@@ -2076,43 +2108,11 @@
    ]
   },
   {
-   "time": "2026-12-04",
-   "headline": "BNS EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 40-F filed 2026-12-02; latest quarterly  filed .",
-   "refs": [
-    "dossier:BNS"
-   ]
-  },
-  {
-   "time": "2026-12-04",
-   "headline": "BNY EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 10-K filed 2026-02-25; latest quarterly 10-Q filed 2026-10-30.",
-   "refs": [
-    "dossier:BNY"
-   ]
-  },
-  {
-   "time": "2026-12-04",
-   "headline": "COP EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Petroleum Refining. Latest annual 10-K filed 2026-02-17; latest quarterly 10-Q filed 2026-11-05.",
-   "refs": [
-    "dossier:COP"
-   ]
-  },
-  {
    "time": "2026-12-03",
    "headline": "Whole-market scan 2026-12-03: 1182 passed",
    "verdict": "Universe 11,856 quoted; 1,182 passed (gem 410, deep 413, crash 359). Top of the screen: MSFT, TSLA, META, JPM, XOM, PLTR, HD, GE.",
    "refs": [
     "scan:2026-12-03"
-   ]
-  },
-  {
-   "time": "2026-12-02",
-   "headline": "Whole-market scan 2026-12-02: 1220 passed",
-   "verdict": "Universe 11,840 quoted; 1,220 passed (gem 446, deep 416, crash 358). Top of the screen: MSFT, TSLA, META, JPM, XOM, PLTR, HD, GE.",
-   "refs": [
-    "scan:2026-12-02"
    ]
   },
   {
@@ -2131,42 +2131,42 @@
    {
     "slot": 1,
     "symbol": "ANET \u2014 Trigger C chart tranche, longer-horizon package trade (NOT a day trade)",
-    "call": "long, fractional shares, Robinhood, TRIGGER C AUTHORIZED BUT NO FILL ON THE CONFIRMED RECORD \u2014 SECOND DAY. Book holds no ANET. Decision needed from Milly before any placement. NOT a live slot today.",
-    "note": "long, fractional shares, Robinhood \u00b7 entry Trigger C completed Tue Dec 1 (dip into $181-$188, low $184.66; close $195.71 above $187.88). Standing authorization (Milly's word Nov 11, 2026) covered a $15.50 market buy at Wed Dec 2's open after verification steps \u2014 NO FILL ON THE CONFIRMED RECORD for a second day (no execution in ledger.json, no fill posted in #opone-capital, no ruling on file). Decision put to Milly again: direct verification and placement, or let the authorization lapse. Trigger A remains armed separately on its own terms (flush into $168-172, daily close back above $170.40, buy $31 next open, no chase above $178, Milly's word per trade). Trigger B remains armed on the Feb print as written (FY27 rev guide >= $18.5B met in substance Nov 3; EPS consensus >= $6.40 NOT met at ~$5.40-5.45; GM guided >= 63% vs 62-64% guided). \u00b7 target None \u00b7 stop daily close below $172.00 after a Trigger C fill exits the starter at the next open (pre-worded under the same authorization). Close-judged, never intraday.. MSFT/META capex digestion or a named titan socket lost to Spectrum-X/Broadcom; guidance cut; non-GAAP gross margin guided below 62%; weekly close below $156. None fired."
+    "call": "long, fractional shares, Robinhood, TRIGGER C AUTHORIZED BUT NO FILL ON THE CONFIRMED RECORD \u2014 FIFTH DAY. Book holds no ANET. Decision needed from Milly before any placement. NOT a live slot today.",
+    "note": "long, fractional shares, Robinhood \u00b7 entry Trigger C completed Tue Dec 1 (dip into $181-$188, low $184.66; close $195.71 above $187.88). Standing authorization (Milly's word Nov 11, 2026) covered a $15.50 market buy at Wed Dec 2's open after verification steps \u2014 NO FILL ON THE CONFIRMED RECORD for a fifth day (no execution in ledger.json, no fill posted in #opone-capital, no ruling on file). Decision put to Milly again: direct verification and placement, or let the authorization lapse. Trigger A remains armed separately on its own terms (flush into $168-172, daily close back above $170.40, buy $31 next open, no chase above $178, Milly's word per trade). Trigger B remains armed on the Feb print as written (FY27 rev guide >= $18.5B met in substance Nov 3; EPS consensus >= $6.40 NOT met at ~$5.40-5.45; GM guided >= 63% vs 62-64% guided). \u00b7 target None \u00b7 stop daily close below $172.00 after a Trigger C fill exits the starter at the next open (pre-worded under the same authorization). Close-judged, never intraday.. MSFT/META capex digestion or a named titan socket lost to Spectrum-X/Broadcom; guidance cut; non-GAAP gross margin guided below 62%; weekly close below $156. None fired."
    },
    {
     "slot": 2,
     "symbol": "INDEXPUT \u2014 SPY/QQQ index-short puts, standing day-trade package",
-    "call": "long put, one contract, SPY or QQQ (never both the same day), STOOD DOWN \u2014 test fails trend and sequence on Dec 3 closes. Standing package, NOT a takeable slot today.",
-    "note": "long put, one contract, SPY or QQQ (never both the same day) \u00b7 entry Only on a testable morning (all five mechanical legs pass on prior closes) plus a written intraday trigger (failed reclaim or breakdown on 30-minute closes). TEST ON DEC 3 CLOSES: FAILS trend (SPY $739.18 above SMA20 $734.33; QQQ $672.16 above SMA20 $659.40; both below SMA50) and FAILS sequence (SPY 739.05/738.86/739.18 and QQQ 670.01/666.26/672.16, one of three lower each, needs two). Fear AT the line (VIX ~20.0 vs the >= 20 leg). Calendar passes (Dec 9 FOMC and Dec 10 CPI are the barred windows ahead). Written trigger levels (Nov 18, re-based Nov 23) are STALE under the package refresh rule; re-basing owed before any future testable morning. \u00b7 target None \u00b7 stop premium mark at or below 50% of entry premium (conditional, applies only on a future filled trade). 30-minute close back above the zone top (failed-reclaim trade) or back above the broken level (breakdown trade)"
+    "call": "long put, one contract, SPY or QQQ (never both the same day), TEST STILL PASSES ON FRIDAY CLOSES \u2014 MONDAY DEC 7 IS A LIVE TESTABLE MORNING, pending level re-base, trigger print, Milly's word, and funding ask. NOT a takeable slot premarket; no LIVE DECISION flag (stale levels fail L-012/L-014).",
+    "note": "long put, one contract, SPY or QQQ (never both the same day) \u00b7 entry TEST ON DEC 4 (FRIDAY) CLOSES: PASSES trend (SPY $728.08 below SMA20 $734.08 and SMA50 $753.89; QQQ $654.41 below SMA20 $659.77 and SMA50 $698.30), PASSES sequence (SPY closes 738.86/739.18/728.08 and QQQ 666.26/672.16/654.41 \u2014 two of three lower each), PASSES fear (VIX ~21.6 >= 20), PASSES calendar for Mon Dec 7 (Dec 9 FOMC and Dec 10 CPI barred). TODAY IS A LIVE SESSION. Still required before any trade: (1) trigger levels re-based before the open (Nov 18 levels, re-based Nov 23, are STALE under the package refresh rule; no level invented in the brief); (2) an intraday trigger prints (failed reclaim or breakdown on 30-minute closes); (3) Milly's word on the exact trade; (4) FUNDING ASK (L-017) at the live premium. Premarket futures flat/mixed print no trigger and no SMA20 reclaim. \u00b7 target None \u00b7 stop premium mark at or below 50% of entry premium (conditional, applies only on a future filled trade). 30-minute close back above the zone top (failed-reclaim trade) or back above the broken level (breakdown trade)"
    },
    {
     "slot": 3,
     "symbol": "DCA CORE \u2014 GOOGL + BAC BUY TIME (L-015); sleeve of GOOGL, ABBV, BAC, CVX, SPY (NOT a day-trade slot)",
-    "call": "long, fractional shares, weekly cadence, Robinhood, BUY TIME \u2014 GOOGL (day two) and BAC (new): both next weekly buys double under dca-program.md. HOLD all five sleeve names; no protection line close.",
-    "note": "long, fractional shares, weekly cadence, Robinhood \u00b7 entry Standing weekly cycle per dca-program.md (week-1 fills Nov 11: GOOGL $2.15, ABBV $2.15, BAC $2.15, CVX $1.07, SPY $1.07). BUY-TIME DOUBLES ACTIVE for GOOGL (day two) and BAC (new) on the next cycle: double weight, funded pro-rata from the other names, sleeve total unchanged. \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit on two consecutive closes 25% under program cost (GOOGL $220.19, BAC $38.03); disaster exit on one close 40% under cost (GOOGL $176.15, BAC $30.43); dip line doubles a name's weekly buy at 10% under cost (GOOGL $264.22, BAC ~$45.64) \u2014 no name at its dip line.. Any name's package belief-breaker trips \u2014 that name's buys stop, it exits per the program, and its flow converts to SPY. None tripped."
+    "call": "long, fractional shares, weekly cadence, Robinhood, BUY TIME \u2014 GOOGL (day four on the record) and BAC (day three): both next weekly buys double under dca-program.md. HOLD all five sleeve names; no protection line close. Sleeve marked ~$8.30 vs $8.59 contributed at Dec 4 closes.",
+    "note": "long, fractional shares, weekly cadence, Robinhood \u00b7 entry Standing weekly cycle per dca-program.md (week-1 fills Nov 11: GOOGL $2.15, ABBV $2.15, BAC $2.15, CVX $1.07, SPY $1.07). BUY-TIME DOUBLES ACTIVE for GOOGL (day four, $285.39: crash -30.2%, RSI 45.6 / avg 42.9 / 0 OB / 8 OS, 21.8% below ~$365 worth, $7.41 below the $292.80 passing price) and BAC (day three, $46.80: crash -28.3%, RSI 31.9 / avg 31.8 / 0 OB / 29 OS, 22.0% below ~$60 worth, $1.20 below the $48.00 passing price) on the next cycle: double weight, funded pro-rata from the other names, sleeve total unchanged. \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit on two consecutive closes 25% under program cost (GOOGL $220.19, BAC $38.03); disaster exit on one close 40% under cost (GOOGL $176.15, BAC $30.43); dip line doubles a name's weekly buy at 10% under cost (GOOGL $264.22, BAC ~$45.64) \u2014 no name at its dip line.. Any name's package belief-breaker trips \u2014 that name's buys stop, it exits per the program, and its flow converts to SPY. None tripped."
    },
    {
     "slot": 4,
     "symbol": "NVDA \u2014 long package DISARMED (Nov 24 re-underwrite); pipeline only, NOT a slot",
-    "call": "none today, DISARMED \u2014 pipeline only. Hearing printed with no action taken; re-arm gates unmet. NOT a slot.",
-    "note": "none today \u00b7 entry None. Package DISARMED; no live rung. Senate Banking hearing printed Thu Dec 3 (admissions on smuggling; subpoena and board-investigation threats; no indictment, Entity List action, or issued subpoena on the record). Re-arm requires all five section-8 evidence items plus Milly's word: (1) Q3 10-Q filed and read \u2014 unmet on our record; (2) hearings pass with no new action \u2014 unresolved; (3) board investigation concludes clean \u2014 open; (4) DSO <= 64 on the Feb Q4 print \u2014 pending; (5) tape settles holding $150 or reclaiming the swing line \u2014 in progress, $150 shelf under premarket pressure Dec 4. \u00b7 target None \u00b7 stop none \u2014 no position. Conditional term-sheet kills (apply on a re-arm): (a) any DOJ/Commerce action naming Nvidia or Huang, any indictment, any Entity List or export-license action; (b) board investigation finds compromise, or Huang departs again; (c) Q4 prin..."
+    "call": "none today, DISARMED \u2014 pipeline only. 10-Q delayed with material weaknesses disclosed; due inside the extension by ~Dec 9; re-arm gates 1 and 5 unmet/failed, 3 and 4 unmet, 2 unresolved. DOJ statement Sun Dec 6 does not fire the DOJ kill and re-arms nothing. NOT a slot. Three-check note: check 3 PASS on arithmetic but check 2 is an event print and the disarmed package governs \u2014 NOT BUY TIME.",
+    "note": "none today \u00b7 entry None. Package DISARMED; no live rung. Fri Dec 4 after the close Nvidia filed an NT 10-Q: the Q3 10-Q is delayed, the audit committee found material weaknesses in internal controls, and management's prior ICFR conclusions and PwC's report should no longer be relied on; the company states past statements were not misstated and expects to file inside the five-day extension, by about Dec 9. Sun Dec 6: AG Blanche said the DOJ has no evidence Nvidia or Huang committed crimes (the opposite of the package's DOJ kill; the kill has NOT fired, and nothing re-arms). Overnight Dec 6-7: NHN Cloud confirmed a breach of its Gwangju National AI Data Center through an Nvidia GPU driver vulnerability (first attempt Nov 29; no personal-data leak confirmed; no driver version or CVE named); NVDA premarket ~$133.69, -3%+. \u00b7 target None \u00b7 stop none \u2014 no position. Conditional term-sheet kills (apply on a re-arm): (a) any DOJ/Commerce action naming Nvidia or Huang, any indictment, any Entity List or export-license action; (b) board investigation finds compromise, or Huang departs again; (c) Q4 prin..."
    },
    {
     "slot": 5,
     "symbol": "BE \u2014 pipeline only, NOT a slot (four prices incomplete; price above worth range and both written targets)",
-    "call": "none today, PIPELINE ONLY \u2014 both written targets already printed; price above worth range; four prices incomplete. NOT a slot. No chase.",
-    "note": "none today \u00b7 entry None. Written swing trigger $167.84 printed Nov 30; target 1 $185 printed Nov 30; target 2 $201.93 printed Dec 1. Price $227.18 sits above the whole $132-$185 worth range \u2014 no coherent entry exists. Early entry $127 is starter-size only if it ever prints. \u00b7 target None \u00b7 stop written swing terms for the record: daily close back below $160.57 (no position held). Package Section 10 thesis kills govern the name's standing; a close below $137 ends the bounce structure. None fired."
+    "call": "none today, PIPELINE ONLY \u2014 both written targets already printed; price above worth range; four prices incomplete. NOT a slot. No chase. Fri Dec 4: $215.51 (-5.14%), back below SMA50 $220.11 and SMA200 $225.82.",
+    "note": "none today \u00b7 entry None. Written swing trigger $167.84 printed Nov 30; target 1 $185 printed Nov 30; target 2 $201.93 printed Dec 1. Price $215.51 (Fri Dec 4 close) sits above the whole $132-$185 worth range \u2014 no coherent entry exists. Early entry $127 is starter-size only if it ever prints. \u00b7 target None \u00b7 stop written swing terms for the record: daily close back below $160.57 (no position held). Package Section 10 thesis kills govern the name's standing; a close below $137 ends the bounce structure. None fired."
    }
   ],
   "meta": {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "overall": ""
   }
  },
  "graph": {
-  "generated": "2026-12-04",
-  "nodes": 351,
+  "generated": "2026-12-07",
+  "nodes": 356,
   "edges": 205,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -2177,19 +2177,19 @@
  "newsroom": {
   "insights": [
    {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-04: 1198 passed",
-    "body": "Universe 11,854 quoted. 1,198 passed the full screen: gem zone 427, deep 411, crash 360. Top of the screen: MSFT, TSLA, META, JPM, XOM, PLTR, CSCO, CVX, HD, GE.",
-    "evidence": "Graph: scan:2026-12-04. Source: market_scan.py, scans/scan-2026-12-04.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-07: 1157 passed",
+    "body": "Universe 11,857 quoted. 1,157 passed the full screen: gem zone 391, deep 408, crash 358. Top of the screen: MSFT, AMZN, TSLA, META, JPM, XOM, CSCO, PLTR, CVX, HD.",
+    "evidence": "Graph: scan:2026-12-07. Source: market_scan.py, scans/scan-2026-12-07.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
    },
    {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "tag": "Dossiers",
-    "title": "124 EDGAR dossiers on file; 10 refreshed 2026-12-04",
-    "body": "Newest dossiers: BNS, BNY, COP, CSCO, FTNT, IBM, ING, MSFT, NEM, TD. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-04.",
+    "title": "128 EDGAR dossiers on file; 10 refreshed 2026-12-07",
+    "body": "Newest dossiers: AMZN, DLR, ELV, EQIX, MCO, MNST, ORLY, PNC, SLB, WPM. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-07.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
