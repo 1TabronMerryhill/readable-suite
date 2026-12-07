@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:01:14.253997-06:00",
+ "generated": "2026-12-07T15:13:19.636928-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1025,7 +1025,7 @@
    }
   ]
  },
- "cash_as_of": "2026-12-04T15:16:43-06:00",
+ "cash_as_of": "2026-12-07T15:13:19-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
   "as_of": "2026-12-07",
@@ -2053,6 +2053,22 @@
   },
   {
    "time": "2026-12-07",
+   "headline": "ANET Trigger C remained unfilled on Mon Dec 7: the Robinhood equity order record read this run is unchanged (newest equity order still Nov 11) and no ANET execution exists in ledger.json; the brief put the fill-or-lapse decision to Milly again and the slot was NOT a live slot today. Finnhub ANET Dec 7: open $187.41, high $194.70, low $186.32, close $191.20 - target 1 ($217.41) not reached, the close-judged stop (daily close below $172) never approached, no kill fired. Trigger A stays armed on its own terms. Signal only, no position.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-07-anet-slot"
+   ]
+  },
+  {
+   "time": "2026-12-07",
+   "headline": "INDEXPUT never triggered on Mon Dec 7: the mechanical test passed on Fri Dec 4 closes and today was a live session per the brief, but no written trigger existed (trigger levels remained stale under the package refresh rule, re-basing still owed, so no zone was defined to judge a failed reclaim or breakdown against), watch-state.json for Dec 7 records no trigger print, no order was placed (the Robinhood option order record read this run is unchanged, newest still Dec 4), and no fill exists in the ledger from this package. Finnhub Dec 7: SPY open $724.86, high $725.64, low $718.92, close $721.14; QQQ open $646.74, high $648.66, low $641.28, close $644.16. A signal that never triggers scores as no trade. Signal only, never a trade.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-07-qqq-indexput-slot"
+   ]
+  },
+  {
+   "time": "2026-12-07",
    "headline": "AMZN EDGAR dossier refreshed",
    "verdict": "EDGAR dossier on file. Sector: Retail-Catalog & Mail-Order Houses. Latest annual 10-K filed 2026-02-06; latest quarterly 10-Q filed 2026-10-30.",
    "refs": [
@@ -2089,22 +2105,6 @@
    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
    "refs": [
     "outcome:2026-12-04-aapl-350p-fill"
-   ]
-  },
-  {
-   "time": "2026-12-04",
-   "headline": "Sold AAPL Dec 4 350 put x1 at $1.52 at 08:33 CT by Milly's own hand, under a minute after entry. Cost $143, proceeds $152; realized +$9.00. Position closed. Order 6b12cf50-2ccc-44ef-aef9-60340b6a171d.",
-   "verdict": "Result: closed_exit (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-04-aapl-350p-exit"
-   ]
-  },
-  {
-   "time": "2026-12-04",
-   "headline": "Bought AAPL Dec 4 350 call x1 at $1.45 (premium $145) by Milly's own hand at 08:35 CT (placed_agent user, broker record read this run). No package or written frame on record at this sync. Order 6b12cfa0-d9d1-45ae-b7f7-b469c976d794.",
-   "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-04-aapl-350c-fill"
    ]
   },
   {
@@ -2166,8 +2166,8 @@
  },
  "graph": {
   "generated": "2026-12-07",
-  "nodes": 356,
-  "edges": 205,
+  "nodes": 358,
+  "edges": 207,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
