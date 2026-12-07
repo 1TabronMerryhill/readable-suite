@@ -25,7 +25,7 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
   "cash": 310.62,
-  "cash_as_of": "2026-12-04T15:16:43-06:00",
+  "cash_as_of": "2026-12-07T15:13:19-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
