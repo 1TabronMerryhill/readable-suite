@@ -2150,8 +2150,8 @@ const INDEX = {
       "source": "sync_book.py run 2026-12-04: cash_verified $369.77 + open positions at fill $8.59 + options at cost $0.00"
     },
     {
-      "date": "2026-12-08",
       "book_value": 302.59,
+      "date": "2026-12-08",
       "index": 15.32,
       "source": "sync_book.py run 2026-12-08: cash_verified $294.00 + open positions at fill $8.59 + options at cost $0.00"
     }
@@ -2208,12 +2208,12 @@ const INDEX = {
       "units_issued": 3.039261
     },
     {
-      "date": "2026-12-08",
       "amount": 49.23,
-      "pre_book_value": null,
+      "date": "2026-12-08",
       "index_at_issue": 21.65,
-      "units_issued": 2.273903,
-      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
+      "pre_book_value": null,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level.",
+      "units_issued": 2.273903
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
