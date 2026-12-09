@@ -3,37 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trust Audit — The trust layer for AI search | Readable</title>
-<meta name="description" content="The Readable Trust Audit: a human-reviewed evaluation of your business across five dimensions — Identity, Authority, Evidence, Consistency, Accountability. Payment covers the audit, not a guaranteed listing.">
-<link rel="canonical" href="https://readable.tabronmerryhill.com/trust-audit/">
+<title>Trust Audit | Readable</title>
+<meta name="description" content="Apply for Readable's governed Trust Audit to assess whether your business identity, public claims, evidence, and accountability can be responsibly understood and verified.">
+<meta name="author" content="Tabron Merryhill">
+<meta name="creator" content="Tabron Merryhill">
+<link rel="canonical" href="https://trustaudit.tabronmerryhill.com/trust-audit/">
 <meta property="og:site_name" content="Readable">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Trust Audit — The trust layer for AI search — Readable">
-<meta property="og:description" content="The Readable Trust Audit: a human-reviewed evaluation of your business across five dimensions.">
-<meta property="og:url" content="https://readable.tabronmerryhill.com/trust-audit/">
+<meta property="og:title" content="Readable Trust Audit">
+<meta property="og:description" content="Be the business AI can verify.">
+<meta property="og:url" content="https://trustaudit.tabronmerryhill.com/trust-audit/">
 <meta property="og:image" content="https://readable.tabronmerryhill.com/assets/og-readable.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trust Audit — The trust layer for AI search — Readable">
-<meta name="twitter:description" content="The Readable Trust Audit: a human-reviewed evaluation of your business across five dimensions.">
+<meta name="twitter:title" content="Readable Trust Audit">
+<meta name="twitter:description" content="Be the business AI can verify.">
 <meta name="twitter:image" content="https://readable.tabronmerryhill.com/assets/og-readable.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Trust Audit",
-  "provider": {
-    "@type": "Organization",
-    "name": "Readable",
-    "url": "https://readable.tabronmerryhill.com/"
-  },
-  "description": "Human-reviewed evaluation of business trustworthiness across five dimensions.",
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://trustaudit.tabronmerryhill.com/#organization",
+      "name": "Readable",
+      "url": "https://trustaudit.tabronmerryhill.com/",
+      "description": "Readable helps community institutions build practical AI readiness, increase organizational capacity, protect human judgment, and create responsible implementation plans.",
+      "founder": { "@id": "https://trustaudit.tabronmerryhill.com/#founder" },
+      "email": "mailto:tabron@tabronmerryhill.com",
+      "areaServed": { "@type": "Country", "name": "United States" },
+      "knowsAbout": ["Practical AI readiness", "Organizational capacity", "Workforce readiness", "Human-centered AI", "Responsible AI implementation", "Institutional trust", "Community development"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://trustaudit.tabronmerryhill.com/#founder",
+      "name": "Tabron Merryhill",
+      "url": "https://tabronmerryhill.com",
+      "jobTitle": "Systems engineer",
+      "description": "Systems engineer working at the intersection of AI, institutions, trust, workforce readiness, and community development."
+    },
+    {
+      "@type": "Service",
+      "name": "Readable Trust Audit",
+      "provider": { "@id": "https://trustaudit.tabronmerryhill.com/#organization" },
+      "description": "A human-reviewed audit of whether a business is real, its public claims are supportable, and its information can be responsibly understood by AI systems.",
+      "offers": {
+        "@type": "Offer",
+        "name": "Trust Audit",
+        "price": "500",
+        "priceCurrency": "USD",
+        "url": "https://buy.stripe.com/aFa8wO9iAeMr8ozcyu4sE10"
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+  .ta-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+  .ta-head small{font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+  .ta-head h3{margin:4px 0 0}
+  .ta-save{font-size:.85rem;color:#5c6b62}
+  .ta-save i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#c9a227;margin-right:6px}
+  .ta-save.saved i{background:var(--brand)}
+  .ta-progress{height:8px;background:#e4e9e2;border-radius:99px;overflow:hidden;margin:14px 0}
+  .ta-progress i{display:block;height:100%;background:var(--brand);transition:width .25s ease}
+  .ta-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .ta-tabs button{border:2px solid var(--ink);background:var(--paper);padding:7px 12px;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+  .ta-tabs button.active{background:var(--brand);color:#fff}
+  .ta-tabs button.done{background:#dce8dc}
+  .ta-tabs button:disabled{opacity:.38;cursor:not-allowed;box-shadow:none}
+  .ta-tabs button i{font-style:normal;margin-right:7px}
+  .ta-step{border:0;padding:0;margin:0;min-width:0}
+  .ta-prompt h4{margin:0 0 4px}
+  .ta-prompt p{margin:0 0 16px;color:#43534a}
+  .field.invalid input,.field.invalid textarea,.field.invalid select{border-color:#b3261e;background:#fdf1f0}
+  .ta-review-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+  @media (max-width:640px){.ta-review-grid{grid-template-columns:1fr}}
+  .ta-review-grid button{text-align:left;border:2px solid var(--ink);background:var(--paper);padding:14px;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+  .ta-review-grid button span{display:block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+  .ta-review-grid button b{display:block;margin:5px 0 3px;font-size:1.02rem}
+  .ta-review-grid button small{color:#5c6b62}
+  .ta-review-grid button i{font-style:normal;font-weight:700;color:var(--brand);display:block;margin-top:8px}
+  .ta-checks label{display:flex;gap:10px;align-items:flex-start;border:2px solid #d8ded6;background:#fff;padding:13px;margin-bottom:10px;cursor:pointer}
+  .ta-checks label.bad{border-color:#b3261e;background:#fdf1f0}
+  .ta-checks input{margin-top:3px}
+  .ta-error{color:#b3261e;font-weight:700}
+  .ta-foot{display:flex;align-items:center;gap:16px;margin-top:20px;flex-wrap:wrap}
+  .ta-foot .spacer{flex:1}
+  .ta-back{border:2px solid var(--ink);background:var(--paper);padding:10px 18px;font-weight:700;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+  .ta-back:disabled{opacity:.38;cursor:not-allowed;box-shadow:none}
+  .ta-complete .tick{font-size:2rem;color:var(--brand)}
+  .ta-paid-banner{border:2px solid var(--brand);background:#eef5ee;padding:14px 18px;margin-bottom:18px}
+</style>
+<script src="/assets/trust-audit-form.js" defer></script>
 </head>
 <body>
 
@@ -41,93 +103,272 @@
   <div class="wrap">
     <a class="logo" href="/"><span class="mark"><i></i><i></i><i></i></span><span class="word">Readable<b>.</b></span></a>
     <nav class="site-nav">
-      <a href="/registry/">Registry</a>
-      <a href="/trust-audit/">Trust Audit</a>
+      <a href="#standard">The standard</a>
+      <a href="#process">Process</a>
       <a href="/business-systems/">Business Systems</a>
       <a href="/academy/">Academy</a>
-      <a href="/readiness/">AI Readiness</a>
-      <a href="/cohorts/">Cohorts</a>
-      <a href="/field-network/">Field Network</a>
-      <a class="cta" href="/trust-audit/">Apply</a>
+      <a class="cta" href="#apply">Apply</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Trust Audit</p>
-    <h1>The trust layer for AI search.</h1>
-    <p class="lead">AI systems are answering questions about your business right now — with whatever they can find. The Trust Audit is a human-reviewed evaluation that makes sure what they find is accurate, verifiable, and yours.</p>
+    <p class="kicker">Now accepting applications • Governed intake</p>
+    <p class="lead" style="margin-bottom:6px">The trust layer for AI search</p>
+    <h1>Be the business AI can <em>verify.</em></h1>
+    <p class="lead">Readable helps credible businesses become clear, consistent, and verifiable to the systems people increasingly use to make decisions.</p>
     <div class="btn-row">
-      <a class="btn btn-light" href="https://airtable.com/appio2HRVGqJEzZeP/shrIzu9C8sNPU6Gjx">Apply for the Trust Audit</a>
-      <a class="btn" style="background:transparent;border-color:#d9e8e1;color:#fff;box-shadow:4px 4px 0 #2a3f3a" href="/registry/">See the Registry</a>
+      <a class="btn btn-light" href="#process">See how review works ↓</a>
     </div>
+    <div class="apply-card mt" style="max-width:560px">
+      <p style="margin:0"><strong>✓ Selective by design.</strong> Payment covers the audit — not a guaranteed listing.</p>
+    </div>
+    <p class="note" style="color:#cfe3d4;margin-top:18px">Readable / Trust Audit 01—05 · <strong>R</strong> · Identity · Evidence · Consistency · Accountability · Built for proof, not popularity</p>
   </div>
 </section>
 
-<section class="block" id="dimensions">
+<section class="block" id="standard">
   <div class="wrap">
-    <p class="kicker">Five dimensions</p>
-    <h2>What we evaluate.</h2>
+    <p class="kicker">What Readable evaluates</p>
+    <h2>Trust is not a badge. It's an evidence trail.</h2>
+    <p class="lead">The audit looks beyond surface-level polish to determine whether a business is real, its public claims are supportable, and its information can be responsibly understood.</p>
     <div class="grid cols-3 mt">
-      <div class="card">
-        <h3>Identity</h3>
-        <p>Is this a real, verifiable business? We confirm the business exists, who operates it, and that its public identity holds together.</p>
-      </div>
-      <div class="card">
-        <h3>Authority</h3>
-        <p>Does the business demonstrate genuine standing in its field? We look for real work, real clients, and real public content — not claims of expertise.</p>
-      </div>
-      <div class="card">
-        <h3>Evidence</h3>
-        <p>Can the business's claims be checked? We verify that public statements are backed by observable facts, documentation, or references.</p>
-      </div>
-      <div class="card">
-        <h3>Consistency</h3>
-        <p>Does the story hold across every surface? We compare the website, public content, and listings for contradictions an AI system would trip over.</p>
-      </div>
-      <div class="card">
-        <h3>Accountability</h3>
-        <p>Is someone responsible? We confirm a named human stands behind the business and its claims — because trust needs an address.</p>
-      </div>
+      <div class="card"><p class="kicker">01</p><h3>Identity</h3><p>Can the business and people behind it be verified?</p></div>
+      <div class="card"><p class="kicker">02</p><h3>Authority</h3><p>Is it qualified to make the claims it publishes?</p></div>
+      <div class="card"><p class="kicker">03</p><h3>Evidence</h3><p>Do reliable sources support its core facts?</p></div>
+      <div class="card"><p class="kicker">04</p><h3>Consistency</h3><p>Do details agree across public channels?</p></div>
+      <div class="card"><p class="kicker">05</p><h3>Accountability</h3><p>Is someone responsible for corrections?</p></div>
     </div>
   </div>
 </section>
-
-<hr class="hr">
 
 <section class="block paper" id="process">
   <div class="wrap">
-    <p class="kicker">The process</p>
-    <h2>Human-reviewed, start to finish.</h2>
-    <ol class="num-list mt">
-      <li><strong>Application &amp; evidence.</strong> You apply and point us to your public presence — website, content, listings. Everything we evaluate is public.</li>
-      <li><strong>Evaluation.</strong> A human reviewer works through the five dimensions against your evidence, checking what AI systems would actually find.</li>
-      <li><strong>Findings &amp; remediation.</strong> You receive an honest findings summary: what passes, what needs work, and exactly what to fix. Claims that don't hold up are flagged — including predictive or guaranteed-outcome language.</li>
-      <li><strong>Decision.</strong> Pass, conditional, or not yet. Passing businesses are eligible for the Registry. The audit is the evaluation — a listing is earned, not bought.</li>
-    </ol>
+    <p class="kicker">A human-reviewed process</p>
+    <h2>Clear from application to outcome.</h2>
+    <p class="lead">You will know what is being reviewed, what evidence is missing, and what happens next — even when a business is not yet ready to pass.</p>
+    <div class="steps mt">
+      <div class="step"><span class="n">1</span><div><h3>Apply</h3><p>Map your business, public information, and the facts that matter.</p></div></div>
+      <div class="step"><span class="n">2</span><div><h3>Verify</h3><p>A reviewer checks identity, claims, sources, consistency, and disclosures.</p></div></div>
+      <div class="step"><span class="n">3</span><div><h3>Receive findings</h3><p>Get a clear outcome with reasons: passed, clarification needed, or not yet eligible.</p></div></div>
+      <div class="step"><span class="n">4</span><div><h3>Become Readable</h3><p>Businesses that pass earn placement and a structured trust profile.</p></div></div>
+    </div>
   </div>
 </section>
 
-<section class="block" id="terms">
-  <div class="wrap two-col">
-    <div>
-      <p class="kicker">Plain terms</p>
-      <h2>What the audit is — and isn't.</h2>
-      <ul class="check-list mt">
-        <li><strong>Payment covers the audit</strong> — the human time to evaluate your business thoroughly. The price is confirmed with you before any payment is taken.</li>
-        <li><strong>Not a guaranteed listing.</strong> Registry placement is earned by passing the evaluation.</li>
-        <li><strong>Not a ranking promise.</strong> We make your business legible to AI search; we don't control what any AI system says.</li>
-        <li><strong>Your assets stay yours.</strong> Access is by invitation — we never take passwords or ownership.</li>
-      </ul>
+<section class="block sage" id="apply">
+  <div class="wrap">
+    <p class="kicker">Apply to Readable</p>
+    <h2>Start with what is true.</h2>
+    <p class="lead">Most applicants finish in 8–12 minutes. Have your website, public profiles, and strongest evidence links ready.</p>
+
+    <div class="ta-paid-banner" id="ta-paid-banner" hidden>
+      <strong>Payment received.</strong> If you have not submitted your application yet, complete it below — a person reviews every application before any audit, payment, or registry decision.
     </div>
-    <div class="card">
-      <h3>Ready to be evaluated?</h3>
-      <p>Apply below. A human reviews every application — this is a governed intake, not an automated checkout.</p>
-      <div class="btn-row">
-        <a class="btn" href="https://airtable.com/appio2HRVGqJEzZeP/shrIzu9C8sNPU6Gjx">Apply for the Trust Audit</a>
+
+    <div class="apply-card mt">
+      <p style="margin:0 0 6px;font-size:1.3rem">◎</p>
+      <p style="margin:0"><strong>Draft locally. Submit securely.</strong></p>
+      <p class="note" style="margin:4px 0 0">Your draft stays in this browser until you submit it for human review.</p>
+    </div>
+
+    <div class="form-card mt">
+      <div class="ta-complete" id="ta-complete" hidden>
+        <p class="tick">✓</p>
+        <p class="kicker">Application received</p>
+        <h2><span id="ta-complete-business">Your business</span> is now in the review queue.</h2>
+        <p>Reference <strong id="ta-complete-ref">RECEIVED</strong>. A person will review the application before any audit, payment, or registry decision.</p>
+        <p>The audit fee is $500, paid once. Payment covers the audit — not a guaranteed listing.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://buy.stripe.com/aFa8wO9iAeMr8ozcyu4sE10">Pay the $500 audit fee</a>
+          <button class="btn" type="button" id="ta-review-answers" style="background:var(--paper);color:var(--ink)">Review answers</button>
+          <button class="btn" type="button" id="ta-start-over" style="background:var(--paper);color:var(--ink)">Start over</button>
+        </div>
       </div>
-      <p class="note mt">Prefer to look first? <a href="/registry/">Browse the Registry</a> to see what a listed business looks like.</p>
+
+      <div id="ta-wizard">
+        <div class="ta-head">
+          <div>
+            <small id="ta-step-label">Step 1 of 5</small>
+            <h3 id="ta-step-title">Business identity</h3>
+          </div>
+          <span class="ta-save" id="ta-save"><i></i><span id="ta-save-text">Saving…</span></span>
+        </div>
+        <div class="ta-progress"><i id="ta-progress-bar" style="width:20%"></i></div>
+        <div class="ta-tabs" id="ta-tabs">
+          <button type="button" data-goto="0" class="active"><i>01</i>Business</button>
+          <button type="button" data-goto="1" disabled><i>02</i>Presence</button>
+          <button type="button" data-goto="2" disabled><i>03</i>Meaning</button>
+          <button type="button" data-goto="3" disabled><i>04</i>Evidence</button>
+          <button type="button" data-goto="4" disabled><i>05</i>Review</button>
+        </div>
+
+        <form id="ta-form" novalidate>
+          <fieldset class="ta-step" data-step="0">
+            <div class="ta-prompt">
+              <h4>First, establish the business.</h4>
+              <p>Use details a reviewer can match against public records.</p>
+            </div>
+            <div class="field">
+              <label for="ta-business">Business name <span class="req">*</span></label>
+              <input type="text" id="ta-business" name="business" placeholder="Public-facing name">
+            </div>
+            <div class="field">
+              <label for="ta-legal">Legal business name</label>
+              <input type="text" id="ta-legal" name="legal" placeholder="Registered entity name">
+            </div>
+            <div class="field">
+              <label for="ta-website">Website URL <span class="req">*</span></label>
+              <input type="text" id="ta-website" name="website" placeholder="https://example.com">
+            </div>
+            <div class="field">
+              <label for="ta-industry">Industry <span class="req">*</span></label>
+              <select id="ta-industry" name="industry">
+                <option value="">Choose an industry</option>
+                <option>Professional services</option>
+                <option>Health &amp; wellness</option>
+                <option>Home &amp; construction</option>
+                <option>Retail &amp; ecommerce</option>
+                <option>Food &amp; hospitality</option>
+                <option>Technology</option>
+                <option>Education</option>
+                <option>Nonprofit</option>
+                <option>Real estate</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ta-region">City / region <span class="req">*</span></label>
+              <input type="text" id="ta-region" name="region" placeholder="Columbia, Missouri">
+            </div>
+          </fieldset>
+
+          <fieldset class="ta-step" data-step="1" hidden>
+            <div class="ta-prompt">
+              <h4>Who stands behind the information?</h4>
+              <p>Readable needs a real point of accountability and a map of your public presence.</p>
+            </div>
+            <div class="field">
+              <label for="ta-contact">Contact name <span class="req">*</span></label>
+              <input type="text" id="ta-contact" name="contact" placeholder="Full name">
+            </div>
+            <div class="field">
+              <label for="ta-role">Role / title <span class="req">*</span></label>
+              <input type="text" id="ta-role" name="role" placeholder="Founder, owner, director…">
+            </div>
+            <div class="field">
+              <label for="ta-email">Email <span class="req">*</span></label>
+              <input type="email" id="ta-email" name="email" placeholder="you@business.com">
+            </div>
+            <div class="field">
+              <label for="ta-phone">Phone</label>
+              <input type="text" id="ta-phone" name="phone" placeholder="(555) 555-0100">
+            </div>
+            <div class="field">
+              <label for="ta-content">Primary public content <span class="req">*</span></label>
+              <textarea id="ta-content" name="content" rows="4" placeholder="Where does your most complete, current information live?"></textarea>
+            </div>
+            <div class="field">
+              <label for="ta-profiles">Other public profile URLs</label>
+              <textarea id="ta-profiles" name="profiles" rows="3" placeholder="One URL per line"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="ta-step" data-step="2" hidden>
+            <div class="ta-prompt">
+              <h4>Define the facts that matter.</h4>
+              <p>Write plainly. A reviewer will test whether public sources support this description.</p>
+            </div>
+            <div class="field">
+              <label for="ta-offering">Primary product or service <span class="req">*</span></label>
+              <textarea id="ta-offering" name="offering" rows="3" placeholder="Describe the main outcome you provide, without slogans."></textarea>
+            </div>
+            <div class="field">
+              <label for="ta-audience">Who do you serve? <span class="req">*</span></label>
+              <input type="text" id="ta-audience" name="audience" placeholder="Customer or client group">
+            </div>
+            <div class="field">
+              <label for="ta-area">Where do you serve them? <span class="req">*</span></label>
+              <input type="text" id="ta-area" name="area" placeholder="Local, regional, national, online…">
+            </div>
+            <div class="field">
+              <label for="ta-facts">Three facts AI should get right <span class="req">*</span></label>
+              <textarea id="ta-facts" name="facts" rows="5" placeholder="1. We are…&#10;2. We provide…&#10;3. We are qualified by…"></textarea>
+            </div>
+            <div class="field">
+              <label for="ta-difference">Meaningful difference</label>
+              <textarea id="ta-difference" name="difference" rows="3" placeholder="A verifiable difference, not a tagline"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="ta-step" data-step="3" hidden>
+            <div class="ta-prompt">
+              <h4>Show the trail. Disclose the gaps.</h4>
+              <p>Strong evidence is independent, specific, current, and connected to the claim it supports.</p>
+            </div>
+            <div class="field">
+              <label for="ta-evidence">Strongest supporting evidence URLs <span class="req">*</span></label>
+              <textarea id="ta-evidence" name="evidence" rows="5" placeholder="One government, licensing, coverage, case-study, or source URL per line"></textarea>
+            </div>
+            <div class="field">
+              <label for="ta-credentials">Licenses, certifications, or registrations</label>
+              <textarea id="ta-credentials" name="credentials" rows="3" placeholder="Name, issuer, and current status"></textarea>
+            </div>
+            <div class="field">
+              <label for="ta-disclosures">Material disclosures</label>
+              <textarea id="ta-disclosures" name="disclosures" rows="4" placeholder="Disputes, regulatory actions, ownership changes, expired credentials, or public contradictions. Write “None known” when applicable."></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="ta-step" data-step="4" hidden>
+            <div class="ta-prompt">
+              <h4>Review before you finish.</h4>
+              <p>Submission creates a timestamped application for human review.</p>
+            </div>
+            <div class="ta-review-grid">
+              <button type="button" data-goto="0"><span>Business</span><b id="ta-sum-business">—</b><small id="ta-sum-business-sub">—</small><i>Edit</i></button>
+              <button type="button" data-goto="1"><span>Accountability</span><b id="ta-sum-contact">—</b><small id="ta-sum-contact-sub">—</small><i>Edit</i></button>
+              <button type="button" data-goto="2"><span>Core meaning</span><b id="ta-sum-offering">—</b><small id="ta-sum-audience">—</small><i>Edit</i></button>
+              <button type="button" data-goto="3"><span>Evidence</span><b id="ta-sum-evidence">—</b><small>Evidence links included</small><i>Edit</i></button>
+            </div>
+            <div class="ta-checks">
+              <label id="ta-check-accurate"><input type="checkbox" name="accurate"><span><b>I attest that this application is accurate.</b> I am authorized to submit it and have not knowingly omitted material information.</span></label>
+              <label id="ta-check-verify"><input type="checkbox" name="verify"><span><b>I consent to independent verification.</b> Readable may review public sources and request clarification.</span></label>
+              <label id="ta-check-terms"><input type="checkbox" name="terms"><span><b>I understand the commercial terms.</b> Payment covers the audit; it does not guarantee passing, placement, or a favorable finding.</span></label>
+            </div>
+            <p class="ta-error" id="ta-attest-error" hidden>Please accept all three statements.</p>
+          </fieldset>
+
+          <p class="ta-error" id="ta-error" hidden></p>
+
+          <div class="ta-foot">
+            <button type="button" class="ta-back" id="ta-back" disabled>← Back</button>
+            <span class="note">* Required</span>
+            <span class="spacer"></span>
+            <button type="button" class="btn" id="ta-next">Continue →</button>
+            <button type="submit" class="btn" id="ta-submit" hidden>Submit application ✓</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="apply-card mt">
+      <p style="margin:0 0 6px"><strong>The audit fee is $500, paid once.</strong></p>
+      <p class="note" style="margin:0 0 14px">Selective by design. Payment covers the audit — not a guaranteed listing. A person reviews every application before any audit, payment, or registry decision.</p>
+      <a class="btn" href="https://buy.stripe.com/aFa8wO9iAeMr8ozcyu4sE10">Pay the $500 audit fee</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="after">
+  <div class="wrap">
+    <p class="kicker">After the audit</p>
+    <h2>Passing is a placement, not a badge.</h2>
+    <p class="lead">Businesses that pass earn placement in the Readable Registry and a structured trust profile — the canonical description AI systems can cite. Businesses that are not yet ready get findings and a path, not a sales pitch.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://readable.tabronmerryhill.com/registry/">See the Registry</a>
+      <a class="btn" href="/academy/">Prepare with the Academy</a>
     </div>
   </div>
 </section>
@@ -141,19 +382,17 @@
       </div>
       <div>
         <h4>Paths</h4>
-        <a href="/registry/">Registry</a>
-        <a href="/trust-audit/">Trust Audit</a>
+        <a href="/">AI Readiness</a>
+        <a href="/cohorts/">Cohorts</a>
         <a href="/business-systems/">Business Systems</a>
-        <a href="/field-network/">Field Network</a>
+        <a href="/trust-audit/">Trust Audit</a>
       </div>
       <div>
         <h4>Learn</h4>
         <a href="/academy/">Academy</a>
-        <a href="/academy/apply/">Academy enrollment</a>
-        <a href="/readiness/">AI Readiness</a>
-        <a href="/readiness/assessment/">Readiness assessment</a>
-        <a href="/cohorts/">Cohorts</a>
-        <a href="/partner-intake/">Partner intake</a>
+        <a href="https://readable.tabronmerryhill.com/registry/">Registry</a>
+        <a href="https://readable.tabronmerryhill.com/readiness/assessment/">Readiness assessment</a>
+        <a href="https://readable.tabronmerryhill.com/partner-intake/">Partner intake</a>
       </div>
       <div>
         <h4>Contact</h4>
@@ -164,6 +403,10 @@
     </div>
     <div class="fine">
       <span>© 2026 Readable · Tabron Merryhill Systems Division, Columbia, MO</span>
+      <span>Founded by Tabron Merryhill</span>
+    </div>
+    <div class="fine">
+      <span>Tabron Merryhill — Systems engineer working at the intersection of AI, institutions, trust, workforce readiness, and community development.</span>
       <span>AI access alone does not create capacity.</span>
     </div>
   </div>
