@@ -3,34 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Readable Academy — Learn to work with AI safely | Readable</title>
-<meta name="description" content="Readable Academy: AI-governed learning environments where professionals learn to evaluate AI, govern it, and verify it. Founding cohort launches January 4, 2027.">
-<link rel="canonical" href="https://readable.tabronmerryhill.com/academy/">
+<title>Readable Academy | Readable</title>
+<meta name="description" content="Readable Academy equips people, businesses, and communities to use AI practically, safely, and responsibly — then turn that learning into work a human can review.">
+<meta name="author" content="Tabron Merryhill">
+<meta name="creator" content="Tabron Merryhill">
+<link rel="canonical" href="https://trustaudit.tabronmerryhill.com/academy/">
 <meta property="og:site_name" content="Readable">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Readable Academy — Learn to work with AI safely.">
-<meta property="og:description" content="Readable Academy: AI-governed learning environments where professionals learn to evaluate AI and govern it.">
-<meta property="og:url" content="https://readable.tabronmerryhill.com/academy/">
+<meta property="og:title" content="Readable Academy | Readable">
+<meta property="og:description" content="Build the capacity to use AI — without losing human judgment.">
+<meta property="og:url" content="https://trustaudit.tabronmerryhill.com/academy/">
 <meta property="og:image" content="https://readable.tabronmerryhill.com/assets/og-readable.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Readable Academy — Learn to work with AI safely.">
-<meta name="twitter:description" content="Readable Academy: AI-governed learning environments where professionals learn to evaluate AI and govern it.">
+<meta name="twitter:title" content="Readable Academy | Readable">
+<meta name="twitter:description" content="Practical AI readiness learning, human-reviewed.">
 <meta name="twitter:image" content="https://readable.tabronmerryhill.com/assets/og-readable.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Readable Academy",
-  "provider": {
-    "@type": "Organization",
-    "name": "Readable",
-    "url": "https://readable.tabronmerryhill.com/"
-  },
-  "description": "AI-governed learning environments: courses, cohorts, and capstone review.",
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://trustaudit.tabronmerryhill.com/#organization",
+      "name": "Readable",
+      "url": "https://trustaudit.tabronmerryhill.com/",
+      "founder": { "@id": "https://trustaudit.tabronmerryhill.com/#founder" },
+      "email": "mailto:tabron@tabronmerryhill.com",
+      "areaServed": { "@type": "Country", "name": "United States" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://trustaudit.tabronmerryhill.com/#founder",
+      "name": "Tabron Merryhill",
+      "jobTitle": "Systems engineer",
+      "description": "Systems engineer working at the intersection of AI, institutions, trust, workforce readiness, and community development."
+    },
+    {
+      "@type": "Service",
+      "name": "Readable Academy",
+      "provider": { "@id": "https://trustaudit.tabronmerryhill.com/#organization" },
+      "description": "Governed learning environment for practical AI readiness: coursework, capstones, and human-reviewed completion.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Readable Academy enrollment",
+        "itemListElement": [
+          { "@type": "Offer", "name": "Founding Cohort — Early-Bird", "price": "1500", "priceCurrency": "USD", "url": "https://buy.stripe.com/eVq28q9iA9s7cEPcyu4sE09" },
+          { "@type": "Offer", "name": "Founding Cohort — December Rate", "price": "2000", "priceCurrency": "USD", "url": "https://buy.stripe.com/9B65kC1Q847NcEPbuq4sE08" },
+          { "@type": "Offer", "name": "Founding Cohort — Standard", "price": "2500", "priceCurrency": "USD", "url": "https://buy.stripe.com/3cI5kCamE6fVdITdCy4sE0b" },
+          { "@type": "Offer", "name": "Academy Individual Self-Paced", "price": "1000", "priceCurrency": "USD", "url": "https://buy.stripe.com/aFa14mgL27jZdIT6a64sE07" },
+          { "@type": "Offer", "name": "Academy Team Pack (5 seats)", "price": "5000", "priceCurrency": "USD", "url": "https://buy.stripe.com/dRm9AS0M46fV34f1TQ4sE06" },
+          { "@type": "Offer", "name": "Academy Additional Seat", "price": "750", "priceCurrency": "USD", "url": "https://buy.stripe.com/4gMbJ066ogUz0W741Y4sE0a" },
+          { "@type": "Offer", "name": "Academy Department License", "price": "15000", "priceCurrency": "USD", "url": "https://buy.stripe.com/9B6eVccuM33J6gr7ea4sE0c" },
+          { "@type": "Offer", "name": "Private Company Delivery", "price": "25000", "priceCurrency": "USD", "url": "https://buy.stripe.com/9B66oG2Uc9s7dIT41Y4sE0f" }
+        ]
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="/assets/site.css">
@@ -41,166 +69,246 @@
   <div class="wrap">
     <a class="logo" href="/"><span class="mark"><i></i><i></i><i></i></span><span class="word">Readable<b>.</b></span></a>
     <nav class="site-nav">
-      <a href="/registry/">Registry</a>
-      <a href="/trust-audit/">Trust Audit</a>
+      <a href="/">AI Readiness</a>
+      <a href="/cohorts/">Cohorts</a>
       <a href="/business-systems/">Business Systems</a>
       <a href="/academy/">Academy</a>
-      <a href="/readiness/">AI Readiness</a>
-      <a href="/cohorts/">Cohorts</a>
-      <a href="/field-network/">Field Network</a>
-      <a class="cta" href="/trust-audit/">Apply</a>
+      <a href="/trust-audit/">Trust Audit</a>
+      <a class="cta" href="/trust-audit/#apply">Apply</a>
     </nav>
   </div>
 </header>
 
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Readable Academy · Enrollment open</p>
-    <h1>Learn to work with AI safely.</h1>
-    <p class="lead">AI-governed learning environments where professionals develop — and fail safely. Evaluate it, govern it, verify it: the judgment your organization will depend on, practiced before it counts.</p>
-    <div class="btn-row">
-      <a class="btn btn-light" href="/academy/apply/">Enroll your organization</a>
-      <a class="btn" style="background:transparent;border-color:#d9e8e1;color:#fff;box-shadow:4px 4px 0 #2a3f3a" href="#cohort">Founding cohort</a>
-    </div>
+    <p class="kicker">Enrollment open • Readable Academy</p>
+    <h1>Build the capacity to use AI — <em>without losing human judgment.</em></h1>
+    <p class="lead">Readable Academy equips people, businesses, and communities to use AI practically, safely, and responsibly — then turn that learning into work a human can review.</p>
+    <p><strong>The standard:</strong> Useful work. Verified sources. Protected information. Clear human contribution. Accountable human review.</p>
+    <p class="note" style="color:#cfe3d4">Readable / Academy Community Core v1.0 · Learn · Apply · Verify · Revise · Review · Human-reviewed learning — Capacity → Evidence → Opportunity</p>
   </div>
 </section>
 
-<section class="block" id="idea">
-  <div class="wrap two-col">
-    <div>
-      <p class="kicker">The core idea</p>
-      <h2>Governed learning, human review.</h2>
-      <p class="lead">Most AI training teaches features and prompts. The Academy teaches judgment: when AI is appropriate, how to design a workflow around it, and how to verify what it produces.</p>
-      <p>Every module is human-reviewed. Completion means demonstrating the work against a six-criteria standard — not watching videos. Graduates earn a human-reviewed Certificate of Completion.</p>
-    </div>
-    <div class="card">
-      <span class="badge">Founding cohort</span>
-      <h3>Capstone and Human Review</h3>
-      <p><strong>Launches Monday, January 4, 2027.</strong> Buy in 2026. Twenty seats max — a finite live cohort, not manufactured scarcity.</p>
-      <p>Five capstone objectives: evaluate whether and where AI fits a bounded problem; design a documented AI-assisted workflow; evaluate outputs against evidence; revise based on feedback; transfer the principles to unfamiliar scenarios.</p>
-      <a class="go" href="#cohort">See pricing →</a>
-    </div>
-  </div>
-</section>
-
-<hr class="hr">
-
-<section class="block paper" id="modules">
+<section class="block" id="core-idea">
   <div class="wrap">
-    <p class="kicker">The program</p>
-    <h2>Four modules. One standard.</h2>
+    <p class="kicker">The core idea</p>
+    <h2>AI access is not enough. <em>People need capacity.</em></h2>
+    <p class="lead">Access to a tool does not teach someone when to trust it, how to verify it, or how to use it without exposing sensitive information.</p>
+    <p>Readable Academy creates a governed learning environment where people can practice, make mistakes, revise their work, and demonstrate what they can responsibly do.</p>
+  </div>
+</section>
+
+<section class="block paper" id="pathways">
+  <div class="wrap">
+    <p class="kicker">Two ways into the Academy</p>
+    <h2>Choose the readiness you need to build.</h2>
+    <p class="lead">Each pathway produces evidence — not just attendance. Participation never guarantees employment, Trust Audit passage, directory admission, or selection by an AI system.</p>
     <div class="grid cols-2 mt">
       <div class="card">
-        <p class="kicker">Module 1</p>
-        <h3>Foundations + Safety</h3>
-        <p>What AI systems are, what they can and cannot do, and where the risks live — data exposure, confident errors, and consequential decisions. Safety before speed.</p>
+        <p class="kicker">01 · For businesses</p>
+        <h3>Founding 100 · 2026 — Make my business Readable.</h3>
+        <p>Prepare your organization for AI readability, a governed Trust Audit, and a documented path toward the Readable Registry.</p>
+        <ul class="check-list">
+          <li>Clarify organizational identity</li>
+          <li>Map public claims and evidence</li>
+          <li>Improve machine readability</li>
+          <li>Prepare for accountable review</li>
+        </ul>
+        <p><a href="/trust-audit/" style="font-weight:700;color:var(--brand);text-decoration:none;border-bottom:2px solid var(--bright)">Start the Trust Audit path ↗</a></p>
+        <p class="note">Open to the first 100 organizations.</p>
       </div>
       <div class="card">
-        <p class="kicker">Module 2</p>
-        <h3>Prompting + Verification</h3>
-        <p>Directing AI systems well — and then checking the work. Every output gets evaluated against evidence: accept, revise, reject, or escalate.</p>
-      </div>
-      <div class="card">
-        <p class="kicker">Module 3</p>
-        <h3>Practical Application</h3>
-        <p>Real workflows from your actual work: recurring writing, research, coordination, reporting. Built, tested, and documented with human review at every step.</p>
-      </div>
-      <div class="card">
-        <p class="kicker">Module 4</p>
-        <h3>Capstone + Human Review</h3>
-        <p>The capstone: evaluate whether AI fits a bounded problem, design the documented workflow, verify the outputs, revise on feedback, and defend the result to a human reviewer.</p>
+        <p class="kicker">02 · For individuals</p>
+        <h3>Academy Individual — Learn at your own pace.</h3>
+        <p>The same governed standard, self-paced: foundations, safety, prompting, verification, and a practical capstone reviewed by a human.</p>
+        <ul class="check-list">
+          <li>Full Community Core curriculum</li>
+          <li>Safety assessment and responsible-use acknowledgment</li>
+          <li>Capstone with documented human review</li>
+          <li>Certificate of Completion when the standard is met</li>
+        </ul>
+        <p><a href="https://buy.stripe.com/aFa14mgL27jZdIT6a64sE07" style="font-weight:700;color:var(--brand);text-decoration:none;border-bottom:2px solid var(--bright)">Enroll individually — $1,000 ↗</a></p>
+        <p class="note">Self-paced. Human review still gates completion.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="block green" id="cohort">
+<section class="block" id="coursework">
   <div class="wrap">
-    <p class="kicker">Founding cohort · January 2027</p>
-    <h2>Buy in 2026. Learn in January.</h2>
-    <p class="lead">The founding cohort of <strong>Capstone and Human Review</strong> launches Monday, January 4, 2027. Enrollment closes January 3, 2027. Twenty seats.</p>
-    <table class="spec" style="color:#fff">
-      <tr><th style="color:var(--mint)">Window</th><th style="color:var(--mint)">Price per seat</th><th style="color:var(--mint)">Note</th></tr>
-      <tr><td>Through Dec 10, 2026</td><td><strong>$1,500</strong></td><td>Early-bird</td></tr>
-      <tr><td>Dec 11 – Dec 31, 2026</td><td><strong>$2,000</strong></td><td>December rate</td></tr>
-      <tr><td>From Jan 1, 2027</td><td><strong>$2,500</strong></td><td>Standard</td></tr>
-    </table>
-    <div class="btn-row"><a class="btn btn-light" href="/academy/apply/">Enroll now</a></div>
+    <p class="kicker">What participants actually do</p>
+    <h2>Coursework that produces observable evidence.</h2>
+    <p class="lead">Every module ends in work a participant can explain and a reviewer can inspect. The goal is not to memorize AI vocabulary. It is to demonstrate safe, useful, accountable practice.</p>
+    <div class="grid cols-2 mt">
+      <div class="card"><p class="kicker">Module 01</p><h3>Foundations + Safety</h3><p>Evaluate AI responses for hallucinations, unsafe requests, misinformation, sensitive data, and decisions that must remain human.</p><p><strong>Evidence produced:</strong> Safety assessment + responsible-use acknowledgment</p></div>
+      <div class="card"><p class="kicker">Module 02</p><h3>Prompting + Verification</h3><p>Repair a weak prompt, add context and constraints, verify material claims, compare sources, check freshness, and correct the output.</p><p><strong>Evidence produced:</strong> Prompt-improvement worksheet + source-verification record</p></div>
+      <div class="card"><p class="kicker">Module 03</p><h3>Practical Application</h3><p>Build a bounded AI-assisted workflow for education, employment, work, small business, ministry, research, or community leadership.</p><p><strong>Evidence produced:</strong> Pathway-specific applied artifact</p></div>
+      <div class="card"><p class="kicker">Module 04</p><h3>Capstone + Review</h3><p>Document the problem, prompts, sources, privacy precautions, AI contribution, human contribution, feedback, and revisions.</p><p><strong>Evidence produced:</strong> Final project + human review record</p></div>
+    </div>
   </div>
 </section>
 
-<section class="block" id="pricing">
+<section class="block paper" id="completion">
   <div class="wrap">
-    <p class="kicker">All the ways in</p>
-    <h2>Academy pricing.</h2>
+    <p class="kicker">To complete the program</p>
+    <h2>The work must be finished, revised, and human-approved.</h2>
+    <ol class="num-list mt">
+      <li>Complete at least 75% of required instruction or approved makeup work.</li>
+      <li>Complete the safety assessment and responsible-use acknowledgment.</li>
+      <li>Submit prompt-improvement, source-verification, and privacy exercises.</li>
+      <li>Complete a pathway-specific practical exercise.</li>
+      <li>Submit and revise the capstone after feedback.</li>
+      <li>Receive documented human completion approval.</li>
+    </ol>
+    <p class="kicker mt">Example capstones</p>
+    <h3>Real work for a defined need.</h3>
+    <p>Projects adapt to the participant's goals while preserving the same verification, privacy, human-contribution, and review standards.</p>
+    <div class="grid cols-3 mt">
+      <div class="card"><p>01 · Résumé-development workflow</p></div>
+      <div class="card"><p>02 · Small-business customer response system</p></div>
+      <div class="card"><p>03 · Church or nonprofit communications workflow</p></div>
+      <div class="card"><p>04 · Source-checked research brief</p></div>
+      <div class="card"><p>05 · Scholarship or education-planning assistant</p></div>
+      <div class="card"><p>06 · Community-resource information guide</p></div>
+    </div>
+    <p class="kicker mt">The human review looks for</p>
+    <ul class="check-list">
+      <li>Problem definition</li>
+      <li>Prompt + workflow design</li>
+      <li>Source verification</li>
+      <li>Privacy + safety</li>
+      <li>Human judgment + revision</li>
+      <li>Practical usefulness</li>
+      <li>Clear AI / human contribution</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="certificate">
+  <div class="wrap">
+    <p class="kicker">Human-reviewed credential</p>
+    <h2>Certificate of Completion in Practical AI Readiness</h2>
+    <p class="lead">Participants who meet the governed completion standard can earn a verifiable Certificate of Completion. It records demonstrated applied learning without implying licensure, accreditation, professional certification, or guaranteed employment.</p>
+    <div class="apply-card mt" style="max-width:520px">
+      <p class="kicker">Readable Academy Community Core · v1.0</p>
+      <p style="font-size:2rem;font-weight:800;margin:6px 0;color:var(--brand)">R</p>
+      <h3 style="margin:0 0 6px">Practical AI Readiness</h3>
+      <p class="note">Completion · Applied work · Human review</p>
+    </div>
+    <p class="note mt">Credential issuance remains a human authority decision.</p>
+  </div>
+</section>
+
+<section class="block paper" id="access">
+  <div class="wrap">
+    <p class="kicker">Designed for wider access</p>
+    <h2>Built for people commonly left outside the opportunity.</h2>
+    <div class="grid cols-4 mt">
+      <div class="card"><p>01 · Youth 13–17</p></div>
+      <div class="card"><p>02 · Young adults</p></div>
+      <div class="card"><p>03 · Job seekers</p></div>
+      <div class="card"><p>04 · Small-business owners</p></div>
+      <div class="card"><p>05 · Faith communities</p></div>
+      <div class="card"><p>06 · Community leaders</p></div>
+      <div class="card"><p>07 · Older adults</p></div>
+      <div class="card"><p>08 · Veterans</p></div>
+      <div class="card"><p>09 · Justice-impacted people</p></div>
+      <div class="card"><p>10 · People with disabilities</p></div>
+      <div class="card"><p>11 · Immigrant and refugee communities</p></div>
+      <div class="card"><p>12 · Rural communities</p></div>
+    </div>
+    <p class="mt">Programs can account for accessibility, language, device and internet needs while preserving the same learning outcomes. Youth participation requires age-appropriate safeguards and guardian consent where applicable.</p>
+  </div>
+</section>
+
+<section class="block" id="partners">
+  <div class="wrap">
+    <p class="kicker">For schools, churches, nonprofits + community organizations</p>
+    <h2>Bring a governed AI learning environment to the people you serve.</h2>
+    <p class="lead">Readable works with partners that can host, sponsor, refer, or co-deliver a cohort. We adapt the practical pathway while preserving safety, verification, accessibility, and human-review standards.</p>
+    <div class="grid cols-3 mt">
+      <div class="card"><p class="kicker">Host</p><h3>Provide the room or community.</h3><p>Bring together a cohort and help define the practical needs participants want to address.</p></div>
+      <div class="card"><p class="kicker">Sponsor</p><h3>Fund access to the program.</h3><p>Support seats, devices, connectivity, accessibility, or a full community cohort.</p></div>
+      <div class="card"><p class="kicker">Refer</p><h3>Connect people to opportunity.</h3><p>Route participants who can benefit from safe, applied AI readiness and human-reviewed work.</p></div>
+    </div>
+    <div class="btn-row"><a class="btn" href="https://readable.tabronmerryhill.com/partner-intake/">Start a partner conversation ↗</a></div>
+  </div>
+</section>
+
+<section class="block paper" id="pricing">
+  <div class="wrap">
+    <p class="kicker">Enrollment &amp; pricing</p>
+    <h2>Founding Cohort enrollment</h2>
+    <div class="price-grid">
+      <div class="price featured">
+        <p class="kicker on-dark">Early-bird</p>
+        <h3>Founding Cohort — Early-Bird</h3>
+        <p class="amount">$1,500</p>
+        <p class="note">one time</p>
+        <a class="btn btn-light" href="https://buy.stripe.com/eVq28q9iA9s7cEPcyu4sE09">Enroll — Early-Bird</a>
+      </div>
+      <div class="price">
+        <p class="kicker">December rate</p>
+        <h3>Founding Cohort — December</h3>
+        <p class="amount">$2,000</p>
+        <p class="note">one time</p>
+        <a class="btn" href="https://buy.stripe.com/9B65kC1Q847NcEPbuq4sE08">Enroll — December rate</a>
+      </div>
+      <div class="price">
+        <p class="kicker">Standard</p>
+        <h3>Founding Cohort — Standard</h3>
+        <p class="amount">$2,500</p>
+        <p class="note">one time</p>
+        <a class="btn" href="https://buy.stripe.com/3cI5kCamE6fVdITdCy4sE0b">Enroll — Standard</a>
+      </div>
+    </div>
+    <h2 class="mt">Academy enrollment options</h2>
     <div class="price-grid">
       <div class="price">
         <p class="kicker">Individual</p>
-        <h3>Self-paced</h3>
+        <h3>Academy Individual Self-Paced</h3>
         <p class="amount">$1,000</p>
-        <p class="note">one-time · pure self-study</p>
-        <ul>
-          <li>All four modules</li>
-          <li>Human-reviewed capstone</li>
-          <li>Certificate of Completion</li>
-        </ul>
-      </div>
-      <div class="price featured">
-        <p class="kicker on-dark">Teams</p>
-        <h3>Team seats</h3>
-        <p class="amount">$5,000</p>
-        <p class="note">5 seats · then $750/seat for seats 6–10 (max 10)</p>
-        <ul>
-          <li>Everything in Individual, per seat</li>
-          <li>Shared cohort discussions</li>
-          <li>Team progress visibility</li>
-        </ul>
-        <a class="btn btn-light" href="/academy/apply/">Enroll a team</a>
+        <p class="note">one time</p>
+        <a class="btn" href="https://buy.stripe.com/aFa14mgL27jZdIT6a64sE07">Enroll — Individual</a>
       </div>
       <div class="price">
-        <p class="kicker">Enterprise</p>
-        <h3>Department license</h3>
+        <p class="kicker">Team</p>
+        <h3>Academy Team Pack (5 seats)</h3>
+        <p class="amount">$5,000</p>
+        <p class="note">one time</p>
+        <a class="btn" href="https://buy.stripe.com/dRm9AS0M46fV34f1TQ4sE06">Enroll — Team Pack</a>
+      </div>
+      <div class="price">
+        <p class="kicker">Seat</p>
+        <h3>Academy Additional Seat</h3>
+        <p class="amount">$750</p>
+        <p class="note">one time</p>
+        <a class="btn" href="https://buy.stripe.com/4gMbJ066ogUz0W741Y4sE0a">Add a seat</a>
+      </div>
+      <div class="price">
+        <p class="kicker">Department</p>
+        <h3>Department License</h3>
         <p class="amount">$15,000<span class="note">/mo</span></p>
-        <p class="note">per department · always-on</p>
-        <ul>
-          <li>Embedded, always-on learning environment</li>
-          <li>Custom workflows from your operations</li>
-          <li>Ongoing human review</li>
-        </ul>
+        <p class="note">recurring</p>
+        <a class="btn" href="https://buy.stripe.com/9B6eVccuM33J6gr7ea4sE0c">License a department</a>
+      </div>
+      <div class="price">
+        <p class="kicker">Private</p>
+        <h3>Private Company Delivery</h3>
+        <p class="amount">$25,000</p>
+        <p class="note">one time</p>
+        <a class="btn" href="https://buy.stripe.com/9B66oG2Uc9s7dIT41Y4sE0f">Book private delivery</a>
       </div>
     </div>
-    <div class="card mt" style="max-width:720px">
-      <p class="kicker">Live</p>
-      <h3>Private company delivery — $25,000</h3>
-      <p>We deliver the program inside your organization: your workflows, your people, your constraints. Quoted and scheduled around your operations.</p>
-      <a class="go" href="/academy/apply/">Request private delivery →</a>
-    </div>
+    <p class="note mt">Payment enrolls you or reserves your seat; completion still requires the governed standard above — finished, revised, and human-approved work.</p>
   </div>
 </section>
 
-<hr class="hr">
-
-<section class="block paper" id="audiences">
+<section class="block" id="closing">
   <div class="wrap">
-    <p class="kicker">Who it's for</p>
-    <h2>Built for people with real work.</h2>
-    <div class="grid cols-4 mt">
-      <div class="card"><h3>Operators</h3><p>People who run the day-to-day and need AI to hold up under pressure.</p></div>
-      <div class="card"><h3>Managers</h3><p>Leaders deciding where AI belongs — and where it doesn't.</p></div>
-      <div class="card"><h3>Analysts</h3><p>Research-heavy roles where verification is the job.</p></div>
-      <div class="card"><h3>Communicators</h3><p>Marketing, comms, and content roles under AI pressure.</p></div>
-      <div class="card"><h3>Nonprofit staff</h3><p>Stretched teams who need capacity, not another initiative.</p></div>
-      <div class="card"><h3>Educators</h3><p>Teachers and staff navigating AI with students.</p></div>
-      <div class="card"><h3>Municipal staff</h3><p>Public servants where trust and accuracy are non-negotiable.</p></div>
-      <div class="card"><h3>Founders</h3><p>Owners who want leverage without losing judgment.</p></div>
-    </div>
-    <h3 class="mt">Partner with us.</h3>
-    <div class="grid cols-3 mt">
-      <div class="card"><h3>Host</h3><p>Bring the Academy to your organization or community as a hosted cohort.</p></div>
-      <div class="card"><h3>Sponsor</h3><p>Fund seats for people and organizations that need this and can't pay full price.</p></div>
-      <div class="card"><h3>Refer</h3><p>Connect us with teams who should be learning this. We'll take it from there.</p></div>
-    </div>
-    <div class="btn-row"><a class="btn" href="/academy/apply/">Start enrollment</a></div>
+    <p class="kicker">Start outreach now</p>
+    <h2>Which conversation are you ready to begin?</h2>
+    <p class="note">Readable Academy does not guarantee employment, admissions, funding, Trust Audit passage, directory placement, or professional certification.</p>
   </div>
 </section>
 
@@ -213,19 +321,17 @@
       </div>
       <div>
         <h4>Paths</h4>
-        <a href="/registry/">Registry</a>
-        <a href="/trust-audit/">Trust Audit</a>
+        <a href="/">AI Readiness</a>
+        <a href="/cohorts/">Cohorts</a>
         <a href="/business-systems/">Business Systems</a>
-        <a href="/field-network/">Field Network</a>
+        <a href="/trust-audit/">Trust Audit</a>
       </div>
       <div>
         <h4>Learn</h4>
         <a href="/academy/">Academy</a>
-        <a href="/academy/apply/">Academy enrollment</a>
-        <a href="/readiness/">AI Readiness</a>
-        <a href="/readiness/assessment/">Readiness assessment</a>
-        <a href="/cohorts/">Cohorts</a>
-        <a href="/partner-intake/">Partner intake</a>
+        <a href="https://readable.tabronmerryhill.com/registry/">Registry</a>
+        <a href="https://readable.tabronmerryhill.com/readiness/assessment/">Readiness assessment</a>
+        <a href="https://readable.tabronmerryhill.com/partner-intake/">Partner intake</a>
       </div>
       <div>
         <h4>Contact</h4>
@@ -236,6 +342,10 @@
     </div>
     <div class="fine">
       <span>© 2026 Readable · Tabron Merryhill Systems Division, Columbia, MO</span>
+      <span>Founded by Tabron Merryhill</span>
+    </div>
+    <div class="fine">
+      <span>Tabron Merryhill — Systems engineer working at the intersection of AI, institutions, trust, workforce readiness, and community development.</span>
       <span>AI access alone does not create capacity.</span>
     </div>
   </div>
