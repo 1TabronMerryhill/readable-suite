@@ -157,6 +157,45 @@ const FORMS = {
       contactTemplate: "Verdict: {verdict} ({score}) — {intervention}. Contact: {email} ({name}, {role}).",
     },
   },
+  "trust-audit": {
+    table: "tbl0FK8eki2IP45Q4", // Applicants
+    map: {
+      business: "flduXZIKSsivHCJM6", // Business Name
+      contact: "fldKevuSRkp4eCzan", // Contact Name
+      email: "fld0JLUu5yc0kqzGs", // Email
+      phone: "fldM4WcHbft0eCZge", // Phone
+      website: "fld4vBPSqQLwbIie2", // Website URL
+      industry: "flduqqmX3uecW0xNV", // Industry
+      region: "fldLbLkY33zP4X2IL", // City / Region
+      content: "fldNjzjZYFJNLwUWO", // Primary Public Content
+      offering: "fldkgDFedkHouYUAh", // Products / Services
+      audience: "fldCaoB880UOPZG1U", // Ideal Customer
+      facts: "fld1dX6xbtiguXypp", // Canonical Description
+      difference: "fldL8adQpvo9Aexbh", // What Makes You Different
+      evidence: "fldA7ACQt6G1p6pVB", // Verification / Evidence
+      consent: "fldAGu3qtFiTrYF8L", // Consent Acknowledged (checkbox)
+    },
+    statics: { flduApyHf0yefCpHh: "New Application" }, // Audit Status
+    timestamps: ["fldXHvUdBUSQ8pysW"], // Date Applied (date-only field)
+    required: ["business", "website", "industry", "region", "contact", "role", "email", "content", "offering", "audience", "area", "facts", "evidence"],
+    requiredTrue: ["consent"],
+    // Applicants has no column for these: they ride as labeled lines
+    // appended to Verification / Evidence (see appendNotes in buildFields).
+    appendNotes: {
+      field: "fldA7ACQt6G1p6pVB", // Verification / Evidence
+      entries: [
+        { key: "legal", label: "Legal business name" },
+        { key: "role", label: "Contact role" },
+        { key: "area", label: "Service area" },
+        { key: "profiles", label: "Other public profiles" },
+        { key: "credentials", label: "Credentials" },
+        { key: "disclosures", label: "Material disclosures" },
+        { key: "accurate", label: "Attested accurate" },
+        { key: "verify", label: "Consented to verification" },
+        { key: "terms", label: "Understood commercial terms" },
+      ],
+    },
+  },
   "subscribe": {
     base: "appHDR9CU6WjHYZdy", // SPIN Operating Control Center (not the Readable base)
     table: "tblQGrrB2GN1rjxi2", // List Subscribers
@@ -299,6 +338,7 @@ const FORMS = {
 const CORS_ORIGINS = new Set([
   "https://daymarket.tabronmerryhill.com",
   "https://readable.tabronmerryhill.com",
+  "https://trustaudit.tabronmerryhill.com",
 ]);
 function corsHeaders(event) {
   const h = (event && event.headers) || {};
@@ -370,6 +410,21 @@ function buildFields(def, fields) {
         })
         .filter(Boolean);
       if (lines.length) out[def.compose.notesField] = lines.join("\n");
+    }
+  }
+  // appendNotes: labeled lines appended to a field the map already filled
+  // (used by forms whose table has no dedicated column for every answer).
+  if (def.appendNotes) {
+    const lines = (def.appendNotes.entries || [])
+      .map((n) => {
+        const v = fields[n.key];
+        const s = v === undefined || v === null ? "" : v.toString().trim();
+        return s ? `${n.label}: ${s}` : "";
+      })
+      .filter(Boolean);
+    if (lines.length) {
+      const fid = def.appendNotes.field;
+      out[fid] = (out[fid] ? String(out[fid]) + "\n\n" : "") + lines.join("\n");
     }
   }
   return out;
