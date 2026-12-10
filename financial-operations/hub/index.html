@@ -136,6 +136,31 @@
   </div>
 </section>
 
+<section class="block" id="attach">
+  <div class="wrap">
+    <p class="kicker">Attaching accounts</p>
+    <h2>How you attach your accounts.</h2>
+    <p class="sub">Your own accounts above are already connected. They came in through the owner route: a secure, read-only connection, account numbers masked. No bank password was asked for or kept. For the next person, the routes are these.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Plaid: the attach route</h3>
+        <p>You link your bank inside Plaid's own sign-in flow. The connection is read-only. We never ask for or hold your bank credentials.</p>
+        <p><strong>Status: the next build. Not live for clients yet.</strong></p>
+      </div>
+      <div class="card">
+        <h3>Uploads: the fallback</h3>
+        <p>Statement files by hand, for anyone who will not link, or whose bank is not supported. This route runs entirely on our own box.</p>
+        <p><strong>Status: being built beside the Plaid route.</strong></p>
+      </div>
+      <div class="card">
+        <h3>QuickBooks: a bridge</h3>
+        <p>If you already keep books in QuickBooks, we can read them through a bridge. QuickBooks is a bridge, never a requirement.</p>
+      </div>
+    </div>
+    <p class="note">One line to keep straight: <strong>Plaid connects your books.</strong> Payments are separate. Fees can be paid by card through Stripe, or by Zelle. Zelle moves money. It does not connect accounts, and it cannot read your books.</p>
+  </div>
+</section>
+
 <section class="block" id="money">
   <div class="wrap">
     <p class="kicker">Your money picture</p>
@@ -256,6 +281,11 @@
       <p class="mt"><strong>The plain read:</strong> Spark is the largest traced stream by far. It is most of the gig picture in this window.</p>
     </div>
 
+    <div class="card" style="margin-top:22px">
+      <h3>Expense processes: how a spend is read</h3>
+      <p><strong>The vehicle process.</strong> A fill-up is not just a charge. It starts the vehicle process. A fill at zero miles is a flag and a baseline. The next fill shows the miles driven and the fuel used. The process covers the business vehicle and the personal car on business miles, and it runs further: depreciation pace, recalls, and the right time to sell or trade up. On the Profit and Loss above, this process sits inside the transportation line: $466.32 across 43 charges in the window.</p>
+      <p><strong>The marketing process.</strong> Marketing is its own spend stream, read the same way. Money out is set against what came back: mentions, engagement, and traction. The system watches whether the spend is working, and it can recommend changing the wording or the vendor when it is not. No marketing spend appears in this window's record, so no marketing line is shown above. The process is named here because the rule governs it the moment it appears.</p>
+    </div>
     <div class="card mt">
       <p class="kicker">Not yet reportable</p>
       <h3>What the data cannot say yet</h3>
@@ -267,6 +297,67 @@
         <li><strong>A net worth figure.</strong> It waits on the liability lines on the balance sheet above. Record them in the form below and the next snapshot can carry it.</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="block paper" id="arrival">
+  <div class="wrap">
+    <p class="kicker">On arrival</p>
+    <h2>The moment a charge lands.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Categorized on arrival</h3>
+        <p>The charge is read as a process the moment it arrives: what it is, which process it belongs to, which account and stream. Not in a batch at month-end.</p>
+      </div>
+      <div class="card">
+        <h3>Reconciled on arrival</h3>
+        <p>The charge is matched against what the books expect: the account, the balance, the pattern. A break is flagged the day it happens, not found a month later.</p>
+      </div>
+      <div class="card">
+        <h3>Named when it cannot be placed</h3>
+        <p>A charge the data does not support is named uncategorized, with what is missing written beside it. It is never guessed into a category.</p>
+      </div>
+    </div>
+    <p class="note">Where this stands on your record: your accounts were pulled once, on demand, for the December 9 snapshot. The statements above are already categorized by process and stream under this rule. The live on-arrival loop is the rule the system is built to run. It is not running live for clients yet.</p>
+    <div class="card" style="margin-top:22px">
+      <h3>Needs your call</h3>
+      <p>Some charges the agent will not know. Those stop at the gate and come to you. Each one shows the charge, what the agent knows, and what it does not know. You approve it and clarify it. The agent fixes it from there.</p>
+      <p>Charges the agent knows with evidence, it handles on its own. Charges it is unsure about, at whatever level the uncertainty lands, stop and come to you. The level follows the uncertainty. It is not a fixed label.</p>
+      <p><strong>One open item from your record:</strong> 14 small deposits totaling $58.10 arrived with no payer named. The agent cannot place them in a stream, so they sit unallocated on your Profit and Loss. This item waits on your word. When you give it, the agent places the deposits and writes the rule down.</p>
+      <p><strong>Every clarification becomes a skill.</strong> Your answer is gathered as a lead, checked, and built into the skill folder for that charge's process: a fuel charge into the vehicle folder, an unclear vendor charge into the reconciliation folder. Next time the same charge arrives, the agent reads the folder and reconciles it alone, without asking again. Every unsure charge is a skill waiting to be built. The system gets smarter exactly where it was unsure.</p>
+      <p><strong>Where a charge goes:</strong> fuel and vehicle charges to the gas-expense-lifecycle folder. Unclear vendor charges and unmatched items to reconciliation-review. Deposits and income streams to bookkeeping-preparation. Tax charges to tax-systems. Trust charges to trust-management. The ten folders are gathered and gate-passed. Their content is being built, reconciliation first. No folder is finished yet.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="nudges">
+  <div class="wrap">
+    <p class="kicker">Next moves</p>
+    <h2>Your next move.</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>How this works</h3>
+        <p><strong>Connect.</strong> Your accounts connect, or you upload statements by hand.</p>
+        <p><strong>Read.</strong> Every transaction becomes a process, and the agent reads the process behind it.</p>
+        <p><strong>Place.</strong> You are placed on the ladder: where you are, and the next layer up.</p>
+        <p><strong>Nudge.</strong> One clear next move, with the evidence beside it.</p>
+        <p><strong>Repeat.</strong> On the next sync, the picture refreshes and the next move follows from what changed.</p>
+        <p>The system watches. You decide.</p>
+      </div>
+      <div class="card">
+        <h3>The three kinds of nudge</h3>
+        <p><strong>Could start a business.</strong> The data shows steady streams and a skill that pays. The system nudges you toward starting.</p>
+        <p><strong>Grow the account.</strong> The data shows a leak or a smarter move. The system nudges you toward that move.</p>
+        <p><strong>Next layer up.</strong> The data shows the next layer is in reach. The system nudges you toward it, with what it would take.</p>
+      </div>
+      <div class="card">
+        <h3>Your nudge today</h3>
+        <p><strong>Record what is still owed on your loans.</strong></p>
+        <p>The evidence: loan payments are your largest expense process, $4,133.85 across 207 payments in the window. Your balance sheet still shows the liability lines as not yet recorded, so the system cannot show what you own free and clear. Your expenses also ran $822.75 ahead of your traced income in the window.</p>
+        <p>The move: fill in the balance lines in the form below. One line per debt, with the amount still owed.</p>
+      </div>
+    </div>
+    <p class="note">The rules: a nudge is a suggestion with evidence, never a command. One clearest move first, not a list of ten. No nudge without data behind it. No data, no nudge. The gap is named instead.</p>
   </div>
 </section>
 
@@ -351,6 +442,30 @@
         <p class="note">Saving your answers did not start an engagement, grant access to your data, or take a payment.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="block paper" id="payroll">
+  <div class="wrap">
+    <p class="kicker">Payroll</p>
+    <h2>Payroll: what we do, and what we do not.</h2>
+    <p class="sub">We do not process payroll. We do not file payroll taxes. We do not replace a CPA or a payroll professional. They keep their responsibility. The boundary is the trust claim.</p>
+    <p>What we do is the layer on top: reconcile your payroll reports to your books, tie payroll liabilities to what is actually still owed, and analyze labor cost. That is the payroll add-on: $150 to $350 a month, scoped per client, never an automatic quote. If you have no payroll, you simply do not have the add-on. Payroll is an add-on, never part of the core.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Keep your own provider</h3>
+        <p>If you already have a payroll provider, keep it. We read, reconcile, and analyze on top of it. The choice of provider is yours.</p>
+      </div>
+      <div class="card">
+        <h3>Use our partner provider</h3>
+        <p>Payroll runs through a partner provider. The partner processes the runs and files the payroll taxes, and carries that responsibility. This is the default offer, never a requirement. We never force a switch.</p>
+      </div>
+      <div class="card">
+        <h3>Later, our own system</h3>
+        <p>We are building toward our own payroll system in time. It does not exist yet. No date is promised.</p>
+      </div>
+    </div>
+    <p class="note">The partner route teaches as it serves. Every run through the partner is a walk-through of the process: what happens, in what order, what the filings require. We capture those steps, improve them, and roll them into our own system when we build it. On your own record, whether payroll is present in your books today is still an open question. It is one of the three questions in the form above, and it stays open until you answer it.</p>
   </div>
 </section>
 
