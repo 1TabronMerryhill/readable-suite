@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-12-10T15:12:41-06:00" />
-<!-- desk-build v1.5 updated 2026-12-10T15:12:41-06:00 -->
+<meta name="desk-updated" content="2026-12-11T15:13:06-06:00" />
+<!-- desk-build v1.5 updated 2026-12-11T15:13:06-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -823,7 +823,7 @@
     <div class="sec-head">
       <span class="sec-num">05</span>
       <h2 class="sec-title">The Brief</h2>
-      <p class="sec-note" id="briefDateLine">2026-12-10. The overall read first, then the day's slots in order. Refreshed with the daily book sync.</p>
+      <p class="sec-note" id="briefDateLine">2026-12-11. The overall read first, then the day's slots in order. Refreshed with the daily book sync.</p>
     </div>
     <p class="brief-overall" id="briefOverall"></p>
     <div class="slots" id="slotList"></div>
@@ -839,8 +839,8 @@
     </div>
     <p class="tab-skill"><b>Graph trains the memory.</b></p>
     <div class="graph-stats">
-      <div class="gstat"><div class="v" id="gsNodes">394</div><div class="k">Nodes in the full graph</div></div>
-      <div class="gstat"><div class="v" id="gsEdges">227</div><div class="k">Edges in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsNodes">398</div><div class="k">Nodes in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsEdges">229</div><div class="k">Edges in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsLive">0</div><div class="k">Live patterns. None has earned it yet</div></div>
       <div class="gstat"><div class="v" id="gsConn">16</div><div class="k">Connector candidates waiting</div></div>
     </div>
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 10, 2026, 3:12 PM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 11, 2026, 3:13 PM CT</span></p>
   </footer>
 </div>
 <script>
@@ -1635,7 +1635,7 @@ var COMPOUNDING = {
     }
   ]
 };
-var CASH_AS_OF = "2026-12-10T15:15:00-06:00";
+var CASH_AS_OF = "2026-12-11T15:15:00-06:00";
 /* === END POSITIONS SYNC === */
 /* Gold state. The GLD position closed Nov 9, 2026, so GLD is NOT a live
    position and never gets a position card with a per-share price. Gold
@@ -2118,6 +2118,54 @@ var CONDITIONALS = [
 /* === WIRE SYNC (generated; do not hand-edit) === */
 var WIRE = [
   {
+    "time": "2026-12-11",
+    "headline": "Whole-market scan 2026-12-11: 1280 passed",
+    "verdict": "Universe 11,867 quoted; 1,280 passed (gem 425, deep 452, crash 403). Top of the screen: AMZN, META, JPM, XOM, JNJ, CSCO, PLTR, CVX.",
+    "refs": [
+      "scan:2026-12-11"
+    ]
+  },
+  {
+    "time": "2026-12-11",
+    "headline": "ANET Trigger C remained unfilled on Fri Dec 11: the Robinhood read this run shows no new orders (newest option order still the Dec 9 NVDA exit, newest equity order still Nov 11), cash unchanged at $255.91, and no ANET execution exists in ledger.json; the slot was NOT a live slot today (day nine; the fill-or-lapse decision remains Milly's). Finnhub ANET Dec 11: open $187.33, high $192.00, low $184.59, close $189.56 - target 1 ($217.41) not reached, the close-judged stop (daily close below $172) never approached, no kill fired. Trigger A stays armed on its own terms. Signal only, no position.",
+    "verdict": "Result: no_trade (signal_only, feed finnhub).",
+    "refs": [
+      "outcome:2026-12-11-anet-slot"
+    ]
+  },
+  {
+    "time": "2026-12-11",
+    "headline": "INDEXPUT never triggered on Fri Dec 11: the mechanical test passed legs 1-4 on Thu closes, but the package stood down - the section 7 kill printed on the Dec 10 core CPI at exactly +0.2% m/m (flagged for Milly's ruling, not ruled) and trigger levels remained stale under the package refresh rule (QQQ broke the $646.64 shelf and SPY broke $727 on Thu; re-basing still owed, so no zone was defined to judge a failed reclaim or breakdown against). watch-state.json for Dec 11 records no trigger print, no order was placed by Bobby from this package, and no fill exists in the ledger from this package. Finnhub Dec 11: SPY open $702.84, high $711.43, low $701.79, close $705.29; QQQ open $633.65, high $645.28, low $631.68, close $640.57 - both indexes rose on the day. A signal that never triggers scores as no trade. Signal only, never a trade.",
+    "verdict": "Result: no_trade (signal_only, feed finnhub).",
+    "refs": [
+      "outcome:2026-12-11-qqq-indexput-slot"
+    ]
+  },
+  {
+    "time": "2026-12-11",
+    "headline": "APH EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Electronic Connectors. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-30.",
+    "refs": [
+      "dossier:APH"
+    ]
+  },
+  {
+    "time": "2026-12-11",
+    "headline": "BLK EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Security Brokers, Dealers & Flotation Companies. Latest annual 10-K filed 2026-02-25; latest quarterly 10-Q filed 2026-11-04.",
+    "refs": [
+      "dossier:BLK"
+    ]
+  },
+  {
+    "time": "2026-12-11",
+    "headline": "JNJ EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-21.",
+    "refs": [
+      "dossier:JNJ"
+    ]
+  },
+  {
     "time": "2026-12-10",
     "headline": "Whole-market scan 2026-12-10: 1193 passed",
     "verdict": "Universe 11,868 quoted; 1,193 passed (gem 426, deep 396, crash 371). Top of the screen: MSFT, AMZN, META, JPM, XOM, PLTR, CVX, GE.",
@@ -2134,59 +2182,11 @@ var WIRE = [
     ]
   },
   {
-    "time": "2026-12-10",
-    "headline": "INDEXPUT never triggered on Thu Dec 10: the package test failed on the sequence leg again on Wed closes (1 of last 3 lower; test needs 2), so the post-CPI window did not open; trigger levels remained stale under the package refresh rule (re-basing still owed), watch-state.json for Dec 10 records no trigger print, no order was placed by Bobby from this package, and no fill exists in the ledger from this package. Finnhub Dec 10: SPY open $717.96, high $725.58, low $702.75, close $703.50; QQQ open $646.71, high $657.43, low $631.66, close $632.60 - both indexes fell sharply on the day, but the package stood down by its own rules. A signal that never triggers scores as no trade. Signal only, never a trade.",
-    "verdict": "Result: no_trade (signal_only, feed finnhub).",
-    "refs": [
-      "outcome:2026-12-10-qqq-indexput-slot"
-    ]
-  },
-  {
-    "time": "2026-12-10",
-    "headline": "CVE EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Crude Petroleum & Natural Gas. Latest annual 40-F filed 2026-02-19; latest quarterly  filed .",
-    "refs": [
-      "dossier:CVE"
-    ]
-  },
-  {
-    "time": "2026-12-10",
-    "headline": "DAL EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Air Transportation, Scheduled. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-09.",
-    "refs": [
-      "dossier:DAL"
-    ]
-  },
-  {
-    "time": "2026-12-10",
-    "headline": "DB EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 20-F filed 2026-03-12; latest quarterly  filed .",
-    "refs": [
-      "dossier:DB"
-    ]
-  },
-  {
     "time": "2026-12-09",
     "headline": "Whole-market scan 2026-12-09: 1190 passed",
     "verdict": "Universe 11,864 quoted; 1,190 passed (gem 405, deep 409, crash 376). Top of the screen: MSFT, META, JPM, XOM, CSCO, PLTR, CVX, HD.",
     "refs": [
       "scan:2026-12-09"
-    ]
-  },
-  {
-    "time": "2026-12-09",
-    "headline": "Bought SPY Dec 9 727 call x1 at $2.69 (premium $269) by Milly's own hand at 08:52 CT (placed_agent user, broker record read this run). No package or written frame on record at this sync. Order 6b196b19-0e17-422e-b6ef-d943470b518e.",
-    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-    "refs": [
-      "outcome:2026-12-09-spy-727c-fill"
-    ]
-  },
-  {
-    "time": "2026-12-08",
-    "headline": "Whole-market scan 2026-12-08: 1183 passed",
-    "verdict": "Universe 11,859 quoted; 1,183 passed (gem 399, deep 404, crash 380). Top of the screen: MSFT, AMZN, META, JPM, XOM, CSCO, PLTR, CVX.",
-    "refs": [
-      "scan:2026-12-08"
     ]
   },
   {
@@ -2211,13 +2211,13 @@ var SLOTS = [
     "slot": 2,
     "symbol": "INDEXPUT (SPY/QQQ puts)",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Premium mark at or below 50% of entry premium (conditional, future filled trade only). 30-min close back above zone top (failed-reclaim) or back above broken level (breakdown); either index closing above its SMA20 stands the package down until re-underwritten - not fired (SPY $724.75 below SMA20)."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Premium mark at or below 50% of entry premium (conditional, future filled trade only). 30-min close back above zone top (failed-reclaim) or back above broken level (breakdown); either index closing above its SMA20 stands the package down until re-underwritten - not fired (both well below SMA20). CPI kill question flagged i..."
   },
   {
     "slot": 3,
     "symbol": "DCA CORE (GOOGL, ABBV, BAC, CVX, SPY)",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64). No name near a line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64 - BAC crossed Thu). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
   },
   {
     "slot": 4,
@@ -2233,15 +2233,15 @@ var SLOTS = [
   }
 ];
 var BRIEF_META = {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "overall": ""
 };
 /* === END WIRE SYNC === */
 /* === GRAPHMETA SYNC (generated; do not hand-edit) === */
 var GRAPHMETA = {
-  "generated": "2026-12-10",
-  "nodes": 394,
-  "edges": 227,
+  "generated": "2026-12-11",
+  "nodes": 398,
+  "edges": 229,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
@@ -3490,7 +3490,7 @@ var BOOK={ total:172.00, cash:163.41, equity:8.59, count:5, symbols:"ABBV, BAC, 
   attention:"Book synced from the ledger by sync_book.py. Nothing else needs you.", cashAsOf:"" };
 /* === RECORD SYNC (generated; do not hand-edit) === */
 var RECORD = {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "scoreboard": {
     "exits": 27,
     "wins": 10,
@@ -4552,6 +4552,12 @@ var INDEX = {
       "date": "2026-12-10",
       "index": 13.39,
       "source": "sync_book.py run 2026-12-10: cash_verified $255.91 + open positions at fill $8.59 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-11",
+      "book_value": 264.5,
+      "index": 13.39,
+      "source": "sync_book.py run 2026-12-11: cash_verified $255.91 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -5222,19 +5228,19 @@ var NR_WORTH_ASSET = {
 /* === NEWSROOM SYNC (generated; do not hand-edit) === */
 var INSIGHTS = [
   {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-10: 1193 passed",
-    "body": "Universe 11,868 quoted. 1,193 passed the full screen: gem zone 426, deep 396, crash 371. Top of the screen: MSFT, AMZN, META, JPM, XOM, PLTR, CVX, GE, HD, AZN.",
-    "evidence": "Graph: scan:2026-12-10. Source: market_scan.py, scans/scan-2026-12-10.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-11: 1280 passed",
+    "body": "Universe 11,867 quoted. 1,280 passed the full screen: gem zone 425, deep 452, crash 403. Top of the screen: AMZN, META, JPM, XOM, JNJ, CSCO, PLTR, CVX, GE, HD.",
+    "evidence": "Graph: scan:2026-12-11. Source: market_scan.py, scans/scan-2026-12-11.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "tag": "Dossiers",
-    "title": "141 EDGAR dossiers on file; 10 refreshed 2026-12-10",
-    "body": "Newest dossiers: CVE, DAL, DB, GM, MDLN, MRNA, OXY, SNPS, SRE, TXN. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-10.",
+    "title": "142 EDGAR dossiers on file; 10 refreshed 2026-12-11",
+    "body": "Newest dossiers: APH, BLK, JNJ, MCD, MRK, NEE, NVS, PFE, SHEL, TTE. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-11.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
   },
   {
