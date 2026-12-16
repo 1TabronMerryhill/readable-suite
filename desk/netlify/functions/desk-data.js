@@ -25,7 +25,7 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
   "cash": 164.86,
-  "cash_as_of": "2026-12-15T15:13:51-06:00",
+  "cash_as_of": "2026-12-16T15:14:42-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -1178,7 +1178,7 @@ const BOOK = {
 
 // === RECORD SYNC (generated; do not hand-edit) ===
 const RECORD = {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "scoreboard": {
     "exits": 28,
     "wins": 10,
@@ -2271,6 +2271,12 @@ const INDEX = {
       "date": "2026-12-15",
       "index": 8.78,
       "source": "sync_book.py run 2026-12-15: cash_verified $164.86 + open positions at fill $8.59 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-16",
+      "book_value": 173.45,
+      "index": 8.78,
+      "source": "sync_book.py run 2026-12-16: cash_verified $164.86 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
