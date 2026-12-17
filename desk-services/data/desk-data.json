@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:17:17.486498-06:00",
+ "generated": "2026-12-17T15:13:34.913758-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1161,10 +1161,10 @@
    }
   ]
  },
- "cash_as_of": "2026-12-16T15:14:42-06:00",
+ "cash_as_of": "2026-12-17T15:13:14-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "scoreboard": {
    "exits": 28,
    "wins": 10,
@@ -1526,7 +1526,7 @@
      "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1540,7 +1540,7 @@
      "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1554,7 +1554,7 @@
      "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1568,7 +1568,7 @@
      "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1582,7 +1582,7 @@
      "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1596,7 +1596,7 @@
      "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1610,7 +1610,7 @@
      "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1624,7 +1624,7 @@
      "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1638,7 +1638,7 @@
      "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1652,7 +1652,7 @@
      "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1666,7 +1666,7 @@
      "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1680,7 +1680,7 @@
      "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1694,7 +1694,7 @@
      "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1708,7 +1708,7 @@
      "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1722,7 +1722,7 @@
      "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1736,7 +1736,7 @@
      "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1750,7 +1750,7 @@
      "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1764,7 +1764,7 @@
      "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1778,7 +1778,7 @@
      "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1792,7 +1792,7 @@
      "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1806,7 +1806,7 @@
      "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1820,7 +1820,7 @@
      "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1834,7 +1834,7 @@
      "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1848,7 +1848,7 @@
      "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1862,7 +1862,7 @@
      "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1876,7 +1876,7 @@
      "watching_for": "Any Milly-directed options exit executed on a level print without Milly's word in that moment, or any frame written with a one-level-away stop on a choppy box without the widen-the-room call made explicit.",
      "relapses_since_lesson": 1,
      "status": "drifting",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1890,7 +1890,7 @@
      "watching_for": "A 0DTE position held past dying volume with no majority sale, or a first trim waited on past the +20-40% band.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1904,7 +1904,7 @@
      "watching_for": "A runner sold before its named target on a wobble, held past its printed target, or a paper-cut offer read as the caller losing conviction.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1918,7 +1918,7 @@
      "watching_for": "A stop fired on a percent while the level held, or a level break ignored because the percent had not printed.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1932,7 +1932,7 @@
      "watching_for": "An entry taken on a wick that never closed above the level.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1946,7 +1946,7 @@
      "watching_for": "A first entry taken full size, or a trim so small it leaves the position effectively untrimmed.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1960,7 +1960,7 @@
      "watching_for": "A breakdown traded with no volume confirmation.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1974,7 +1974,7 @@
      "watching_for": "A long taken on a name that is only rising with SPY, or a strong name sold because SPY dipped.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    },
    {
@@ -1988,7 +1988,7 @@
      "watching_for": "Any 0DTE position still open into Robinhood's expiring-option window without Milly's explicit acceptance, or a live-watched exit whose sell order is not staged before the named level is near.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-16"
+     "last_checked": "2026-12-17"
     }
    }
   ],
@@ -2260,6 +2260,12 @@
     "date": "2026-12-16",
     "index": 8.78,
     "source": "sync_book.py run 2026-12-16: cash_verified $164.86 + open positions at fill $8.59 + options at cost $0.00"
+   },
+   {
+    "date": "2026-12-17",
+    "book_value": 173.45,
+    "index": 8.78,
+    "source": "sync_book.py run 2026-12-17: cash_verified $164.86 + open positions at fill $8.59 + options at cost $0.00"
    }
   ],
   "deposits": [
@@ -2326,6 +2332,54 @@
  },
  "wire": [
   {
+   "time": "2026-12-17",
+   "headline": "Whole-market scan 2026-12-17: 1341 passed",
+   "verdict": "Universe 11,873 quoted; 1,341 passed (gem 410, deep 497, crash 434). Top of the screen: AMZN, META, WMT, JNJ, PLTR, CVX, MRK, GE.",
+   "refs": [
+    "scan:2026-12-17"
+   ]
+  },
+  {
+   "time": "2026-12-17",
+   "headline": "ANET Trigger C remained unfilled on Thu Dec 17: the Robinhood read this run shows no new orders (newest option order still the Dec 15 SPY exit, newest equity order still Nov 11), cash unchanged at $164.86, and no ANET execution exists in ledger.json; the slot was NOT a live slot today (fifteenth day per today's brief; the fill-or-lapse decision remains Milly's). Finnhub ANET Dec 17: open $211.00, high $219.97, low $208.63, close $219.67 - price closed THROUGH target 1 ($217.41) with NO position held, so the move was not captured and scores as no trade; the close-judged stop (daily close below $172) never approached, no kill fired. Trigger A stays armed on its own terms. Signal only, no position.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-17-anet-slot"
+   ]
+  },
+  {
+   "time": "2026-12-17",
+   "headline": "INDEXPUT never triggered on Thu Dec 17: the entry test passed again on Wed closes (trend, sequence 2 of 3, fear VIX 23.77) but the package stood down by its own rules - the section 7 kill question on the Dec 10 core CPI at exactly +0.2% m/m remains flagged for Milly's ruling and unruled, and trigger levels remained stale under the package refresh rule (re-basing still owed, so no zone was defined to judge a failed reclaim or breakdown against). watch-state.json for Dec 17 records no trigger print, no order was placed by Bobby from this package, and no fill exists in the ledger from this package. Finnhub Dec 17: SPY open $704.91, high $719.24, low $704.86, close $719.14; QQQ open $650.66, high $667.68, low $650.19, close $667.39 - both indexes ripped higher on the day, against the put thesis, but the package stood down by its own rules. A signal that never triggers scores as no trade. Signal only, never a trade.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-17-qqq-indexput-slot"
+   ]
+  },
+  {
+   "time": "2026-12-17",
+   "headline": "BN EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Opeators of  Nonresidential Buildings. Latest annual  filed ; latest quarterly  filed .",
+   "refs": [
+    "dossier:BN"
+   ]
+  },
+  {
+   "time": "2026-12-17",
+   "headline": "CM EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Commercial Banks, NEC. Latest annual 40-F filed 2026-12-03; latest quarterly  filed .",
+   "refs": [
+    "dossier:CM"
+   ]
+  },
+  {
+   "time": "2026-12-17",
+   "headline": "DE EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Farm Machinery & Equipment. Latest annual 10-K filed 2025-12-18; latest quarterly 10-Q filed 2026-08-27.",
+   "refs": [
+    "dossier:DE"
+   ]
+  },
+  {
    "time": "2026-12-16",
    "headline": "Whole-market scan 2026-12-16: 1337 passed",
    "verdict": "Universe 11,874 quoted; 1,337 passed (gem 397, deep 500, crash 440). Top of the screen: AMZN, META, WMT, JNJ, COST, PLTR, CVX, GE.",
@@ -2342,59 +2396,11 @@
    ]
   },
   {
-   "time": "2026-12-16",
-   "headline": "INDEXPUT never triggered on Wed Dec 16: the entry test passed again on Tue closes (trend, sequence, fear) but the package stood down by its own rules - the section 7 kill question on the Dec 10 core CPI at exactly +0.2% m/m remains flagged for Milly's ruling and unruled, and trigger levels remained stale under the package refresh rule (re-basing still owed, so no zone was defined to judge a failed reclaim or breakdown against). watch-state.json for Dec 16 records no trigger print, no order was placed by Bobby from this package, and no fill exists in the ledger from this package. Finnhub Dec 16: SPY open $691.90, high $698.62, low $687.76, close $696.15; QQQ open $635.36, high $641.92, low $627.83, close $638.94 - both indexes rose on the day. A signal that never triggers scores as no trade. Signal only, never a trade.",
-   "verdict": "Result: no_trade (signal_only, feed finnhub).",
-   "refs": [
-    "outcome:2026-12-16-qqq-indexput-slot"
-   ]
-  },
-  {
-   "time": "2026-12-16",
-   "headline": "BTI EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Cigarettes. Latest annual 20-F filed 2026-02-13; latest quarterly  filed .",
-   "refs": [
-    "dossier:BTI"
-   ]
-  },
-  {
-   "time": "2026-12-16",
-   "headline": "COST EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Retail-Variety Stores. Latest annual 10-K filed 2026-10-07; latest quarterly 10-Q filed 2026-06-03.",
-   "refs": [
-    "dossier:COST"
-   ]
-  },
-  {
-   "time": "2026-12-16",
-   "headline": "CRWD EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Services-Prepackaged Software. Latest annual 10-K filed 2026-03-05; latest quarterly 10-Q filed 2026-11-23.",
-   "refs": [
-    "dossier:CRWD"
-   ]
-  },
-  {
    "time": "2026-12-15",
    "headline": "Whole-market scan 2026-12-15: 1304 passed",
    "verdict": "Universe 11,869 quoted; 1,304 passed (gem 410, deep 479, crash 415). Top of the screen: AMZN, META, JPM, JNJ, XOM, PLTR, CVX, PANW.",
    "refs": [
     "scan:2026-12-15"
-   ]
-  },
-  {
-   "time": "2026-12-15",
-   "headline": "Bought SPY Dec 15 693 put x1 at $1.69 (premium $169) by Milly's own hand at 11:23 CT (placed_agent user, broker record read this run). No package or written frame on record at this sync; not an INDEXPUT package fill. Order 6b21777b-0222-4420-a3d1-62c8acb00077.",
-   "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-15-spy-693p-fill"
-   ]
-  },
-  {
-   "time": "2026-12-14",
-   "headline": "Whole-market scan 2026-12-14: 1289 passed",
-   "verdict": "Universe 11,873 quoted; 1,289 passed (gem 413, deep 470, crash 406). Top of the screen: AMZN, META, JPM, XOM, JNJ, PLTR, CVX, GE.",
-   "refs": [
-    "scan:2026-12-14"
    ]
   },
   {
@@ -2426,7 +2432,7 @@
     "slot": 3,
     "symbol": "DCA CORE (GOOGL, ABBV, BAC, CVX, SPY)",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64 - BAC crossed Thu). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22 - closed back above Wed; BAC ~$45.64 - still below). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
    },
    {
     "slot": 4,
@@ -2442,14 +2448,14 @@
    }
   ],
   "meta": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "overall": ""
   }
  },
  "graph": {
-  "generated": "2026-12-16",
-  "nodes": 415,
-  "edges": 237,
+  "generated": "2026-12-17",
+  "nodes": 419,
+  "edges": 239,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
@@ -2459,19 +2465,19 @@
  "newsroom": {
   "insights": [
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-16: 1337 passed",
-    "body": "Universe 11,874 quoted. 1,337 passed the full screen: gem zone 397, deep 500, crash 440. Top of the screen: AMZN, META, WMT, JNJ, COST, PLTR, CVX, GE, MRK, HD.",
-    "evidence": "Graph: scan:2026-12-16. Source: market_scan.py, scans/scan-2026-12-16.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-17: 1341 passed",
+    "body": "Universe 11,873 quoted. 1,341 passed the full screen: gem zone 410, deep 497, crash 434. Top of the screen: AMZN, META, WMT, JNJ, PLTR, CVX, MRK, GE, HD, NVS.",
+    "evidence": "Graph: scan:2026-12-17. Source: market_scan.py, scans/scan-2026-12-17.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "tag": "Dossiers",
-    "title": "148 EDGAR dossiers on file; 10 refreshed 2026-12-16",
-    "body": "Newest dossiers: BTI, COST, CRWD, EMR, LIN, RCL, RY, SPGI, WMB, WMT. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-16.",
+    "title": "149 EDGAR dossiers on file; 10 refreshed 2026-12-17",
+    "body": "Newest dossiers: BN, CM, DE, GD, HCA, NET, PM, SBUX, SHW, TJX. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-17.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
