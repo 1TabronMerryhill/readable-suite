@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="desk-version" content="v1.5" />
-<meta name="desk-updated" content="2026-12-18T15:20:59-06:00" />
-<!-- desk-build v1.5 updated 2026-12-18T15:20:59-06:00 -->
+<meta name="desk-updated" content="2026-12-21T08:01:08-06:00" />
+<!-- desk-build v1.5 updated 2026-12-21T08:01:08-06:00 -->
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="The Desk. OpOne Capital intelligence desk. Book, positions, wire, brief, and the knowledge graph on one screen." />
 <link rel="icon" href="data:," />
@@ -823,7 +823,7 @@
     <div class="sec-head">
       <span class="sec-num">05</span>
       <h2 class="sec-title">The Brief</h2>
-      <p class="sec-note" id="briefDateLine">2026-12-18. The overall read first, then the day's slots in order. Refreshed with the daily book sync.</p>
+      <p class="sec-note" id="briefDateLine">2026-12-21. The overall read first, then the day's slots in order. Refreshed with the daily book sync.</p>
     </div>
     <p class="brief-overall" id="briefOverall"></p>
     <div class="slots" id="slotList"></div>
@@ -839,7 +839,7 @@
     </div>
     <p class="tab-skill"><b>Graph trains the memory.</b></p>
     <div class="graph-stats">
-      <div class="gstat"><div class="v" id="gsNodes">434</div><div class="k">Nodes in the full graph</div></div>
+      <div class="gstat"><div class="v" id="gsNodes">437</div><div class="k">Nodes in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsEdges">251</div><div class="k">Edges in the full graph</div></div>
       <div class="gstat"><div class="v" id="gsLive">0</div><div class="k">Live patterns. None has earned it yet</div></div>
       <div class="gstat"><div class="v" id="gsConn">16</div><div class="k">Connector candidates waiting</div></div>
@@ -909,7 +909,7 @@
     <p><span class="mono">SOURCE.</span> Prices, book totals, and the attention line are fetched live from /api/desk-data every 20 seconds in market hours (60 seconds outside) when the Desk site answers. When it does not answer, the page falls back to the embedded snapshot, desk-data.json, generated at the last daily book sync, and labels itself SNAPSHOT. Position fills are real orders via Robinhood. The brief, the Wire, and the graph map come from that daily snapshot. News evidence is cited on each graph node and edge. Nothing is saved.</p>
     <p><span class="mono">STACK.</span> JSON is the data contract. Python runs the graph, the watch, and the feed transport. Java runs the event bus. C++ runs the tick normalizer. Those services are scaffolded separately. This page is the visible surface only.</p>
     <p><span class="mono">NEXT.</span> Subdomain opone.tabronmerryhill.com is live. The Finnhub webhook feeds the wire in real time, and the Groq voice answers in the Ask panel with the instruction layer checks. Gold spot joins the live feed when a live spot source lands.</p>
-    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 18, 2026, 3:20 PM CT</span></p>
+    <p><span class="mono">BUILD.</span> <span id="deskStamp">Desk v1.5 · Updated Dec 21, 2026, 8:01 AM CT</span></p>
   </footer>
 </div>
 <script>
@@ -2220,6 +2220,38 @@ var CONDITIONALS = [
 /* === WIRE SYNC (generated; do not hand-edit) === */
 var WIRE = [
   {
+    "time": "2026-12-21",
+    "headline": "Whole-market scan 2026-12-21: 1292 passed",
+    "verdict": "Universe 11,868 quoted; 1,292 passed (gem 436, deep 467, crash 389). Top of the screen: MSFT, LLY, JPM, XOM, JNJ, CVX, GE, MRK.",
+    "refs": [
+      "scan:2026-12-21"
+    ]
+  },
+  {
+    "time": "2026-12-21",
+    "headline": "BMY EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-29.",
+    "refs": [
+      "dossier:BMY"
+    ]
+  },
+  {
+    "time": "2026-12-21",
+    "headline": "BNS EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 40-F filed 2026-12-02; latest quarterly  filed .",
+    "refs": [
+      "dossier:BNS"
+    ]
+  },
+  {
+    "time": "2026-12-21",
+    "headline": "BNY EDGAR dossier refreshed",
+    "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 10-K filed 2026-02-25; latest quarterly 10-Q filed 2026-10-30.",
+    "refs": [
+      "dossier:BNY"
+    ]
+  },
+  {
     "time": "2026-12-18",
     "headline": "Whole-market scan 2026-12-18: 1319 passed",
     "verdict": "Universe 11,871 quoted; 1,319 passed (gem 431, deep 488, crash 400). Top of the screen: LLY, WMT, JPM, JNJ, CVX, GE, MRK, HD.",
@@ -2252,43 +2284,11 @@ var WIRE = [
     ]
   },
   {
-    "time": "2026-12-18",
-    "headline": "ADI EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Semiconductors & Related Devices. Latest annual 10-K filed 2026-11-24; latest quarterly 10-Q filed 2026-08-19.",
-    "refs": [
-      "dossier:ADI"
-    ]
-  },
-  {
-    "time": "2026-12-18",
-    "headline": "COP EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Petroleum Refining. Latest annual 10-K filed 2026-02-17; latest quarterly 10-Q filed 2026-11-05.",
-    "refs": [
-      "dossier:COP"
-    ]
-  },
-  {
-    "time": "2026-12-18",
-    "headline": "IBKR EDGAR dossier refreshed",
-    "verdict": "EDGAR dossier on file. Sector: Security Brokers, Dealers & Flotation Companies. Latest annual 10-K filed 2026-02-27; latest quarterly 10-Q filed 2026-11-05.",
-    "refs": [
-      "dossier:IBKR"
-    ]
-  },
-  {
     "time": "2026-12-17",
     "headline": "Whole-market scan 2026-12-17: 1341 passed",
     "verdict": "Universe 11,873 quoted; 1,341 passed (gem 410, deep 497, crash 434). Top of the screen: AMZN, META, WMT, JNJ, PLTR, CVX, MRK, GE.",
     "refs": [
       "scan:2026-12-17"
-    ]
-  },
-  {
-    "time": "2026-12-16",
-    "headline": "Whole-market scan 2026-12-16: 1337 passed",
-    "verdict": "Universe 11,874 quoted; 1,337 passed (gem 397, deep 500, crash 440). Top of the screen: AMZN, META, WMT, JNJ, COST, PLTR, CVX, GE.",
-    "refs": [
-      "scan:2026-12-16"
     ]
   },
   {
@@ -2335,14 +2335,14 @@ var SLOTS = [
   }
 ];
 var BRIEF_META = {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "overall": ""
 };
 /* === END WIRE SYNC === */
 /* === GRAPHMETA SYNC (generated; do not hand-edit) === */
 var GRAPHMETA = {
-  "generated": "2026-12-18",
-  "nodes": 434,
+  "generated": "2026-12-21",
+  "nodes": 437,
   "edges": 251,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -3592,7 +3592,7 @@ var BOOK={ total:172.00, cash:163.41, equity:8.59, count:5, symbols:"ABBV, BAC, 
   attention:"Book synced from the ledger by sync_book.py. Nothing else needs you.", cashAsOf:"" };
 /* === RECORD SYNC (generated; do not hand-edit) === */
 var RECORD = {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "scoreboard": {
     "exits": 33,
     "wins": 14,
@@ -4762,6 +4762,12 @@ var INDEX = {
       "date": "2026-12-18",
       "index": 11.76,
       "source": "sync_book.py run 2026-12-18: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-21",
+      "book_value": 232.2,
+      "index": 11.76,
+      "source": "sync_book.py run 2026-12-21: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -5432,19 +5438,19 @@ var NR_WORTH_ASSET = {
 /* === NEWSROOM SYNC (generated; do not hand-edit) === */
 var INSIGHTS = [
   {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-18: 1319 passed",
-    "body": "Universe 11,871 quoted. 1,319 passed the full screen: gem zone 431, deep 488, crash 400. Top of the screen: LLY, WMT, JPM, JNJ, CVX, GE, MRK, HD, NVS, PM.",
-    "evidence": "Graph: scan:2026-12-18. Source: market_scan.py, scans/scan-2026-12-18.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-21: 1292 passed",
+    "body": "Universe 11,868 quoted. 1,292 passed the full screen: gem zone 436, deep 467, crash 389. Top of the screen: MSFT, LLY, JPM, XOM, JNJ, CVX, GE, MRK, HD, PM.",
+    "evidence": "Graph: scan:2026-12-21. Source: market_scan.py, scans/scan-2026-12-21.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
   },
   {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "tag": "Dossiers",
-    "title": "151 EDGAR dossiers on file; 10 refreshed 2026-12-18",
-    "body": "Newest dossiers: ADI, COP, IBKR, IBM, JPM, LLY, PWR, SCHW, SPOT, TD. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-18.",
+    "title": "153 EDGAR dossiers on file; 10 refreshed 2026-12-21",
+    "body": "Newest dossiers: BMY, BNS, BNY, CVNA, ENB, MCO, MNST, MSFT, PSX, T. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-21.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
   },
   {
