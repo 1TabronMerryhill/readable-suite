@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:01:08.328522-06:00",
+ "generated": "2026-12-21T15:14:41.701821-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1246,7 +1246,7 @@
    }
   ]
  },
- "cash_as_of": "2026-12-18T15:15:35-06:00",
+ "cash_as_of": "2026-12-21T15:14:41-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
   "as_of": "2026-12-21",
@@ -2419,8 +2419,8 @@
     "source": "sync_book.py run 2026-12-18: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
    },
    {
-    "date": "2026-12-21",
     "book_value": 232.2,
+    "date": "2026-12-21",
     "index": 11.76,
     "source": "sync_book.py run 2026-12-21: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
    }
@@ -2498,6 +2498,22 @@
   },
   {
    "time": "2026-12-21",
+   "headline": "ANET Trigger C remained unfilled on Mon Dec 21: the Robinhood read this run shows no new orders at all today (newest option order still Dec 18, newest equity order still Nov 11), cash unchanged at $223.61, and no ANET execution exists in ledger.json; the slot was NOT a live slot today (nineteenth day per today's brief; the fill-or-lapse decision remains Milly's, with the coherence flag standing - target 1 $217.41 sits below the latest closes). Finnhub ANET Dec 21: open $230.39, high $231.83, low $226.71, close $230.67 - price stayed above target 1 ($217.41) all day with NO position held, so no move was captured and it scores as no trade; the close-judged stop (daily close below $172) never approached, no kill fired. Trigger A stays armed on its own terms. Signal only, no position.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-21-anet-slot"
+   ]
+  },
+  {
+   "time": "2026-12-21",
+   "headline": "INDEXPUT never triggered on Mon Dec 21: the entry test FAILED on both legs on Fri Dec 18 closes per today's brief (sequence - Wed/Thu/Fri all higher, zero of the last three closes lower; fear - VIX 17.39 Fri, below 20) and the two standing blocks still block it - the section 7 kill question on the Dec 10 core CPI at exactly +0.2% m/m remains flagged for Milly's ruling and unruled, and trigger levels remained stale under the package refresh rule (re-basing still owed, so no zone was defined to judge against). watch-state.json for Dec 21 records no trigger print, no order was placed by Bobby from this package, and no fill exists in the ledger from this package (the Robinhood read this run shows no new orders of any kind today). Finnhub Dec 21: SPY open $731.34, high $733.45, low $728.35, close $731.48; QQQ open $679.91, high $681.60, low $672.93, close $677.99 - SPY rose and QQQ was flat on the day, against the put thesis, and the package stood down by its own rules. A signal that never triggers scores as no trade. Signal only, never a trade.",
+   "verdict": "Result: no_trade (signal_only, feed finnhub).",
+   "refs": [
+    "outcome:2026-12-21-qqq-indexput-slot"
+   ]
+  },
+  {
+   "time": "2026-12-21",
    "headline": "BMY EDGAR dossier refreshed",
    "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-29.",
    "refs": [
@@ -2534,22 +2550,6 @@
    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
    "refs": [
     "outcome:2026-12-18-spy-722c-fill"
-   ]
-  },
-  {
-   "time": "2026-12-18",
-   "headline": "Sold SPY Dec 18 722 call x1 at $1.67 at 09:37 CT by Milly's own hand. Cost $143, proceeds $167; realized +$24.00. Marker take banked. Position closed. Order 6b255347-2253-4520-95df-32570e2533bf.",
-   "verdict": "Result: closed_exit (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-18-spy-722c-exit"
-   ]
-  },
-  {
-   "time": "2026-12-18",
-   "headline": "Bought SPY Dec 18 725 call x1 at $1.41 (premium $141) by Milly's own hand at 10:05 CT (placed_agent user, broker record read this run). FALLBACK TAKE fired on this trade per the firm's Dec 18 record. Not an INDEXPUT package fill. Order 6b2559d5-b016-41ad-a676-219e94973c69.",
-   "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-18-spy-725c-fill"
    ]
   },
   {
@@ -2611,8 +2611,8 @@
  },
  "graph": {
   "generated": "2026-12-21",
-  "nodes": 437,
-  "edges": 251,
+  "nodes": 439,
+  "edges": 253,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
