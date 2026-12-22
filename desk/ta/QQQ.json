@@ -1,21 +1,21 @@
 {
  "symbol": "QQQ",
  "company": "Invesco QQQ Trust",
- "as_of": "2026-11-27T11:59:09.488298+00:00",
+ "as_of": "2026-12-22T12:01:58.397762+00:00",
  "source": "Yahoo Finance v8 chart, 1y daily candles",
  "bars": 251,
  "price": {
-  "last": 633.93,
-  "prev_close": 638.1,
-  "change_pct": -0.65,
+  "last": 677.99,
+  "prev_close": 677.9,
+  "change_pct": 0.01,
   "fifty_two_week_high": 762.86,
   "fifty_two_week_low": 555.6,
-  "pct_from_52w_high": -16.9,
-  "last_bar_date": "2026-11-25"
+  "pct_from_52w_high": -11.1,
+  "last_bar_date": "2026-12-21"
  },
  "verdict": {
-  "trend": "bearish",
-  "one_line": "Bearish trend. Last close $633.93, -16.9 percent from the 52-week high $762.86."
+  "trend": "neutral",
+  "one_line": "Neutral trend. Last close $677.99, -11.1 percent from the 52-week high $762.86."
  },
  "sections": {
   "trend": {
@@ -24,89 +24,89 @@
     {
      "name": "Trend verdict",
      "status": "confirmed",
-     "direction": "bearish",
+     "direction": "neutral",
      "definition": "The trend is the dominant direction of price over months, read from swing highs and lows, the slope of the lines through them, and where price sits against its long averages. Bullish means higher highs and higher lows. Bearish means lower highs and lower lows. Range-bound means neither side is winning.",
-     "meaning": "The trend verdict is bearish. Swing structure is lower highs and lower lows (0 higher highs, 0 higher lows, 2 lower highs, 2 lower lows across the last 6 swings). The two trend lines form a parallel descending channel. Price $633.93 sits below its 50-day average and below its 200-day average.",
+     "meaning": "The trend verdict is range-bound. Swing structure is mixed (0 higher highs, 1 higher lows, 2 lower highs, 1 lower lows across the last 6 swings). The two trend lines form a converging lines (wedge or triangle forming). Price $677.99 sits above its 50-day average and below its 200-day average.",
      "confirms": "The verdict strengthens if price breaks the last swing point in the trend direction and holds it on a close.",
      "invalidates": "A close through the last swing point against the trend, held for two sessions, ends this verdict and the structure gets re-read.",
      "evidence": {
-      "structure": "lower highs and lower lows",
-      "channel": "parallel descending channel",
+      "structure": "mixed",
+      "channel": "converging lines (wedge or triangle forming)",
       "resistance_line": {
-       "slope_per_bar": -3.057,
+       "slope_per_bar": -1.34,
        "a": {
-        "i": 230,
-        "t": 1793194200,
-        "p": 726.14
-       },
-       "b": {
-        "i": 240,
+        "i": 223,
         "t": 1794407400,
         "p": 695.57
        },
-       "from_date": "2026-10-28",
-       "to_date": "2026-11-11"
+       "b": {
+        "i": 238,
+        "t": 1796308200,
+        "p": 675.47
+       },
+       "from_date": "2026-11-11",
+       "to_date": "2026-12-03"
       },
       "support_line": {
-       "slope_per_bar": -3.7109,
+       "slope_per_bar": 1.2569,
        "a": {
-        "i": 236,
-        "t": 1793889000,
-        "p": 647.05
-       },
-       "b": {
-        "i": 247,
+        "i": 230,
         "t": 1795185000,
         "p": 606.23
        },
-       "from_date": "2026-11-05",
-       "to_date": "2026-11-20"
+       "b": {
+        "i": 246,
+        "t": 1797345000,
+        "p": 626.34
+       },
+       "from_date": "2026-11-20",
+       "to_date": "2026-12-15"
       },
       "swing_supports": [
-       610.15,
-       607.05,
-       606.23
+       661.14,
+       647.05,
+       626.34
       ],
       "swing_resistances": [
-       636.6,
        695.57,
-       721.89
+       721.89,
+       722.03
       ],
       "traffic_support_shelves": [
        {
-        "level": 630.42,
+        "level": 675.32,
         "days": 14,
         "side": "support"
        },
        {
-        "level": 626.96,
-        "days": 24,
+        "level": 671.87,
+        "days": 15,
         "side": "support"
        },
        {
-        "level": 623.51,
-        "days": 35,
+        "level": 668.41,
+        "days": 15,
         "side": "support"
        }
       ],
       "traffic_resistance_shelves": [
        {
-        "level": 644.23,
-        "days": 8,
+        "level": 678.78,
+        "days": 14,
         "side": "resistance"
        },
        {
-        "level": 647.69,
-        "days": 10,
+        "level": 682.23,
+        "days": 15,
         "side": "resistance"
        },
        {
-        "level": 651.14,
-        "days": 8,
+        "level": 685.69,
+        "days": 14,
         "side": "resistance"
        }
       ],
-      "score": -5
+      "score": 0
      }
     }
    ]
@@ -119,38 +119,38 @@
      "status": "forming",
      "direction": "neutral",
      "definition": "Moving averages smooth price over a set number of days. When the short averages sit above the long ones in order, buyers have been in control at every horizon. The reverse stack means sellers have.",
-     "meaning": "The averages are not in a clean stack, so the timeframes disagree. Price is below the 50-day, below the 200-day.",
+     "meaning": "The averages are not in a clean stack, so the timeframes disagree. Price is above the 50-day, below the 200-day.",
      "confirms": "The stack holding while price rides the shortest average confirms it.",
      "invalidates": "Averages crossing out of order ends the stack read.",
      "evidence": {
       "sma": {
        "10": {
-        "value": 652.28,
-        "slope_per_day": -3.422,
-        "price_vs": "below"
+        "value": 649.71,
+        "slope_per_day": -0.365,
+        "price_vs": "above"
        },
        "20": {
-        "value": 666.73,
-        "slope_per_day": -3.914,
-        "price_vs": "below"
+        "value": 651.82,
+        "slope_per_day": 0.57,
+        "price_vs": "above"
        },
        "50": {
-        "value": 707.05,
-        "slope_per_day": -1.462,
-        "price_vs": "below"
+        "value": 676.67,
+        "slope_per_day": -1.935,
+        "price_vs": "above"
        },
        "100": {
-        "value": 708.46,
-        "slope_per_day": -0.86,
+        "value": 700.6,
+        "slope_per_day": -0.197,
         "price_vs": "below"
        },
        "200": {
-        "value": 683.5,
-        "slope_per_day": 0.138,
+        "value": 687.53,
+        "slope_per_day": 0.26,
         "price_vs": "below"
        }
       },
-      "price": 633.93
+      "price": 677.99
      }
     },
     {
@@ -158,25 +158,27 @@
      "status": "absent",
      "direction": "bullish",
      "definition": "A cross of the 50-day average through the 200-day average. It marks the moment the medium trend overtook the long trend. It is a slow signal: it confirms a turn more often than it starts one.",
-     "meaning": "No such cross in the last year of data. The 50-day is at $707.05 and the 200-day at $683.50",
+     "meaning": "No such cross in the last year of data. The 50-day is at $676.67 and the 200-day at $687.53",
      "confirms": "The 50-day crossing the 200-day is the event itself.",
      "invalidates": "Nothing to invalidate: the event has not happened.",
      "evidence": {
-      "sma50": 707.05,
-      "sma200": 683.5
+      "sma50": 676.67,
+      "sma200": 687.53
      }
     },
     {
      "name": "Death cross (SMA 50 under SMA 200)",
-     "status": "absent",
+     "status": "confirmed",
      "direction": "bearish",
      "definition": "A cross of the 50-day average through the 200-day average. It marks the moment the medium trend overtook the long trend. It is a slow signal: it confirms a turn more often than it starts one.",
-     "meaning": "No such cross in the last year of data. The 50-day is at $707.05 and the 200-day at $683.50",
-     "confirms": "The 50-day crossing the 200-day is the event itself.",
-     "invalidates": "Nothing to invalidate: the event has not happened.",
+     "meaning": "The cross happened on 2026-12-15, 4 sessions ago. The 50-day now sits below the 200-day ($676.67 vs $687.53).",
+     "confirms": "Price holding above the 200-day average after the cross confirms it.",
+     "invalidates": "The reverse cross, or a hard fall back through the 200-day, kills it.",
      "evidence": {
-      "sma50": 707.05,
-      "sma200": 683.5
+      "cross_date": "2026-12-15",
+      "sessions_ago": 4,
+      "sma50": 676.67,
+      "sma200": 687.53
      }
     }
    ]
@@ -189,28 +191,31 @@
      "status": "confirmed",
      "direction": "neutral",
      "definition": "The Relative Strength Index measures the speed of recent gains against recent losses, on a 0 to 100 scale. Above 70 is called overbought, below 30 oversold. It describes momentum, not value.",
-     "meaning": "RSI is 38.6, neutral. Divergence check against the last two swing lows: none.",
+     "meaning": "RSI is 56.2, neutral. Divergence check against the last two swing lows: none.",
      "confirms": "For a reversal read, RSI crossing back through 30 from below, or a divergence that price then confirms with a higher low.",
      "invalidates": "RSI staying pinned at an extreme while price trends through it: in a strong trend, extremes can persist and the mean-reversion read fails.",
      "evidence": {
-      "rsi": 38.6,
+      "rsi": 56.2,
       "state": "neutral",
       "divergence": "none"
      }
     },
     {
      "name": "MACD 12, 26, 9",
-     "status": "forming",
-     "direction": "bearish",
+     "status": "confirmed",
+     "direction": "bullish",
      "definition": "MACD compares two exponential averages of price. The MACD line crossing its signal line marks momentum changing hands. The histogram is the gap between them: widening means the move is accelerating, narrowing means it is tiring.",
-     "meaning": "MACD is -20.16, signal -17.66, histogram -2.50 and narrowing. No cross in the last 10 sessions.",
+     "meaning": "MACD is -3.36, signal -8.80, histogram +5.43 and widening. Last cross: bullish on 2026-12-17.",
      "confirms": "A fresh cross in the trend direction, with the histogram expanding.",
      "invalidates": "A cross back the other way, or the histogram flipping sign.",
      "evidence": {
-      "macd": -20.16,
-      "signal": -17.66,
-      "histogram": -2.5,
-      "last_cross": null
+      "macd": -3.36,
+      "signal": -8.8,
+      "histogram": 5.43,
+      "last_cross": [
+       "bullish",
+       "2026-12-17"
+      ]
      }
     },
     {
@@ -218,30 +223,30 @@
      "status": "confirmed",
      "direction": "neutral",
      "definition": "Bollinger Bands wrap price in a channel two standard deviations wide around its 20-day average. Percent B says where price sits inside that channel: 1 is the top band, 0 the bottom, outside either means price is walking the band in a strong trend. Bandwidth measures volatility: a squeeze, bandwidth at its lowest quarter of the year, often precedes a large move.",
-     "meaning": "Price is inside the bands: upper $716.15, middle $666.73, lower $617.31, percent B 0.17, bandwidth 14.8 percent. Squeeze: no.",
+     "meaning": "Price is inside the bands: upper $683.08, middle $651.82, lower $620.56, percent B 0.92, bandwidth 9.6 percent. Squeeze: no.",
      "confirms": "A band walk that keeps closing outside the band confirms trend strength. A squeeze confirms when price breaks the range it built.",
      "invalidates": "Two closes back inside the band end a band walk read.",
      "evidence": {
-      "upper": 716.15,
-      "mid": 666.73,
-      "lower": 617.31,
-      "pct_b": 0.17,
-      "bandwidth_pct": 14.8,
+      "upper": 683.08,
+      "mid": 651.82,
+      "lower": 620.56,
+      "pct_b": 0.92,
+      "bandwidth_pct": 9.6,
       "squeeze": false
      }
     },
     {
      "name": "Stochastic 14, 3",
-     "status": "confirmed",
-     "direction": "bullish",
+     "status": "forming",
+     "direction": "bearish",
      "definition": "The stochastic oscillator places today's close inside the last 14 days' range. Percent K is the fast line, percent D its average. Crosses under 20 are read as momentum turning up from washed-out; crosses over 80 as momentum turning down from stretched.",
-     "meaning": "Percent K is 37.9, percent D 27.7. Signal: bullish cross out of oversold.",
+     "meaning": "Percent K is 92.3, percent D 69.2. No cross in the last 5 sessions.",
      "confirms": "The cross itself is the confirmation; price then has to take out the prior day's high to follow through.",
      "invalidates": "Percent K falling back under percent D after a bullish cross kills it.",
      "evidence": {
-      "pct_k": 37.9,
-      "pct_d": 27.7,
-      "cross": "bullish cross out of oversold"
+      "pct_k": 92.3,
+      "pct_d": 69.2,
+      "cross": null
      }
     }
    ]
@@ -254,16 +259,16 @@
      "status": "confirmed",
      "direction": "bullish",
      "definition": "One candle with a small body at the top and a long lower tail, at least twice the body, after a decline. Sellers pushed price down and buyers took it back before the close.",
-     "meaning": "Printed on 2026-11-18, 5 session(s) ago, on a candle that ran $653.05 to $662.80 and closed at $659.51.",
+     "meaning": "Printed on 2026-12-16, 3 session(s) ago, on a candle that ran $627.83 to $641.92 and closed at $638.94.",
      "confirms": "The next session trading in the pattern's direction, through the pattern candle's extreme, confirms it.",
      "invalidates": "A close back through the pattern candle's other extreme kills it.",
      "evidence": {
-      "date": "2026-11-18",
-      "sessions_ago": 5,
-      "open": 661.03,
-      "high": 662.8,
-      "low": 653.05,
-      "close": 659.51
+      "date": "2026-12-16",
+      "sessions_ago": 3,
+      "open": 635.36,
+      "high": 641.92,
+      "low": 627.83,
+      "close": 638.94
      }
     },
     {
@@ -292,14 +297,19 @@
     },
     {
      "name": "Hanging man",
-     "status": "absent",
-     "direction": "neutral",
+     "status": "confirmed",
+     "direction": "bearish",
      "definition": "One candle with a small body at the top and a long lower tail, after a rise. It looks like a hammer but sits at a high, where it warns instead of promising.",
-     "meaning": "Not printed in the last 10 sessions.",
-     "confirms": "The candle shape itself printing is the event.",
-     "invalidates": "Nothing to invalidate: it is not on the chart.",
+     "meaning": "Printed on 2026-12-21, 0 session(s) ago, on a candle that ran $672.93 to $681.60 and closed at $677.99.",
+     "confirms": "The next session trading in the pattern's direction, through the pattern candle's extreme, confirms it.",
+     "invalidates": "A close back through the pattern candle's other extreme kills it.",
      "evidence": {
-      "window": "last 10 sessions"
+      "date": "2026-12-21",
+      "sessions_ago": 0,
+      "open": 679.91,
+      "high": 681.6,
+      "low": 672.93,
+      "close": 677.99
      }
     },
     {
@@ -319,16 +329,16 @@
      "status": "confirmed",
      "direction": "bearish",
      "definition": "A red candle whose body fully covers the prior green candle's body. Sellers took back in one day everything buyers won the day before.",
-     "meaning": "Printed on 2026-11-13, 8 session(s) ago, on a candle that ran $671.68 to $688.75 and closed at $679.89.",
+     "meaning": "Printed on 2026-12-14, 5 session(s) ago, on a candle that ran $631.74 to $650.16 and closed at $631.80.",
      "confirms": "The next session trading in the pattern's direction, through the pattern candle's extreme, confirms it.",
      "invalidates": "A close back through the pattern candle's other extreme kills it.",
      "evidence": {
-      "date": "2026-11-13",
-      "sessions_ago": 8,
-      "open": 688.54,
-      "high": 688.75,
-      "low": 671.68,
-      "close": 679.89
+      "date": "2026-12-14",
+      "sessions_ago": 5,
+      "open": 641.58,
+      "high": 650.16,
+      "low": 631.74,
+      "close": 631.8
      }
     },
     {
@@ -416,38 +426,6 @@
      }
     },
     {
-     "name": "Gap down on 2026-10-22",
-     "status": "confirmed",
-     "direction": "bearish",
-     "definition": "A gap is a jump between one day's close and the next day's range, leaving empty price space. Breakaway gaps leave a base, runaway gaps sit mid-move, exhaustion gaps print at the end of a move and stall. An unfilled gap is open price space price often revisits.",
-     "meaning": "On 2026-10-22 the stock gapped down: the gap zone is $715.43 to $719.71. Class: breakaway (it left a flat base). It is filled.",
-     "confirms": "An unfilled gap in the trend direction that price refuses to revisit confirms the move's urgency.",
-     "invalidates": "A filled gap loses its information; the zone becomes ordinary price.",
-     "evidence": {
-      "date": "2026-10-22",
-      "zone_low": 715.43,
-      "zone_high": 719.71,
-      "filled": true,
-      "class": "breakaway (it left a flat base)"
-     }
-    },
-    {
-     "name": "Gap down on 2026-10-30",
-     "status": "confirmed",
-     "direction": "bearish",
-     "definition": "A gap is a jump between one day's close and the next day's range, leaving empty price space. Breakaway gaps leave a base, runaway gaps sit mid-move, exhaustion gaps print at the end of a move and stall. An unfilled gap is open price space price often revisits.",
-     "meaning": "On 2026-10-30 the stock gapped down: the gap zone is $698.63 to $711.62. Class: breakaway (it left a flat base). It is still open.",
-     "confirms": "An unfilled gap in the trend direction that price refuses to revisit confirms the move's urgency.",
-     "invalidates": "A filled gap loses its information; the zone becomes ordinary price.",
-     "evidence": {
-      "date": "2026-10-30",
-      "zone_low": 698.63,
-      "zone_high": 711.62,
-      "filled": false,
-      "class": "breakaway (it left a flat base)"
-     }
-    },
-    {
      "name": "Gap down on 2026-11-05",
      "status": "confirmed",
      "direction": "bearish",
@@ -462,6 +440,38 @@
       "filled": true,
       "class": "breakaway (it left a flat base)"
      }
+    },
+    {
+     "name": "Gap down on 2026-12-07",
+     "status": "confirmed",
+     "direction": "bearish",
+     "definition": "A gap is a jump between one day's close and the next day's range, leaving empty price space. Breakaway gaps leave a base, runaway gaps sit mid-move, exhaustion gaps print at the end of a move and stall. An unfilled gap is open price space price often revisits.",
+     "meaning": "On 2026-12-07 the stock gapped down: the gap zone is $648.66 to $652.06. Class: possible exhaustion (the move stalled right after it). It is filled.",
+     "confirms": "An unfilled gap in the trend direction that price refuses to revisit confirms the move's urgency.",
+     "invalidates": "A filled gap loses its information; the zone becomes ordinary price.",
+     "evidence": {
+      "date": "2026-12-07",
+      "zone_low": 648.66,
+      "zone_high": 652.06,
+      "filled": true,
+      "class": "possible exhaustion (the move stalled right after it)"
+     }
+    },
+    {
+     "name": "Gap up on 2026-12-17",
+     "status": "confirmed",
+     "direction": "bullish",
+     "definition": "A gap is a jump between one day's close and the next day's range, leaving empty price space. Breakaway gaps leave a base, runaway gaps sit mid-move, exhaustion gaps print at the end of a move and stall. An unfilled gap is open price space price often revisits.",
+     "meaning": "On 2026-12-17 the stock gapped up: the gap zone is $641.92 to $650.19. Class: runaway (it sits inside a running move). It is still open.",
+     "confirms": "An unfilled gap in the trend direction that price refuses to revisit confirms the move's urgency.",
+     "invalidates": "A filled gap loses its information; the zone becomes ordinary price.",
+     "evidence": {
+      "date": "2026-12-17",
+      "zone_low": 641.92,
+      "zone_high": 650.19,
+      "filled": false,
+      "class": "runaway (it sits inside a running move)"
+     }
     }
    ]
   },
@@ -470,48 +480,42 @@
    "findings": [
     {
      "name": "Climax volume day",
-     "status": "confirmed",
-     "direction": "bearish",
+     "status": "absent",
+     "direction": "neutral",
      "definition": "A climax day trades at least twice the normal volume. It marks a crowd event: capitulation at a low or blow-off at a high. One climax day does not end a move, but it says the move just spent real energy.",
-     "meaning": "Climax days in the last 10 sessions: 2026-11-20 at 2.2x average on a down day.",
+     "meaning": "No climax day in the last 10 sessions. Last session traded 0.8x the 20-day average (55,679,515 shares).",
      "confirms": "A climax at a low that price then holds, with a higher low after it, is the classic capitulation sequence.",
      "invalidates": "Price slicing through the climax day's low on ordinary volume makes the climax just another down day.",
      "evidence": {
-      "avg20_volume": 61079645,
-      "last_volume": 81996700,
-      "last_ratio": 1.34,
-      "climax_days": [
-       {
-        "date": "2026-11-20",
-        "ratio": 2.21,
-        "day": "down"
-       }
-      ]
+      "avg20_volume": 55679515,
+      "last_volume": 43504100,
+      "last_ratio": 0.78,
+      "climax_days": []
      }
     },
     {
      "name": "Distribution signature",
-     "status": "confirmed",
+     "status": "absent",
      "direction": "bearish",
-     "definition": "Distribution is institutions selling into strength over weeks: down days carry clearly more volume than up days. It is how big holders leave without printing one obvious crash.",
-     "meaning": "Over the last 20 sessions, 72 percent of the volume traded on down days. That is a distribution signature.",
-     "confirms": "The share rising, or price making new lows on expanding volume.",
-     "invalidates": "Up-day volume taking the share back above 55 percent ends it.",
+     "definition": "Distribution is institutions selling into strength over weeks: down days carry clearly more volume than up days.",
+     "meaning": "Down days carry only 41 percent of the last 20 sessions' volume. No distribution signature.",
+     "confirms": "Down-day share rising past 58 percent would start it.",
+     "invalidates": "Nothing to invalidate: the signature is not present.",
      "evidence": {
-      "down_volume_share_pct": 71.9,
+      "down_volume_share_pct": 41.1,
       "window": "20 sessions"
      }
     },
     {
      "name": "Accumulation signature",
-     "status": "absent",
+     "status": "confirmed",
      "direction": "bullish",
      "definition": "Accumulation is institutions buying patiently over weeks: up days carry clearly more volume than down days, often while price still looks quiet.",
-     "meaning": "No accumulation signature: up days do not carry the volume.",
+     "meaning": "Up days carry 59 percent of the last 20 sessions' volume. Buyers are doing the heavy lifting: accumulation.",
      "confirms": "Up-day volume share holding above 58 percent while price bases.",
      "invalidates": "Down-day volume taking over ends it.",
      "evidence": {
-      "up_volume_share_pct": 28.1,
+      "up_volume_share_pct": 58.9,
       "window": "20 sessions"
      }
     }
@@ -523,17 +527,17 @@
     {
      "name": "Dow Theory read",
      "status": "forming",
-     "direction": "bearish",
+     "direction": "neutral",
      "definition": "Dow Theory, the oldest trend framework: a primary trend is a sequence of higher highs and higher lows (up) or lower highs and lower lows (down). It is confirmed when price closes beyond the last swing point in the trend direction, and volume should expand in the direction of the primary trend. Secondary reactions against it are noise until they break the sequence.",
-     "meaning": "Primary trend: down (lower highs and lower lows). Confirmation event: none. Volume confirmation: yes, volume expands in the primary direction.",
+     "meaning": "Primary trend: sideways (swings disagree). Confirmation event: none. Volume confirmation: no, volume does not confirm.",
      "confirms": "Each new swing extending the sequence, on expanding volume, confirms it.",
      "invalidates": "A close beyond the last swing point against the primary trend, followed by a failed retest, ends the Dow read.",
      "evidence": {
-      "primary_trend": "down (lower highs and lower lows)",
+      "primary_trend": "sideways (swings disagree)",
       "confirmation": "none",
-      "volume_confirms": true,
-      "last_swing_high": 695.57,
-      "last_swing_low": 606.23
+      "volume_confirms": false,
+      "last_swing_high": 675.47,
+      "last_swing_low": 626.34
      }
     }
    ]
@@ -546,7 +550,7 @@
      "status": "forming",
      "direction": "bullish",
      "definition": "Elliott Wave theory says moves unfold in counted waves: five in the trend direction (the impulse), three against it (the correction, labeled A, B, C). The C leg often measures a Fibonacci extension of the A leg. It is an interpretation framework, never a fact: the same swings can carry more than one honest count.",
-     "meaning": "INTERPRETATION, not fact: the five swings from 2026-07-29 can be counted as an impulse up: 2026-07-29 $661.14, 2026-08-17 $734.58, 2026-09-16 $700.00, 2026-10-06 $762.86, 2026-11-05 $647.05. If the count is right, that directional move is a complete or nearly complete impulse and a three-wave correction follows or is underway.",
+     "meaning": "INTERPRETATION, not fact: the five swings from 2026-07-29 can be counted as an impulse up: 2026-07-29 $661.14, 2026-08-17 $734.58, 2026-09-16 $700.00, 2026-10-06 $762.86, 2026-11-20 $606.23. If the count is right, that directional move is a complete or nearly complete impulse and a three-wave correction follows or is underway.",
      "confirms": "A three-wave correction after this impulse, turning at a Fibonacci extension, supports the count.",
      "invalidates": "A close back through the wave 4 point at $762.86 breaks this count.",
      "evidence": {
@@ -574,8 +578,8 @@
         "kind": "H"
        },
        {
-        "date": "2026-11-05",
-        "p": 647.05,
+        "date": "2026-11-20",
+        "p": 606.23,
         "kind": "L"
        }
       ]
@@ -591,7 +595,7 @@
      "status": "confirmed",
      "direction": "neutral",
      "definition": "Fibonacci retracement divides a completed move by fixed ratios (23.6, 38.2, 50, 61.8, 78.6 percent) to map where a pullback often pauses. It is a level map, not a signal: the levels matter because many traders watch the same ones, and because they land on real shelves.",
-     "meaning": "Measured from the low $555.60 on 2026-03-30 to the high $762.86 on 2026-10-06. Price at $633.93 has retraced 62.2 percent of the advance. Levels price has touched and reacted at: 0.236 ($713.95, 2026-10-15), 0.382 ($683.69, 2026-10-30), 0.5 ($659.23, 2026-11-09), 0.618 ($634.77, 2026-11-25). Confluences: 0.618 at $634.77 meets the shelf near $630.42.",
+     "meaning": "Measured from the low $555.60 on 2026-03-30 to the high $762.86 on 2026-10-06. Price at $677.99 has retraced 40.9 percent of the advance. Levels price has touched and reacted at: 0.236 ($713.95, 2026-10-15), 0.382 ($683.69, 2026-10-30), 0.5 ($659.23, 2026-11-09), 0.618 ($634.77, 2026-11-25). Confluences: 0.382 at $683.69 meets the shelf near $678.78; 0.382 at $683.69 meets the shelf near $682.23; 0.382 at $683.69 meets the shelf near $685.69.",
      "confirms": "A level confirms itself when price touches it and reverses with a candle or volume signature.",
      "invalidates": "A level that price closes through twice stops being a level on this map and the next one down takes over.",
      "evidence": {
@@ -629,15 +633,17 @@
        }
       ],
       "confluences": [
-       "0.618 at $634.77 meets the shelf near $630.42"
+       "0.382 at $683.69 meets the shelf near $678.78",
+       "0.382 at $683.69 meets the shelf near $682.23",
+       "0.382 at $683.69 meets the shelf near $685.69"
       ],
       "fib_anchor_a": {
-       "i": 83,
+       "i": 66,
        "t": 1774877400,
        "p": 555.6
       },
       "fib_anchor_b": {
-       "i": 214,
+       "i": 197,
        "t": 1791293400,
        "p": 762.86
       }
@@ -913,13 +919,48 @@
     },
     {
      "name": "Symmetrical triangle",
-     "status": "absent",
-     "direction": "neutral",
+     "status": "confirmed",
+     "direction": "bullish",
      "definition": "Highs falling and lows rising into a point, after a directional move. Energy coils; the direction of the break, not the shape, gives the trade. Until the break it is neutral.",
-     "meaning": "The swing structure on this chart does not form this pattern. Reporting it anyway would be forcing a shape onto the data.",
-     "confirms": "The swing points described in the definition lining up is the event.",
-     "invalidates": "Nothing to invalidate: the pattern is not there.",
-     "evidence": {}
+     "meaning": "Highs fall at -1.340 a day and lows rise at +1.257 a day: the range is coiling into a point. It broke up on 2026-12-21.",
+     "confirms": "A close outside either line, held for a second session, confirms the break.",
+     "invalidates": "Price drifting out of the apex with no conviction move makes the pattern moot.",
+     "evidence": {
+      "resistance_line": {
+       "slope_per_bar": -1.34,
+       "a": {
+        "i": 223,
+        "t": 1794407400,
+        "p": 695.57
+       },
+       "b": {
+        "i": 238,
+        "t": 1796308200,
+        "p": 675.47
+       },
+       "from_date": "2026-11-11",
+       "to_date": "2026-12-03"
+      },
+      "support_line": {
+       "slope_per_bar": 1.2569,
+       "a": {
+        "i": 230,
+        "t": 1795185000,
+        "p": 606.23
+       },
+       "b": {
+        "i": 246,
+        "t": 1797345000,
+        "p": 626.34
+       },
+       "from_date": "2026-11-20",
+       "to_date": "2026-12-15"
+      },
+      "break": [
+       "up",
+       "2026-12-21"
+      ]
+     }
     },
     {
      "name": "Bearish flag",
@@ -973,31 +1014,26 @@
     },
     {
      "name": "Rectangle (horizontal channel)",
-     "status": "confirmed",
-     "direction": "bearish",
+     "status": "absent",
+     "direction": "neutral",
      "definition": "Price boxed between a flat ceiling and a flat floor, touching each at least twice. A balance zone. The break out of the box, either way, is the signal; inside the box there is no edge.",
-     "meaning": "A box between $700.00 and $762.86, touched 6 times at the top and 12 times at the bottom, from 2026-08-19. It broke down on 2026-11-25.",
-     "confirms": "A close outside the box, held a second session, confirms the break.",
-     "invalidates": "A failed break that closes back inside the box within two sessions kills it.",
-     "evidence": {
-      "top": 762.86,
-      "bottom": 700.0,
-      "touches_top": 6,
-      "touches_bottom": 12
-     }
+     "meaning": "The swing structure on this chart does not form this pattern. Reporting it anyway would be forcing a shape onto the data.",
+     "confirms": "The swing points described in the definition lining up is the event.",
+     "invalidates": "Nothing to invalidate: the pattern is not there.",
+     "evidence": {}
     },
     {
      "name": "Island reversal",
      "status": "confirmed",
      "direction": "bearish",
      "definition": "A gap one way, a few isolated sessions, then a gap back, leaving a small island of price stranded. A violent about-face: everyone who traded the island is trapped on the wrong side.",
-     "meaning": "An island top: the gap into it printed on 2026-10-06 and the gap back out on 2026-10-13, stranding the sessions between.",
+     "meaning": "An island top: the gap into it printed on 2026-11-30 and the gap back out on 2026-12-07, stranding the sessions between.",
      "confirms": "The pattern is complete at the second gap; follow-through in the same direction confirms it.",
      "invalidates": "Price closing back through the island fills it and ends the read.",
      "evidence": {
       "kind": "top",
-      "gap_in": "2026-10-06",
-      "gap_out": "2026-10-13"
+      "gap_in": "2026-11-30",
+      "gap_out": "2026-12-07"
      }
     }
    ]
@@ -1006,47 +1042,47 @@
  "shelves": {
   "support": [
    {
-    "level": 630.42,
+    "level": 675.32,
     "days": 14,
     "side": "support"
    },
    {
-    "level": 626.96,
-    "days": 24,
+    "level": 671.87,
+    "days": 15,
     "side": "support"
    },
    {
-    "level": 623.51,
-    "days": 35,
+    "level": 668.41,
+    "days": 15,
     "side": "support"
    }
   ],
   "resistance": [
    {
-    "level": 644.23,
-    "days": 8,
+    "level": 678.78,
+    "days": 14,
     "side": "resistance"
    },
    {
-    "level": 647.69,
-    "days": 10,
+    "level": 682.23,
+    "days": 15,
     "side": "resistance"
    },
    {
-    "level": 651.14,
-    "days": 8,
+    "level": 685.69,
+    "days": 14,
     "side": "resistance"
    }
   ],
   "swing_supports": [
-   610.15,
-   607.05,
-   606.23
+   661.14,
+   647.05,
+   626.34
   ],
   "swing_resistances": [
-   636.6,
    695.57,
-   721.89
+   721.89,
+   722.03
   ]
  },
  "scatter": {
@@ -1058,99 +1094,31 @@
     "y_label": "Next 5-day return, percent",
     "points": [
      [
-      36.3,
-      3.92
-     ],
-     [
-      46.3,
-      2.43
-     ],
-     [
-      53.4,
-      0.62
-     ],
-     [
-      55.2,
-      0.04
-     ],
-     [
-      57.5,
-      -1.25
-     ],
-     [
-      58.9,
-      -1.73
-     ],
-     [
-      58.8,
-      -0.95
-     ],
-     [
-      55.3,
-      0.41
-     ],
-     [
-      53.6,
-      0.74
-     ],
-     [
-      48.0,
-      1.0
-     ],
-     [
-      46.8,
-      2.21
-     ],
-     [
-      52.2,
-      1.49
-     ],
-     [
-      57.3,
-      0.45
-     ],
-     [
-      57.8,
-      -0.72
-     ],
-     [
-      53.5,
-      0.21
-     ],
-     [
-      59.2,
-      -0.86
-     ],
-     [
-      59.7,
-      -3.05
-     ],
-     [
-      58.4,
+      59.3,
       -1.59
      ],
      [
-      50.4,
+      49.8,
       0.2
      ],
      [
-      52.7,
+      52.5,
       0.15
      ],
      [
-      52.1,
+      51.8,
       0.68
      ],
      [
-      39.4,
+      37.8,
       3.79
      ],
      [
-      47.9,
+      47.4,
       2.75
      ],
      [
-      51.9,
+      51.7,
       1.4
      ],
      [
@@ -1158,23 +1126,23 @@
       -0.14
      ],
      [
-      55.8,
+      56.0,
       0.11
      ],
      [
-      60.2,
+      60.7,
       -2.31
      ],
      [
-      61.7,
+      62.3,
       -4.34
      ],
      [
-      57.5,
+      57.7,
       -5.15
      ],
      [
-      50.1,
+      49.9,
       -1.97
      ],
      [
@@ -1182,63 +1150,63 @@
       -1.89
      ],
      [
-      45.6,
+      45.3,
       -0.82
      ],
      [
-      38.6,
+      38.1,
       1.22
      ],
      [
-      34.1,
+      33.5,
       0.6
      ],
      [
-      44.3,
+      44.1,
       -1.27
      ],
      [
-      47.6,
+      47.4,
       -2.12
      ],
      [
-      45.8,
+      45.6,
       -0.93
      ],
      [
-      47.0,
+      46.9,
       -1.57
      ],
      [
-      39.8,
+      39.5,
       1.36
      ],
      [
-      40.8,
+      40.5,
       -0.08
      ],
      [
-      40.4,
+      40.2,
       1.09
      ],
      [
-      44.2,
+      44.0,
       1.8
      ],
      [
-      42.7,
+      42.5,
       0.96
      ],
      [
-      47.2,
+      47.0,
       -0.25
      ],
      [
-      42.2,
+      42.1,
       1.11
      ],
      [
-      47.4,
+      47.3,
       -1.03
      ],
      [
@@ -1246,7 +1214,7 @@
       -0.96
      ],
      [
-      48.4,
+      48.3,
       -0.05
      ],
      [
@@ -1258,27 +1226,27 @@
       -0.05
      ],
      [
-      43.4,
+      43.3,
       1.03
      ],
      [
-      50.3,
+      50.2,
       -0.5
      ],
      [
-      49.0,
+      48.9,
       -1.91
      ],
      [
-      43.1,
+      43.0,
       -1.01
      ],
      [
-      48.9,
+      48.8,
       -1.21
      ],
      [
-      48.9,
+      48.8,
       -0.73
      ],
      [
@@ -1286,15 +1254,15 @@
       -2.1
      ],
      [
-      41.9,
+      41.8,
       -0.71
      ],
      [
-      39.8,
+      39.7,
       -1.96
      ],
      [
-      45.3,
+      45.2,
       -2.06
      ],
      [
@@ -1302,7 +1270,7 @@
       -3.2
      ],
      [
-      42.2,
+      42.1,
       -1.19
      ],
      [
@@ -1310,11 +1278,11 @@
       -3.24
      ],
      [
-      35.2,
+      35.1,
       -3.35
      ],
      [
-      40.2,
+      40.1,
       -5.05
      ],
      [
@@ -1326,7 +1294,7 @@
       -0.6
      ],
      [
-      34.3,
+      34.2,
       1.95
      ],
      [
@@ -1346,11 +1314,11 @@
       4.43
      ],
      [
-      46.7,
+      46.6,
       4.46
      ],
      [
-      48.8,
+      48.7,
       4.91
      ],
      [
@@ -1386,7 +1354,7 @@
       1.71
      ],
      [
-      74.4,
+      74.5,
       2.32
      ],
      [
@@ -1398,7 +1366,7 @@
       2.05
      ],
      [
-      74.1,
+      74.2,
       0.99
      ],
      [
@@ -1984,6 +1952,74 @@
      [
       37.7,
       -3.88
+     ],
+     [
+      33.9,
+      0.92
+     ],
+     [
+      26.6,
+      8.17
+     ],
+     [
+      42.2,
+      2.92
+     ],
+     [
+      39.4,
+      4.41
+     ],
+     [
+      38.6,
+      6.03
+     ],
+     [
+      44.0,
+      0.53
+     ],
+     [
+      46.2,
+      -2.13
+     ],
+     [
+      49.6,
+      -3.03
+     ],
+     [
+      48.6,
+      -1.89
+     ],
+     [
+      50.4,
+      -5.89
+     ],
+     [
+      45.2,
+      -2.11
+     ],
+     [
+      42.5,
+      -1.92
+     ],
+     [
+      44.5,
+      -3.57
+     ],
+     [
+      45.9,
+      -2.26
+     ],
+     [
+      40.1,
+      5.5
+     ],
+     [
+      43.0,
+      5.83
+     ],
+     [
+      40.7,
+      7.31
      ]
     ]
    },
@@ -1993,74 +2029,6 @@
     "x_label": "Daily range, percent of price",
     "y_label": "Volume, millions of shares",
     "points": [
-     [
-      0.94,
-      42.39
-     ],
-     [
-      0.63,
-      23.03
-     ],
-     [
-      1.12,
-      40.96
-     ],
-     [
-      0.99,
-      54.54
-     ],
-     [
-      0.99,
-      47.84
-     ],
-     [
-      0.87,
-      47.07
-     ],
-     [
-      0.83,
-      53.61
-     ],
-     [
-      1.15,
-      43.46
-     ],
-     [
-      0.78,
-      37.16
-     ],
-     [
-      1.31,
-      55.03
-     ],
-     [
-      1.29,
-      58.27
-     ],
-     [
-      1.98,
-      75.16
-     ],
-     [
-      1.49,
-      49.54
-     ],
-     [
-      1.08,
-      55.15
-     ],
-     [
-      2.23,
-      70.65
-     ],
-     [
-      0.99,
-      78.88
-     ],
-     [
-      0.93,
-      60.37
-     ],
      [
       0.63,
       43.7
@@ -2996,6 +2964,74 @@
      [
       4.28,
       82.0
+     ],
+     [
+      2.25,
+      35.5
+     ],
+     [
+      1.27,
+      50.4
+     ],
+     [
+      1.72,
+      50.01
+     ],
+     [
+      1.14,
+      37.64
+     ],
+     [
+      1.79,
+      39.67
+     ],
+     [
+      1.81,
+      53.36
+     ],
+     [
+      1.15,
+      39.52
+     ],
+     [
+      1.26,
+      33.12
+     ],
+     [
+      2.14,
+      44.79
+     ],
+     [
+      4.07,
+      58.73
+     ],
+     [
+      2.12,
+      54.96
+     ],
+     [
+      2.92,
+      38.95
+     ],
+     [
+      2.06,
+      42.92
+     ],
+     [
+      2.21,
+      49.67
+     ],
+     [
+      2.62,
+      60.19
+     ],
+     [
+      2.16,
+      64.39
+     ],
+     [
+      1.28,
+      43.5
      ]
     ]
    },
@@ -3005,74 +3041,6 @@
     "x_label": "Percent B (0 is the lower band, 1 the upper)",
     "y_label": "Next 5-day return, percent",
     "points": [
-     [
-      0.69,
-      -1.73
-     ],
-     [
-      0.67,
-      -0.95
-     ],
-     [
-      0.56,
-      0.41
-     ],
-     [
-      0.5,
-      0.74
-     ],
-     [
-      0.33,
-      1.0
-     ],
-     [
-      0.3,
-      2.21
-     ],
-     [
-      0.49,
-      1.49
-     ],
-     [
-      0.7,
-      0.45
-     ],
-     [
-      0.72,
-      -0.72
-     ],
-     [
-      0.6,
-      0.21
-     ],
-     [
-      0.84,
-      -0.86
-     ],
-     [
-      0.85,
-      -3.05
-     ],
-     [
-      0.78,
-      -1.59
-     ],
-     [
-      0.52,
-      0.2
-     ],
-     [
-      0.59,
-      0.15
-     ],
-     [
-      0.54,
-      0.68
-     ],
-     [
-      -0.17,
-      3.79
-     ],
      [
       0.28,
       2.75
@@ -3912,6 +3880,74 @@
      [
       0.2,
       -3.88
+     ],
+     [
+      0.09,
+      0.92
+     ],
+     [
+      -0.12,
+      8.17
+     ],
+     [
+      0.28,
+      2.92
+     ],
+     [
+      0.19,
+      4.41
+     ],
+     [
+      0.17,
+      6.03
+     ],
+     [
+      0.36,
+      0.53
+     ],
+     [
+      0.46,
+      -2.13
+     ],
+     [
+      0.6,
+      -3.03
+     ],
+     [
+      0.57,
+      -1.89
+     ],
+     [
+      0.67,
+      -5.89
+     ],
+     [
+      0.43,
+      -2.11
+     ],
+     [
+      0.31,
+      -1.92
+     ],
+     [
+      0.39,
+      -3.57
+     ],
+     [
+      0.46,
+      -2.26
+     ],
+     [
+      0.2,
+      5.5
+     ],
+     [
+      0.33,
+      5.83
+     ],
+     [
+      0.21,
+      7.31
      ]
     ]
    }
