@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:14:41.701821-06:00",
+ "generated": "2026-12-22T08:01:01.813896-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1249,7 +1249,7 @@
  "cash_as_of": "2026-12-21T15:14:41-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "scoreboard": {
    "exits": 33,
    "wins": 14,
@@ -1671,7 +1671,7 @@
      "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1685,7 +1685,7 @@
      "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1699,7 +1699,7 @@
      "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1713,7 +1713,7 @@
      "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1727,7 +1727,7 @@
      "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1741,7 +1741,7 @@
      "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1755,7 +1755,7 @@
      "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1769,7 +1769,7 @@
      "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1783,7 +1783,7 @@
      "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1797,7 +1797,7 @@
      "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1811,7 +1811,7 @@
      "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1825,7 +1825,7 @@
      "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1839,7 +1839,7 @@
      "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1853,7 +1853,7 @@
      "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1867,7 +1867,7 @@
      "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1881,7 +1881,7 @@
      "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1895,7 +1895,7 @@
      "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1909,7 +1909,7 @@
      "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1923,7 +1923,7 @@
      "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1937,7 +1937,7 @@
      "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1951,7 +1951,7 @@
      "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1965,7 +1965,7 @@
      "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1979,7 +1979,7 @@
      "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -1993,7 +1993,7 @@
      "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2007,7 +2007,7 @@
      "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2021,7 +2021,7 @@
      "watching_for": "Any Milly-directed options exit executed on a level print without Milly's word in that moment, or any frame written with a one-level-away stop on a choppy box without the widen-the-room call made explicit.",
      "relapses_since_lesson": 1,
      "status": "drifting",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2035,7 +2035,7 @@
      "watching_for": "A 0DTE position held past dying volume with no majority sale, or a first trim waited on past the +20-40% band.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2049,7 +2049,7 @@
      "watching_for": "A runner sold before its named target on a wobble, held past its printed target, or a paper-cut offer read as the caller losing conviction.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2063,7 +2063,7 @@
      "watching_for": "A stop fired on a percent while the level held, or a level break ignored because the percent had not printed.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2077,7 +2077,7 @@
      "watching_for": "An entry taken on a wick that never closed above the level.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2091,7 +2091,7 @@
      "watching_for": "A first entry taken full size, or a trim so small it leaves the position effectively untrimmed.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2105,7 +2105,7 @@
      "watching_for": "A breakdown traded with no volume confirmation.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2119,7 +2119,7 @@
      "watching_for": "A long taken on a name that is only rising with SPY, or a strong name sold because SPY dipped.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    },
    {
@@ -2133,7 +2133,7 @@
      "watching_for": "Any 0DTE position still open into Robinhood's expiring-option window without Milly's explicit acceptance, or a live-watched exit whose sell order is not staged before the named level is near.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-18"
+     "last_checked": "2026-12-21"
     }
    }
   ],
@@ -2423,6 +2423,12 @@
     "date": "2026-12-21",
     "index": 11.76,
     "source": "sync_book.py run 2026-12-21: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
+   },
+   {
+    "date": "2026-12-22",
+    "book_value": 232.2,
+    "index": 11.76,
+    "source": "sync_book.py run 2026-12-22: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
    }
   ],
   "deposits": [
@@ -2489,6 +2495,38 @@
  },
  "wire": [
   {
+   "time": "2026-12-22",
+   "headline": "Whole-market scan 2026-12-22: 1283 passed",
+   "verdict": "Universe 11,868 quoted; 1,283 passed (gem 421, deep 475, crash 387). Top of the screen: MSFT, AVGO, LLY, WMT, JPM, XOM, JNJ, CVX.",
+   "refs": [
+    "scan:2026-12-22"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "AVGO EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Semiconductors & Related Devices. Latest annual 10-K filed 2026-12-16; latest quarterly 10-Q filed 2026-09-10.",
+   "refs": [
+    "dossier:AVGO"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "CVX EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Petroleum Refining. Latest annual 10-K filed 2026-02-24; latest quarterly 10-Q filed 2026-11-05.",
+   "refs": [
+    "dossier:CVX"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "ELV EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Hospital & Medical Service Plans. Latest annual 10-K filed 2026-02-06; latest quarterly 10-Q filed 2026-10-21.",
+   "refs": [
+    "dossier:ELV"
+   ]
+  },
+  {
    "time": "2026-12-21",
    "headline": "Whole-market scan 2026-12-21: 1292 passed",
    "verdict": "Universe 11,868 quoted; 1,292 passed (gem 436, deep 467, crash 389). Top of the screen: MSFT, LLY, JPM, XOM, JNJ, CVX, GE, MRK.",
@@ -2513,30 +2551,6 @@
    ]
   },
   {
-   "time": "2026-12-21",
-   "headline": "BMY EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-29.",
-   "refs": [
-    "dossier:BMY"
-   ]
-  },
-  {
-   "time": "2026-12-21",
-   "headline": "BNS EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 40-F filed 2026-12-02; latest quarterly  filed .",
-   "refs": [
-    "dossier:BNS"
-   ]
-  },
-  {
-   "time": "2026-12-21",
-   "headline": "BNY EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 10-K filed 2026-02-25; latest quarterly 10-Q filed 2026-10-30.",
-   "refs": [
-    "dossier:BNY"
-   ]
-  },
-  {
    "time": "2026-12-18",
    "headline": "Whole-market scan 2026-12-18: 1319 passed",
    "verdict": "Universe 11,871 quoted; 1,319 passed (gem 431, deep 488, crash 400). Top of the screen: LLY, WMT, JPM, JNJ, CVX, GE, MRK, HD.",
@@ -2550,14 +2564,6 @@
    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
    "refs": [
     "outcome:2026-12-18-spy-722c-fill"
-   ]
-  },
-  {
-   "time": "2026-12-17",
-   "headline": "Whole-market scan 2026-12-17: 1341 passed",
-   "verdict": "Universe 11,873 quoted; 1,341 passed (gem 410, deep 497, crash 434). Top of the screen: AMZN, META, WMT, JNJ, PLTR, CVX, MRK, GE.",
-   "refs": [
-    "scan:2026-12-17"
    ]
   },
   {
@@ -2589,29 +2595,29 @@
     "slot": 3,
     "symbol": "DCA CORE (GOOGL, ABBV, BAC, CVX, SPY)",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64 - both names closed ABOVE their dip lines Thu). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64 - both names closed ABOVE their dip lines Mon). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
    },
    {
     "slot": 4,
     "symbol": "NVDA",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop None - no position exists. Written re-underwrite kills govern standing: any DOJ/Commerce action naming Nvidia or Huang; board investigation finding compromise; DSO above 64 again or guidance cut on the Q4 print; a hyperscaler pausing orders citing the probes; SEC ..."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop not applicable - no position exists. Written re-underwrite kills govern standing: any DOJ/Commerce action naming Nvidia or Huang; board investigation finding compromise; DSO above 64 again or guidance cut on the Q4 print; a hyperscaler pausing orders citing the probes; SEC ..."
    },
    {
     "slot": 5,
     "symbol": "BE",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop None - no position exists. Written swing terms for the record: stop on a daily close back below $160.57 (that swing already printed its targets).. Package Section 10 thesis kills; a close below $137 ends the bounce structure. None fired."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop not applicable - no position exists. Written swing terms for the record: stop on a daily close back below $160.57 (that swing already printed its targets).. Package Section 10 thesis kills; a close below $137 ends the bounce structure. None fired."
    }
   ],
   "meta": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "overall": ""
   }
  },
  "graph": {
-  "generated": "2026-12-21",
-  "nodes": 439,
+  "generated": "2026-12-22",
+  "nodes": 442,
   "edges": 253,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -2622,19 +2628,19 @@
  "newsroom": {
   "insights": [
    {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-21: 1292 passed",
-    "body": "Universe 11,868 quoted. 1,292 passed the full screen: gem zone 436, deep 467, crash 389. Top of the screen: MSFT, LLY, JPM, XOM, JNJ, CVX, GE, MRK, HD, PM.",
-    "evidence": "Graph: scan:2026-12-21. Source: market_scan.py, scans/scan-2026-12-21.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-22: 1283 passed",
+    "body": "Universe 11,868 quoted. 1,283 passed the full screen: gem zone 421, deep 475, crash 387. Top of the screen: MSFT, AVGO, LLY, WMT, JPM, XOM, JNJ, CVX, GE, MRK.",
+    "evidence": "Graph: scan:2026-12-22. Source: market_scan.py, scans/scan-2026-12-22.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
    },
    {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "tag": "Dossiers",
-    "title": "153 EDGAR dossiers on file; 10 refreshed 2026-12-21",
-    "body": "Newest dossiers: BMY, BNS, BNY, CVNA, ENB, MCO, MNST, MSFT, PSX, T. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-21.",
+    "title": "155 EDGAR dossiers on file; 10 refreshed 2026-12-22",
+    "body": "Newest dossiers: AVGO, CVX, ELV, EOG, JCI, MFG, MPWR, NGG, SU, XOM. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-22.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
