@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:18:35.633450-06:00",
+ "generated": "2026-12-22T08:01:01.813896-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1249,7 +1249,7 @@
  "cash_as_of": "2026-12-21T15:14:41-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "scoreboard": {
    "exits": 33,
    "wins": 14,
@@ -2423,6 +2423,12 @@
     "date": "2026-12-21",
     "index": 11.76,
     "source": "sync_book.py run 2026-12-21: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
+   },
+   {
+    "date": "2026-12-22",
+    "book_value": 232.2,
+    "index": 11.76,
+    "source": "sync_book.py run 2026-12-22: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
    }
   ],
   "deposits": [
@@ -2489,6 +2495,38 @@
  },
  "wire": [
   {
+   "time": "2026-12-22",
+   "headline": "Whole-market scan 2026-12-22: 1283 passed",
+   "verdict": "Universe 11,868 quoted; 1,283 passed (gem 421, deep 475, crash 387). Top of the screen: MSFT, AVGO, LLY, WMT, JPM, XOM, JNJ, CVX.",
+   "refs": [
+    "scan:2026-12-22"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "AVGO EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Semiconductors & Related Devices. Latest annual 10-K filed 2026-12-16; latest quarterly 10-Q filed 2026-09-10.",
+   "refs": [
+    "dossier:AVGO"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "CVX EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Petroleum Refining. Latest annual 10-K filed 2026-02-24; latest quarterly 10-Q filed 2026-11-05.",
+   "refs": [
+    "dossier:CVX"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "ELV EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Hospital & Medical Service Plans. Latest annual 10-K filed 2026-02-06; latest quarterly 10-Q filed 2026-10-21.",
+   "refs": [
+    "dossier:ELV"
+   ]
+  },
+  {
    "time": "2026-12-21",
    "headline": "Whole-market scan 2026-12-21: 1292 passed",
    "verdict": "Universe 11,868 quoted; 1,292 passed (gem 436, deep 467, crash 389). Top of the screen: MSFT, LLY, JPM, XOM, JNJ, CVX, GE, MRK.",
@@ -2513,30 +2551,6 @@
    ]
   },
   {
-   "time": "2026-12-21",
-   "headline": "BMY EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-11; latest quarterly 10-Q filed 2026-10-29.",
-   "refs": [
-    "dossier:BMY"
-   ]
-  },
-  {
-   "time": "2026-12-21",
-   "headline": "BNS EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 40-F filed 2026-12-02; latest quarterly  filed .",
-   "refs": [
-    "dossier:BNS"
-   ]
-  },
-  {
-   "time": "2026-12-21",
-   "headline": "BNY EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: State Commercial Banks. Latest annual 10-K filed 2026-02-25; latest quarterly 10-Q filed 2026-10-30.",
-   "refs": [
-    "dossier:BNY"
-   ]
-  },
-  {
    "time": "2026-12-18",
    "headline": "Whole-market scan 2026-12-18: 1319 passed",
    "verdict": "Universe 11,871 quoted; 1,319 passed (gem 431, deep 488, crash 400). Top of the screen: LLY, WMT, JPM, JNJ, CVX, GE, MRK, HD.",
@@ -2550,14 +2564,6 @@
    "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
    "refs": [
     "outcome:2026-12-18-spy-722c-fill"
-   ]
-  },
-  {
-   "time": "2026-12-17",
-   "headline": "Whole-market scan 2026-12-17: 1341 passed",
-   "verdict": "Universe 11,873 quoted; 1,341 passed (gem 410, deep 497, crash 434). Top of the screen: AMZN, META, WMT, JNJ, PLTR, CVX, MRK, GE.",
-   "refs": [
-    "scan:2026-12-17"
    ]
   },
   {
@@ -2589,29 +2595,29 @@
     "slot": 3,
     "symbol": "DCA CORE (GOOGL, ABBV, BAC, CVX, SPY)",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64 - both names closed ABOVE their dip lines Thu). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop Program protections, close-judged only: rotation exit two consecutive closes at/below -25% vs program cost (GOOGL $220.19, BAC $38.03); disaster exit one close -40% under cost (GOOGL $176.15, BAC $30.43); dip line -10% under cost doubles that name's buy (GOOGL $264.22, BAC ~$45.64 - both names closed ABOVE their dip lines Mon). No name near an exit line.. Any name's package belief-breaker trips - that name's buys stop, it exits the sleeve. None fired."
    },
    {
     "slot": 4,
     "symbol": "NVDA",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop None - no position exists. Written re-underwrite kills govern standing: any DOJ/Commerce action naming Nvidia or Huang; board investigation finding compromise; DSO above 64 again or guidance cut on the Q4 print; a hyperscaler pausing orders citing the probes; SEC ..."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop not applicable - no position exists. Written re-underwrite kills govern standing: any DOJ/Commerce action naming Nvidia or Huang; board investigation finding compromise; DSO above 64 again or guidance cut on the Q4 print; a hyperscaler pausing orders citing the probes; SEC ..."
    },
    {
     "slot": 5,
     "symbol": "BE",
     "call": ", ",
-    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop None - no position exists. Written swing terms for the record: stop on a daily close back below $160.57 (that swing already printed its targets).. Package Section 10 thesis kills; a close below $137 ends the bounce structure. None fired."
+    "note": " \u00b7 entry None \u00b7 target None \u00b7 stop not applicable - no position exists. Written swing terms for the record: stop on a daily close back below $160.57 (that swing already printed its targets).. Package Section 10 thesis kills; a close below $137 ends the bounce structure. None fired."
    }
   ],
   "meta": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "overall": ""
   }
  },
  "graph": {
-  "generated": "2026-12-21",
-  "nodes": 439,
+  "generated": "2026-12-22",
+  "nodes": 442,
   "edges": 253,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -2622,19 +2628,19 @@
  "newsroom": {
   "insights": [
    {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-21: 1292 passed",
-    "body": "Universe 11,868 quoted. 1,292 passed the full screen: gem zone 436, deep 467, crash 389. Top of the screen: MSFT, LLY, JPM, XOM, JNJ, CVX, GE, MRK, HD, PM.",
-    "evidence": "Graph: scan:2026-12-21. Source: market_scan.py, scans/scan-2026-12-21.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-22: 1283 passed",
+    "body": "Universe 11,868 quoted. 1,283 passed the full screen: gem zone 421, deep 475, crash 387. Top of the screen: MSFT, AVGO, LLY, WMT, JPM, XOM, JNJ, CVX, GE, MRK.",
+    "evidence": "Graph: scan:2026-12-22. Source: market_scan.py, scans/scan-2026-12-22.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
    },
    {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "tag": "Dossiers",
-    "title": "153 EDGAR dossiers on file; 10 refreshed 2026-12-21",
-    "body": "Newest dossiers: BMY, BNS, BNY, CVNA, ENB, MCO, MNST, MSFT, PSX, T. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-21.",
+    "title": "155 EDGAR dossiers on file; 10 refreshed 2026-12-22",
+    "body": "Newest dossiers: AVGO, CVX, ELV, EOG, JCI, MFG, MPWR, NGG, SU, XOM. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-22.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
