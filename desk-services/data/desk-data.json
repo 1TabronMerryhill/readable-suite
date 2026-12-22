@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T08:01:01.813896-06:00",
+ "generated": "2026-12-22T15:16:16.338037-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
-   "total": 232.2,
-   "cash": 223.61,
-   "equity": 8.59,
+   "total": 164.1,
+   "cash": 156.58,
+   "equity": 7.52,
    "options_at_cost": 0,
-   "positions": 5
+   "positions": 4
   },
   "paper": {
    "total": 23.44,
@@ -77,25 +77,44 @@
    "kill": null,
    "order_id": "6af49fcc-0351-44d3-b43a-e257885b14a1",
    "filled_at": ""
-  },
-  {
-   "symbol": "SPY",
-   "name": "SPDR S&P 500 ETF",
-   "bucket": "dca_core",
-   "qty": 0.001406,
-   "fill": 760.4899,
-   "last": 760.4899,
-   "pnl": 0.0,
-   "stop": null,
-   "target": null,
-   "target2": null,
-   "kill": null,
-   "order_id": "6af49fd3-91a7-4c4b-9102-0a3d03b9b77a",
-   "filled_at": ""
   }
  ],
  "options": [],
  "closed": [
+  {
+   "symbol": "SPY",
+   "instrument": "SPY Dec 22 2026 $726 put",
+   "qty": 1,
+   "entry_date": "2026-12-22",
+   "entry_price": 1.21,
+   "exit_date": "2026-12-22",
+   "exit_price": 0.53,
+   "capital_committed": 121.0,
+   "realized_usd": -68.0,
+   "realized_pct": -56.2,
+   "exit_event": "Sold at $0.53 on Milly's direct repeated order after marker DOWN 25 (09:15) and BACKSTOP -50% (09:17) had both fired; he logged his focus lesson next to this loss the same morning (candidate lesson, not yet admitted to the numbered register on his call)",
+   "lesson": "L-001",
+   "process_followed": false,
+   "entry_order_id": "6b2a937c-1b67-4d8b-b89c-78817565b5a5",
+   "exit_order_id": "6b2a9b9d-d1f1-4765-85ff-bf7cc36aeb75"
+  },
+  {
+   "symbol": "SPY",
+   "instrument": "SPY Dec 22 2026 $726 put",
+   "qty": 0.001406,
+   "entry_date": "2026-11-11",
+   "entry_price": 760.4899,
+   "exit_date": "2026-12-22",
+   "exit_price": 727.655,
+   "capital_committed": 121.0,
+   "realized_usd": -68.0,
+   "realized_pct": -56.2,
+   "exit_event": "Sold at $0.53 on Milly's direct repeated order after marker DOWN 25 (09:15) and BACKSTOP -50% (09:17) had both fired; he logged his focus lesson next to this loss the same morning (candidate lesson, not yet admitted to the numbered register on his call)",
+   "lesson": "L-001",
+   "process_followed": false,
+   "entry_order_id": "6af49fd3-91a7-4c4b-9102-0a3d03b9b77a",
+   "exit_order_id": "6b2a942a-e3f8-4bd7-a9bf-dea946531ad6"
+  },
   {
    "symbol": "SPY",
    "instrument": "SPY Dec 18 2026 $727 put",
@@ -1246,20 +1265,20 @@
    }
   ]
  },
- "cash_as_of": "2026-12-21T15:14:41-06:00",
+ "cash_as_of": "2026-12-22T15:15:38-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
   "as_of": "2026-12-22",
   "scoreboard": {
-   "exits": 33,
+   "exits": 35,
    "wins": 14,
-   "losses": 19,
-   "win_rate_pct": 42.4,
+   "losses": 21,
+   "win_rate_pct": 40.0,
    "wins_total_usd": 325.98,
-   "losses_total_usd": -746.24,
-   "net_realized_usd": -420.26,
+   "losses_total_usd": -814.29,
+   "net_realized_usd": -488.31,
    "process_followed_record": "11 wins, 4 losses",
-   "process_skipped_record": "3 wins, 15 losses"
+   "process_skipped_record": "3 wins, 17 losses"
   },
   "rows": [
    {
@@ -1657,6 +1676,30 @@
     "lesson": "L-026",
     "realized_pct": 18.57,
     "illustrative_at_1m_usd": 185700
+   },
+   {
+    "date_closed": "2026-12-22",
+    "symbol": "SPY",
+    "instrument": "SPY shares (DCA fraction, 0.001406 sh)",
+    "exit_event": "Sold at $727.655 by Milly's own hand (broker record, placed_agent user); full DCA SPY fraction closed; no exit reason or pre-written plan for this DCA leg in the firm's files at this sync",
+    "capital_committed": 1.07,
+    "realized_usd": -0.05,
+    "process_followed": false,
+    "lesson": "L-001",
+    "realized_pct": -4.32,
+    "illustrative_at_1m_usd": -43180
+   },
+   {
+    "date_closed": "2026-12-22",
+    "symbol": "SPY",
+    "instrument": "SPY Dec 22 2026 $726 put",
+    "exit_event": "Sold at $0.53 on Milly's direct repeated order after marker DOWN 25 (09:15) and BACKSTOP -50% (09:17) had both fired; he logged his focus lesson next to this loss the same morning (candidate lesson, not yet admitted to the numbered register on his call)",
+    "capital_committed": 121.0,
+    "realized_usd": -68.0,
+    "process_followed": false,
+    "lesson": "L-001",
+    "realized_pct": -56.2,
+    "illustrative_at_1m_usd": -561983
    }
   ],
   "lessons": [
@@ -1671,7 +1714,7 @@
      "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1685,7 +1728,7 @@
      "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1699,7 +1742,7 @@
      "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1713,7 +1756,7 @@
      "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1727,7 +1770,7 @@
      "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1741,7 +1784,7 @@
      "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1755,7 +1798,7 @@
      "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1769,7 +1812,7 @@
      "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1783,7 +1826,7 @@
      "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1797,7 +1840,7 @@
      "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1811,7 +1854,7 @@
      "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1825,7 +1868,7 @@
      "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1839,7 +1882,7 @@
      "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1853,7 +1896,7 @@
      "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1867,7 +1910,7 @@
      "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1881,7 +1924,7 @@
      "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1895,7 +1938,7 @@
      "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1909,7 +1952,7 @@
      "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1923,7 +1966,7 @@
      "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1937,7 +1980,7 @@
      "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1951,7 +1994,7 @@
      "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1965,7 +2008,7 @@
      "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1979,7 +2022,7 @@
      "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -1993,7 +2036,7 @@
      "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2007,7 +2050,7 @@
      "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2021,7 +2064,7 @@
      "watching_for": "Any Milly-directed options exit executed on a level print without Milly's word in that moment, or any frame written with a one-level-away stop on a choppy box without the widen-the-room call made explicit.",
      "relapses_since_lesson": 1,
      "status": "drifting",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2035,7 +2078,7 @@
      "watching_for": "A 0DTE position held past dying volume with no majority sale, or a first trim waited on past the +20-40% band.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2049,7 +2092,7 @@
      "watching_for": "A runner sold before its named target on a wobble, held past its printed target, or a paper-cut offer read as the caller losing conviction.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2063,7 +2106,7 @@
      "watching_for": "A stop fired on a percent while the level held, or a level break ignored because the percent had not printed.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2077,7 +2120,7 @@
      "watching_for": "An entry taken on a wick that never closed above the level.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2091,7 +2134,7 @@
      "watching_for": "A first entry taken full size, or a trim so small it leaves the position effectively untrimmed.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2105,7 +2148,7 @@
      "watching_for": "A breakdown traded with no volume confirmation.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2119,7 +2162,7 @@
      "watching_for": "A long taken on a name that is only rising with SPY, or a strong name sold because SPY dipped.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    },
    {
@@ -2133,7 +2176,7 @@
      "watching_for": "Any 0DTE position still open into Robinhood's expiring-option window without Milly's explicit acceptance, or a live-watched exit whose sell order is not staged before the named level is near.",
      "relapses_since_lesson": 0,
      "status": "holding",
-     "last_checked": "2026-12-21"
+     "last_checked": "2026-12-22"
     }
    }
   ],
@@ -2425,10 +2468,10 @@
     "source": "sync_book.py run 2026-12-21: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
    },
    {
+    "book_value": 164.1,
     "date": "2026-12-22",
-    "book_value": 232.2,
-    "index": 11.76,
-    "source": "sync_book.py run 2026-12-22: cash_verified $223.61 + open positions at fill $8.59 + options at cost $0.00"
+    "index": 8.31,
+    "source": "sync_book.py run 2026-12-22: cash_verified $156.58 + open positions at fill $7.52 + options at cost $0.00"
    }
   ],
   "deposits": [
@@ -2504,6 +2547,30 @@
   },
   {
    "time": "2026-12-22",
+   "headline": "Bought SPY Dec 22 726 put x1 at $1.21 (premium $121) by Milly's own hand at 09:13 CT (placed_agent user, broker record read this run). His own hand trade, not an INDEXPUT package fill. Order 6b2a937c-1b67-4d8b-b89c-78817565b5a5.",
+   "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
+   "refs": [
+    "outcome:2026-12-22-spy-726p-fill"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "Sold the full DCA SPY fraction 0.001406 sh at $727.655 at 09:15 CT by Milly's own hand (placed_agent user, broker record read this run). Cost $1.07 ($760.4899), proceeds $1.02; realized -$0.05. No exit reason or pre-written plan for this DCA leg is in the firm's files at this sync. DCA SPY position closed. Order 6b2a942a-e3f8-4bd7-a9bf-dea946531ad6.",
+   "verdict": "Result: closed_exit (real_fill, feed robinhood_mcp).",
+   "refs": [
+    "outcome:2026-12-22-dca-spy-exit"
+   ]
+  },
+  {
+   "time": "2026-12-22",
+   "headline": "Sold SPY Dec 22 726 put x1 at $0.53 at 09:47 CT on Milly's direct repeated order (placed_agent agentic, broker record read this run). Cost $121, proceeds $53; realized -$68.00. Marker DOWN 25 fired 09:15 and BACKSTOP -50% fired 09:17 before the exit; Milly logged his focus lesson next to this loss the same morning. Position closed; flat in options. Order 6b2a9b9d-d1f1-4765-85ff-bf7cc36aeb75.",
+   "verdict": "Result: closed_exit (real_fill, feed robinhood_mcp).",
+   "refs": [
+    "outcome:2026-12-22-spy-726p-exit"
+   ]
+  },
+  {
+   "time": "2026-12-22",
    "headline": "AVGO EDGAR dossier refreshed",
    "verdict": "EDGAR dossier on file. Sector: Semiconductors & Related Devices. Latest annual 10-K filed 2026-12-16; latest quarterly 10-Q filed 2026-09-10.",
    "refs": [
@@ -2535,35 +2602,11 @@
    ]
   },
   {
-   "time": "2026-12-21",
-   "headline": "ANET Trigger C remained unfilled on Mon Dec 21: the Robinhood read this run shows no new orders at all today (newest option order still Dec 18, newest equity order still Nov 11), cash unchanged at $223.61, and no ANET execution exists in ledger.json; the slot was NOT a live slot today (nineteenth day per today's brief; the fill-or-lapse decision remains Milly's, with the coherence flag standing - target 1 $217.41 sits below the latest closes). Finnhub ANET Dec 21: open $230.39, high $231.83, low $226.71, close $230.67 - price stayed above target 1 ($217.41) all day with NO position held, so no move was captured and it scores as no trade; the close-judged stop (daily close below $172) never approached, no kill fired. Trigger A stays armed on its own terms. Signal only, no position.",
-   "verdict": "Result: no_trade (signal_only, feed finnhub).",
-   "refs": [
-    "outcome:2026-12-21-anet-slot"
-   ]
-  },
-  {
-   "time": "2026-12-21",
-   "headline": "INDEXPUT never triggered on Mon Dec 21: the entry test FAILED on both legs on Fri Dec 18 closes per today's brief (sequence - Wed/Thu/Fri all higher, zero of the last three closes lower; fear - VIX 17.39 Fri, below 20) and the two standing blocks still block it - the section 7 kill question on the Dec 10 core CPI at exactly +0.2% m/m remains flagged for Milly's ruling and unruled, and trigger levels remained stale under the package refresh rule (re-basing still owed, so no zone was defined to judge against). watch-state.json for Dec 21 records no trigger print, no order was placed by Bobby from this package, and no fill exists in the ledger from this package (the Robinhood read this run shows no new orders of any kind today). Finnhub Dec 21: SPY open $731.34, high $733.45, low $728.35, close $731.48; QQQ open $679.91, high $681.60, low $672.93, close $677.99 - SPY rose and QQQ was flat on the day, against the put thesis, and the package stood down by its own rules. A signal that never triggers scores as no trade. Signal only, never a trade.",
-   "verdict": "Result: no_trade (signal_only, feed finnhub).",
-   "refs": [
-    "outcome:2026-12-21-qqq-indexput-slot"
-   ]
-  },
-  {
    "time": "2026-12-18",
    "headline": "Whole-market scan 2026-12-18: 1319 passed",
    "verdict": "Universe 11,871 quoted; 1,319 passed (gem 431, deep 488, crash 400). Top of the screen: LLY, WMT, JPM, JNJ, CVX, GE, MRK, HD.",
    "refs": [
     "scan:2026-12-18"
-   ]
-  },
-  {
-   "time": "2026-12-18",
-   "headline": "Bought SPY Dec 18 722 call x1 at $1.43 (premium $143) by Milly's own hand at 09:25 CT (placed_agent user, broker record read this run). Traded under the marker/timing system proven on paper Dec 16-17; FALLBACK TAKE fired on this trade per the firm's Dec 18 record (opone-full-record-2026-12-18.md). Not an INDEXPUT package fill. Order 6b255073-4e38-48cd-bfaf-231716da779f.",
-   "verdict": "Result: filled_open (real_fill, feed robinhood_mcp).",
-   "refs": [
-    "outcome:2026-12-18-spy-722c-fill"
    ]
   },
   {
@@ -2617,8 +2660,8 @@
  },
  "graph": {
   "generated": "2026-12-22",
-  "nodes": 442,
-  "edges": 253,
+  "nodes": 447,
+  "edges": 258,
   "live_patterns": 0,
   "pattern_candidates": 6,
   "connector_candidates": 16,
@@ -2644,12 +2687,28 @@
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
-    "date": "2026-11-11",
+    "date": "2026-12-22",
     "tag": "DCA core",
     "title": "DCA core week 1 filled: five names under the adopted program",
-    "body": "DCA program week 1: bought 0.007386 sh ABBV at $291.0737 for $2.15 per dca-program.md standing instruction. Position open. Order 6af49fc2-9e0e-4103-8a46-aba7c6c8383a. DCA program week 1: bought 0.042398 sh BAC at $50.7099 for $2.15 per dca-program.md standing instruction. Position open. Order 6af49fc7-de1e-4eb1-b29b-8787290bbd0e. DCA program week 1: bought 0.005039 sh CVX at $212.3045 for $1.07 (half weight) per dca-program.md standing instruction. Position open. Order 6af49fcc-0351-44d3-b43a-e257885b14a1. DCA program week 1: bought 0.007323 sh GOOGL at $293.5821 for $2.15 per dca-program.md standing instruction. Position open. Order 6af49fbd-f7f1-4dde-8f09-9c0cbd4b89d9. DCA program week 1: bought 0.001406 sh SPY at $760.4899 for $1.07 (CAT's converted share) per dca-program.md standing instruction. Position open. Order 6af49fd3-91a7-4c4b-9102-0a3d03b9b77a.",
-    "evidence": "Graph: outcome:2026-11-11-dca-abbv-fill, outcome:2026-11-11-dca-bac-fill, outcome:2026-11-11-dca-cvx-fill, outcome:2026-11-11-dca-googl-fill, outcome:2026-11-11-dca-spy-fill.",
+    "body": "DCA program week 1: bought 0.007386 sh ABBV at $291.0737 for $2.15 per dca-program.md standing instruction. Position open. Order 6af49fc2-9e0e-4103-8a46-aba7c6c8383a. DCA program week 1: bought 0.042398 sh BAC at $50.7099 for $2.15 per dca-program.md standing instruction. Position open. Order 6af49fc7-de1e-4eb1-b29b-8787290bbd0e. DCA program week 1: bought 0.005039 sh CVX at $212.3045 for $1.07 (half weight) per dca-program.md standing instruction. Position open. Order 6af49fcc-0351-44d3-b43a-e257885b14a1. DCA program week 1: bought 0.007323 sh GOOGL at $293.5821 for $2.15 per dca-program.md standing instruction. Position open. Order 6af49fbd-f7f1-4dde-8f09-9c0cbd4b89d9. DCA program week 1: bought 0.001406 sh SPY at $760.4899 for $1.07 (CAT's converted share) per dca-program.md standing instruction. Position open. Order 6af49fd3-91a7-4c4b-9102-0a3d03b9b77a. Sold the full DCA SPY fraction 0.001406 sh at $727.655 at 09:15 CT by Milly's own hand (placed_agent user, broker record read this run). Cost $1.07 ($760.4899), proceeds $1.02; realized -$0.05. No exit reason or pre-written plan for this DCA leg is in the firm's files at this sync. DCA SPY position closed. Order 6b2a942a-e3f8-4bd7-a9bf-dea946531ad6.",
+    "evidence": "Graph: outcome:2026-11-11-dca-abbv-fill, outcome:2026-11-11-dca-bac-fill, outcome:2026-11-11-dca-cvx-fill, outcome:2026-11-11-dca-googl-fill, outcome:2026-11-11-dca-spy-fill, outcome:2026-12-22-dca-spy-exit.",
     "lesson": "Buys run on the program cadence (dca-program.md). Protection is judged on official closes, never intraday prints."
+   },
+   {
+    "date": "2026-12-22",
+    "tag": "SPY",
+    "title": "SPY: filled open",
+    "body": "Bought SPY Dec 22 726 put x1 at $1.21 (premium $121) by Milly's own hand at 09:13 CT (placed_agent user, broker record read this run). His own hand trade, not an INDEXPUT package fill. Order 6b2a937c-1b67-4d8b-b89c-78817565b5a5.",
+    "evidence": "Graph: outcome:2026-12-22-spy-726p-fill. Feed: robinhood_mcp.",
+    "lesson": "Lesson L-001 \u2014 see the Record tab for the full entry."
+   },
+   {
+    "date": "2026-12-22",
+    "tag": "SPY",
+    "title": "SPY: closed exit",
+    "body": "Sold SPY Dec 22 726 put x1 at $0.53 at 09:47 CT on Milly's direct repeated order (placed_agent agentic, broker record read this run). Cost $121, proceeds $53; realized -$68.00. Marker DOWN 25 fired 09:15 and BACKSTOP -50% fired 09:17 before the exit; Milly logged his focus lesson next to this loss the same morning. Position closed; flat in options. Order 6b2a9b9d-d1f1-4765-85ff-bf7cc36aeb75.",
+    "evidence": "Graph: outcome:2026-12-22-spy-726p-exit. Feed: robinhood_mcp.",
+    "lesson": "Lesson L-001 \u2014 see the Record tab for the full entry."
    },
    {
     "date": "2026-12-18",
@@ -2673,22 +2732,6 @@
     "title": "SPY: filled open",
     "body": "Bought SPY Dec 18 725 call x1 at $1.41 (premium $141) by Milly's own hand at 10:05 CT (placed_agent user, broker record read this run). FALLBACK TAKE fired on this trade per the firm's Dec 18 record. Not an INDEXPUT package fill. Order 6b2559d5-b016-41ad-a676-219e94973c69.",
     "evidence": "Graph: outcome:2026-12-18-spy-725c-fill. Feed: robinhood_mcp.",
-    "lesson": "Lesson L-026 \u2014 see the Record tab for the full entry."
-   },
-   {
-    "date": "2026-12-18",
-    "tag": "SPY",
-    "title": "SPY: closed exit",
-    "body": "Sold SPY Dec 18 725 call x1 at $1.75 at 10:10 CT by Milly's own hand. Cost $141, proceeds $175; realized +$34.00. Marker take banked. Position closed. Order 6b255b08-7caa-4231-8b49-cff6e0c9b3b7.",
-    "evidence": "Graph: outcome:2026-12-18-spy-725c-exit. Feed: robinhood_mcp.",
-    "lesson": "Lesson L-026 \u2014 see the Record tab for the full entry."
-   },
-   {
-    "date": "2026-12-18",
-    "tag": "SPY",
-    "title": "SPY: filled open",
-    "body": "Bought SPY Dec 18 726 call x1 at $1.56 (premium $156) by Milly's own hand at 10:30 CT (placed_agent user, broker record read this run). FALLBACK TAKE fired on this trade per the firm's Dec 18 record. Not an INDEXPUT package fill. Order 6b255fa7-6c27-40fb-bccd-807b13917892.",
-    "evidence": "Graph: outcome:2026-12-18-spy-726c-fill. Feed: robinhood_mcp.",
     "lesson": "Lesson L-026 \u2014 see the Record tab for the full entry."
    }
   ],
