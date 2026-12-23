@@ -1283,7 +1283,7 @@ const BOOK = {
 
 // === RECORD SYNC (generated; do not hand-edit) ===
 const RECORD = {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "scoreboard": {
     "exits": 35,
     "wins": 14,
@@ -2490,6 +2490,12 @@ const INDEX = {
       "date": "2026-12-22",
       "index": 8.31,
       "source": "sync_book.py run 2026-12-22: cash_verified $156.58 + open positions at fill $7.52 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-23",
+      "book_value": 164.1,
+      "index": 8.31,
+      "source": "sync_book.py run 2026-12-23: cash_verified $156.58 + open positions at fill $7.52 + options at cost $0.00"
     }
   ],
   "deposits": [
