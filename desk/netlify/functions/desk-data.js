@@ -1402,7 +1402,7 @@ const BOOK = {
 
 // === RECORD SYNC (generated; do not hand-edit) ===
 const RECORD = {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "scoreboard": {
     "exits": 42,
     "wins": 18,
