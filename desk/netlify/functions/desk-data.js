@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 168.23,
-  "cash_as_of": "2026-12-25T15:13:14-06:00",
+  "cash": 183.13,
+  "cash_as_of": "2026-12-28T15:20:55-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -82,6 +82,40 @@ const BOOK = {
   ],
   "options": [],
   "closed": [
+    {
+      "symbol": "SPY",
+      "instrument": "SPY 2026-12-28 $739 call",
+      "qty": 1,
+      "entry_date": "2026-12-28",
+      "entry_price": 0.32,
+      "exit_date": "2026-12-28",
+      "exit_price": 0.32,
+      "capital_committed": 32.0,
+      "realized_usd": 0.0,
+      "realized_pct": 0.0,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Limit sell (limit $0.32) filled $0.32 at 12:37 CT (execution ce3e0cdc-afe0-40e8-a26f-a7dd8b512d90). Realized $0.00 vs the $0.32 entry (0.0%, premium basis; see the $738 call exit note on the day's $0.10 cash difference). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b327fe8-2ef9-49c6-944f-4ccc7fbc2baa",
+      "exit_order_id": "6b32ab3f-fcec-44fd-b184-c31455ffd571"
+    },
+    {
+      "symbol": "SPY",
+      "instrument": "SPY 2026-12-28 $738 call",
+      "qty": 1,
+      "entry_date": "2026-12-28",
+      "entry_price": 0.3,
+      "exit_date": "2026-12-28",
+      "exit_price": 0.45,
+      "capital_committed": 30.0,
+      "realized_usd": 15.0,
+      "realized_pct": 50.0,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Limit sell (limit $0.45) filled $0.45 at 10:53 CT (execution 9cdabcd2-f78e-4579-9dd7-2f79090d675b). Realized +$15.00 vs the $0.30 entry (+50.0%, premium basis; broker cash rose $14.90 on the day, a $0.10 difference not itemized in the order record). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b328425-9310-4d36-8b99-66ecf79899a0",
+      "exit_order_id": "6b329426-3cd0-4391-9e35-da8f7116ae14"
+    },
     {
       "symbol": "SPY",
       "instrument": "SPY Dec 24 2026 $741 call",
@@ -2493,8 +2527,8 @@ const RECORD = {
 const INDEX = {
   "inception": "2026-11-06",
   "base": 100.0,
-  "units": 21.255966,
-  "total_contributions": 665.36,
+  "units": 21.448043,
+  "total_contributions": 666.96,
   "points": [
     {
       "book_value": 78.11,
@@ -2699,6 +2733,12 @@ const INDEX = {
       "date": "2026-12-23",
       "index": 8.33,
       "source": "sync_book.py run 2026-12-23: cash_verified $169.53 + open positions at fill $7.52 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-28",
+      "book_value": 190.65,
+      "index": 8.89,
+      "source": "sync_book.py run 2026-12-28: cash_verified $183.13 + open positions at fill $7.52 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -2767,6 +2807,14 @@ const INDEX = {
       "pre_book_value": null,
       "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level.",
       "units_issued": 1.505415
+    },
+    {
+      "date": "2026-12-28",
+      "amount": 1.6,
+      "pre_book_value": null,
+      "index_at_issue": 8.33,
+      "units_issued": 0.192077,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
