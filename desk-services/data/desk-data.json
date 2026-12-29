@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:27:07.089124-06:00",
+ "generated": "2026-12-29T08:00:57.119281-06:00",
  "firm": "OpOne Capital",
  "book": {
   "real": {
@@ -1421,7 +1421,7 @@
  "cash_as_of": "2026-12-28T15:20:55-06:00",
  "quotes_as_of": "static snapshot at fill prices; live prices come from /api/desk-data",
  "record": {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "scoreboard": {
    "exits": 44,
    "wins": 19,
@@ -2828,6 +2828,38 @@
  },
  "wire": [
   {
+   "time": "2026-12-29",
+   "headline": "Whole-market scan 2026-12-29: 1205 passed",
+   "verdict": "Universe 11,860 quoted; 1,205 passed (gem 384, deep 436, crash 385). Top of the screen: MSFT, AVGO, TSLA, JPM, XOM, JNJ, MRK, HD.",
+   "refs": [
+    "scan:2026-12-29"
+   ]
+  },
+  {
+   "time": "2026-12-29",
+   "headline": "AFL EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Accident & Health Insurance. Latest annual 10-K filed 2026-02-25; latest quarterly 10-Q filed 2026-11-05.",
+   "refs": [
+    "dossier:AFL"
+   ]
+  },
+  {
+   "time": "2026-12-29",
+   "headline": "BP EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Petroleum Refining. Latest annual 20-F filed 2026-03-06; latest quarterly  filed .",
+   "refs": [
+    "dossier:BP"
+   ]
+  },
+  {
+   "time": "2026-12-29",
+   "headline": "BUD EDGAR dossier refreshed",
+   "verdict": "EDGAR dossier on file. Sector: Malt Beverages. Latest annual 20-F filed 2026-03-03; latest quarterly  filed .",
+   "refs": [
+    "dossier:BUD"
+   ]
+  },
+  {
    "time": "2026-12-28",
    "headline": "Whole-market scan 2026-12-28: 1211 passed",
    "verdict": "Universe 11,864 quoted; 1,211 passed (gem 397, deep 439, crash 375). Top of the screen: MSFT, AVGO, TSLA, JPM, XOM, JNJ, CVX, MRK.",
@@ -2860,43 +2892,11 @@
    ]
   },
   {
-   "time": "2026-12-28",
-   "headline": "ABT EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Pharmaceutical Preparations. Latest annual 10-K filed 2026-02-20; latest quarterly 10-Q filed 2026-11-04.",
-   "refs": [
-    "dossier:ABT"
-   ]
-  },
-  {
-   "time": "2026-12-28",
-   "headline": "HWM EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Rolling Drawing & Extruding of  Nonferrous Metals. Latest annual 10-K filed 2026-02-12; latest quarterly 10-Q filed 2026-10-29.",
-   "refs": [
-    "dossier:HWM"
-   ]
-  },
-  {
-   "time": "2026-12-28",
-   "headline": "KMB EDGAR dossier refreshed",
-   "verdict": "EDGAR dossier on file. Sector: Converted Paper & Paperboard Prods (No Contaners/Boxes). Latest annual 10-K filed 2026-02-12; latest quarterly 10-Q filed 2026-11-05.",
-   "refs": [
-    "dossier:KMB"
-   ]
-  },
-  {
    "time": "2026-12-25",
    "headline": "Whole-market scan 2026-12-25: 1211 passed",
    "verdict": "Universe 11,868 quoted; 1,211 passed (gem 397, deep 438, crash 376). Top of the screen: MSFT, AVGO, TSLA, JPM, XOM, JNJ, CVX, MRK.",
    "refs": [
     "scan:2026-12-25"
-   ]
-  },
-  {
-   "time": "2026-12-24",
-   "headline": "Whole-market scan 2026-12-24: 1247 passed",
-   "verdict": "Universe 11,864 quoted; 1,247 passed (gem 411, deep 451, crash 385). Top of the screen: MSFT, AVGO, TSLA, JPM, XOM, JNJ, CVX, MRK.",
-   "refs": [
-    "scan:2026-12-24"
    ]
   },
   {
@@ -2944,13 +2944,13 @@
    }
   ],
   "meta": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "overall": ""
   }
  },
  "graph": {
-  "generated": "2026-12-28",
-  "nodes": 481,
+  "generated": "2026-12-29",
+  "nodes": 485,
   "edges": 284,
   "live_patterns": 0,
   "pattern_candidates": 6,
@@ -2961,19 +2961,19 @@
  "newsroom": {
   "insights": [
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "tag": "Scan",
-    "title": "Whole-market scan 2026-12-28: 1211 passed",
-    "body": "Universe 11,864 quoted. 1,211 passed the full screen: gem zone 397, deep 439, crash 375. Top of the screen: MSFT, AVGO, TSLA, JPM, XOM, JNJ, CVX, MRK, HD, NVS.",
-    "evidence": "Graph: scan:2026-12-28. Source: market_scan.py, scans/scan-2026-12-28.csv (feed: yahoo_quote).",
+    "title": "Whole-market scan 2026-12-29: 1205 passed",
+    "body": "Universe 11,860 quoted. 1,205 passed the full screen: gem zone 384, deep 436, crash 385. Top of the screen: MSFT, AVGO, TSLA, JPM, XOM, JNJ, MRK, HD, PM, NVS.",
+    "evidence": "Graph: scan:2026-12-29. Source: market_scan.py, scans/scan-2026-12-29.csv (feed: yahoo_quote).",
     "lesson": "The scan is the whole market (L-002). Finalists come from the merged pool, never the watchlist alone."
    },
    {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "tag": "Dossiers",
-    "title": "159 EDGAR dossiers on file; 10 refreshed 2026-12-28",
-    "body": "Newest dossiers: ABT, HWM, KMB, MDT, NEM, PH, PLD, SMFG, TEL, UL. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
-    "evidence": "Graph: dossier nodes dated 2026-12-28.",
+    "title": "162 EDGAR dossiers on file; 10 refreshed 2026-12-29",
+    "body": "Newest dossiers: AFL, BP, BUD, GSK, MDLN, MET, O, PEP, RBLX, WPM. Dossiers are the enrichment layer: filings facts on file before any name can earn a full check.",
+    "evidence": "Graph: dossier nodes dated 2026-12-29.",
     "lesson": "A dossier is not a check. The full process (management, employees, cash, worth) still runs before any package."
    },
    {
