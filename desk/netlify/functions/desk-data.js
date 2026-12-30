@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 183.13,
-  "cash_as_of": "2026-12-29T15:14:11-06:00",
+  "cash": 199.96,
+  "cash_as_of": "2026-12-30T15:16:58-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -82,6 +82,74 @@ const BOOK = {
   ],
   "options": [],
   "closed": [
+    {
+      "symbol": "NVDA",
+      "instrument": "NVDA 2026-12-30 $141 call",
+      "qty": 1,
+      "entry_date": "2026-12-30",
+      "entry_price": 0.06,
+      "exit_date": "2026-12-30",
+      "exit_price": 0.0,
+      "capital_committed": 6.0,
+      "realized_usd": -6.0,
+      "realized_pct": -100.0,
+      "exit_event": "EXPIRY, not a sale order: the $141 call expired worthless at today's close (Finnhub NVDA open $140.38, high $140.4799, low $135.24, close $136.67; strike $141 never reached). Milly's limit sell at $0.01 (placed 14:28 CT, order 6b356973-9cf3-4a7e-b777-404561aa47c6) was cancelled unfilled at the close. Realized: cost $6.00, proceeds $0 = -$6.00. Position CLOSED by expiry. Recorded by the Dec 30 book sync on the Nov 25 / Nov 30 expiry precedent.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b3520e6-3b89-4e69-abbf-f342cafb39f2",
+      "exit_order_id": "expiry-2026-12-30-nvda-141c"
+    },
+    {
+      "symbol": "SPY",
+      "instrument": "SPY 2026-12-30 $741 call",
+      "qty": 1,
+      "entry_date": "2026-12-30",
+      "entry_price": 0.09,
+      "exit_date": "2026-12-30",
+      "exit_price": 0.02,
+      "capital_committed": 9.0,
+      "realized_usd": -7.0,
+      "realized_pct": -77.78,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $0.02 at 10:50 CT (execution 9e023d39-aed3-4822-b678-3cb6d83bbf0f). Realized -$7.00 vs the $0.09 entry (-77.8%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b3518a0-accc-4d3d-bd47-c9118d957ea7",
+      "exit_order_id": "6b353639-09b0-476c-b9b8-a7a2b4180b92"
+    },
+    {
+      "symbol": "NVDA",
+      "instrument": "NVDA 2026-12-30 $136 put",
+      "qty": 1,
+      "entry_date": "2026-12-30",
+      "entry_price": 0.09,
+      "exit_date": "2026-12-30",
+      "exit_price": 0.2,
+      "capital_committed": 9.0,
+      "realized_usd": 11.0,
+      "realized_pct": 122.22,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Limit sell (limit $0.20, placed 09:47 CT) filled $0.20 at 10:23 CT (execution e258b6f5-d311-4494-bef8-a7167e15c3aa). Realized +$11.00 vs the $0.09 entry (+122.2%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b3521a7-0075-4332-82f9-d45a727b8f24",
+      "exit_order_id": "6b352791-b04c-4da8-8fc4-750891c3a4d4"
+    },
+    {
+      "symbol": "SPY",
+      "instrument": "SPY 2026-12-30 $730 put",
+      "qty": 1,
+      "entry_date": "2026-12-30",
+      "entry_price": 0.07,
+      "exit_date": "2026-12-30",
+      "exit_price": 0.26,
+      "capital_committed": 7.0,
+      "realized_usd": 19.0,
+      "realized_pct": 271.43,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $0.26 at 09:37 CT (execution 54fe79a2-5659-448f-ae9f-1cf53221f637). Realized +$19.00 vs the $0.07 entry (+271.4%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b351aed-afa4-48dc-ba90-0a6a45aa2ba9",
+      "exit_order_id": "6b35254c-84e5-4e40-a6bf-6683f2c83238"
+    },
     {
       "symbol": "SPY",
       "instrument": "SPY Dec 28 2026 $739 call",
@@ -1436,7 +1504,7 @@ const BOOK = {
 
 // === RECORD SYNC (generated; do not hand-edit) ===
 const RECORD = {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "scoreboard": {
     "exits": 44,
     "wins": 19,
@@ -2552,8 +2620,8 @@ const RECORD = {
 const INDEX = {
   "inception": "2026-11-06",
   "base": 100.0,
-  "units": 21.448043,
-  "total_contributions": 666.96,
+  "units": 21.653892,
+  "total_contributions": 668.79,
   "points": [
     {
       "book_value": 78.11,
@@ -2764,6 +2832,12 @@ const INDEX = {
       "date": "2026-12-28",
       "index": 8.89,
       "source": "sync_book.py run 2026-12-28: cash_verified $183.13 + open positions at fill $7.52 + options at cost $0.00"
+    },
+    {
+      "date": "2026-12-30",
+      "book_value": 207.48,
+      "index": 9.58,
+      "source": "sync_book.py run 2026-12-30: cash_verified $199.96 + open positions at fill $7.52 + options at cost $0.00"
     }
   ],
   "deposits": [
@@ -2840,6 +2914,14 @@ const INDEX = {
       "pre_book_value": null,
       "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level.",
       "units_issued": 0.192077
+    },
+    {
+      "date": "2026-12-30",
+      "amount": 1.83,
+      "pre_book_value": null,
+      "index_at_issue": 8.89,
+      "units_issued": 0.205849,
+      "source": "Detected by sync_book.py: sync book value less cumulative net realized P&L rose above recorded contributions; units issued at the last verified index level."
     }
   ],
   "method": "Unitized NAV, base 100 at inception. Deposits buy units at the prevailing index level, so contributions never move the index; only trading profit and loss and position marks do. Points are verified snapshots from the firm's record; a date with no verified snapshot is omitted."
