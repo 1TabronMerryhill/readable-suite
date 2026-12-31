@@ -24,8 +24,8 @@ const BUS_TOKEN = process.env.BUS_TOKEN || "";
 
 // === BOOK SYNC (generated; do not hand-edit) ===
 const BOOK = {
-  "cash": 199.96,
-  "cash_as_of": "2026-12-30T15:16:58-06:00",
+  "cash": 186.76,
+  "cash_as_of": "2026-12-31T15:14:06-06:00",
   "fills": [
     {
       "symbol": "GOOGL",
@@ -82,6 +82,74 @@ const BOOK = {
   ],
   "options": [],
   "closed": [
+    {
+      "symbol": "NVDA",
+      "instrument": "NVDA 2026-12-31 $136 put",
+      "qty": 1,
+      "entry_date": "2026-12-31",
+      "entry_price": 1.09,
+      "exit_date": "2026-12-31",
+      "exit_price": 1.06,
+      "capital_committed": 109.0,
+      "realized_usd": -3.0,
+      "realized_pct": -2.75,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $1.06 at 14:28 CT (execution 8ec1e0f1-523f-4a2f-bd43-3b9242de8a23). Realized -$3.00 vs the $1.09 entry (-2.8%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b36baaa-ee3a-4f1b-822d-aeeb99670d61",
+      "exit_order_id": "6b36bae9-2d87-4ced-b2c2-53b5c5b373c0"
+    },
+    {
+      "symbol": "NVDA",
+      "instrument": "NVDA 2026-12-31 $135 call",
+      "qty": 1,
+      "entry_date": "2026-12-31",
+      "entry_price": 0.33,
+      "exit_date": "2026-12-31",
+      "exit_price": 0.37,
+      "capital_committed": 33.0,
+      "realized_usd": 4.0,
+      "realized_pct": 12.12,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $0.37 at 14:17 CT (execution fa29a96c-60db-463f-930c-19b8c5491be3). Realized +$4.00 vs the $0.33 entry (+12.1%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b36b805-4e78-4cd5-818b-398299667f81",
+      "exit_order_id": "6b36b866-0e73-4ed9-b805-8d12edd8c909"
+    },
+    {
+      "symbol": "NVDA",
+      "instrument": "NVDA 2026-12-31 $133 put",
+      "qty": 1,
+      "entry_date": "2026-12-31",
+      "entry_price": 0.09,
+      "exit_date": "2026-12-31",
+      "exit_price": 0.03,
+      "capital_committed": 9.0,
+      "realized_usd": -6.0,
+      "realized_pct": -66.67,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $0.03 at 14:05 CT (execution d3d0ede3-e413-4437-b434-d76855ab1d2f). Realized -$6.00 vs the $0.09 entry (-66.7%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b36745f-569b-4dcc-9cc5-5b0dc3b1c27f",
+      "exit_order_id": "6b36b579-cdcc-458f-85e8-7e1199cda832"
+    },
+    {
+      "symbol": "NVDA",
+      "instrument": "NVDA 2026-12-31 $133 call",
+      "qty": 1,
+      "entry_date": "2026-12-31",
+      "entry_price": 1.29,
+      "exit_date": "2026-12-31",
+      "exit_price": 1.21,
+      "capital_committed": 129.0,
+      "realized_usd": -8.0,
+      "realized_pct": -6.2,
+      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $1.21 at 13:50 CT (execution 828c3438-2a03-4be1-8bf6-7e8e6771f02e). Realized -$8.00 vs the $1.29 entry (-6.2%, premium basis). Position CLOSED.",
+      "lesson": "",
+      "process_followed": null,
+      "entry_order_id": "6b36b167-11a1-4f8a-b806-6a741c9c1375",
+      "exit_order_id": "6b36b1e8-07bc-44c8-9584-d851963f1ed3"
+    },
     {
       "symbol": "NVDA",
       "instrument": "NVDA Dec 30 2026 $141 call",
@@ -1504,7 +1572,7 @@ const BOOK = {
 
 // === RECORD SYNC (generated; do not hand-edit) ===
 const RECORD = {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "scoreboard": {
     "exits": 48,
     "wins": 21,
