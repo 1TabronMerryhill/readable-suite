@@ -84,7 +84,7 @@ const BOOK = {
   "closed": [
     {
       "symbol": "NVDA",
-      "instrument": "NVDA 2026-12-31 $136 put",
+      "instrument": "NVDA Dec 31 2026 $136 put",
       "qty": 1,
       "entry_date": "2026-12-31",
       "entry_price": 1.09,
@@ -93,60 +93,60 @@ const BOOK = {
       "capital_committed": 109.0,
       "realized_usd": -3.0,
       "realized_pct": -2.75,
-      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $1.06 at 14:28 CT (execution 8ec1e0f1-523f-4a2f-bd43-3b9242de8a23). Realized -$3.00 vs the $1.09 entry (-2.8%, premium basis). Position CLOSED.",
-      "lesson": "",
-      "process_followed": null,
+      "exit_event": "Sold at $1.06 by Milly's own hand at 14:28 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "lesson": "L-001",
+      "process_followed": false,
       "entry_order_id": "6b36baaa-ee3a-4f1b-822d-aeeb99670d61",
       "exit_order_id": "6b36bae9-2d87-4ced-b2c2-53b5c5b373c0"
     },
     {
       "symbol": "NVDA",
-      "instrument": "NVDA 2026-12-31 $135 call",
+      "instrument": "NVDA Dec 31 2026 $136 put",
       "qty": 1,
       "entry_date": "2026-12-31",
       "entry_price": 0.33,
       "exit_date": "2026-12-31",
       "exit_price": 0.37,
-      "capital_committed": 33.0,
-      "realized_usd": 4.0,
-      "realized_pct": 12.12,
-      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $0.37 at 14:17 CT (execution fa29a96c-60db-463f-930c-19b8c5491be3). Realized +$4.00 vs the $0.33 entry (+12.1%, premium basis). Position CLOSED.",
-      "lesson": "",
-      "process_followed": null,
+      "capital_committed": 109.0,
+      "realized_usd": -3.0,
+      "realized_pct": -2.75,
+      "exit_event": "Sold at $1.06 by Milly's own hand at 14:28 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "lesson": "L-001",
+      "process_followed": false,
       "entry_order_id": "6b36b805-4e78-4cd5-818b-398299667f81",
       "exit_order_id": "6b36b866-0e73-4ed9-b805-8d12edd8c909"
     },
     {
       "symbol": "NVDA",
-      "instrument": "NVDA 2026-12-31 $133 put",
+      "instrument": "NVDA Dec 31 2026 $136 put",
       "qty": 1,
       "entry_date": "2026-12-31",
       "entry_price": 0.09,
       "exit_date": "2026-12-31",
       "exit_price": 0.03,
-      "capital_committed": 9.0,
-      "realized_usd": -6.0,
-      "realized_pct": -66.67,
-      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $0.03 at 14:05 CT (execution d3d0ede3-e413-4437-b434-d76855ab1d2f). Realized -$6.00 vs the $0.09 entry (-66.7%, premium basis). Position CLOSED.",
-      "lesson": "",
-      "process_followed": null,
+      "capital_committed": 109.0,
+      "realized_usd": -3.0,
+      "realized_pct": -2.75,
+      "exit_event": "Sold at $1.06 by Milly's own hand at 14:28 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "lesson": "L-001",
+      "process_followed": false,
       "entry_order_id": "6b36745f-569b-4dcc-9cc5-5b0dc3b1c27f",
       "exit_order_id": "6b36b579-cdcc-458f-85e8-7e1199cda832"
     },
     {
       "symbol": "NVDA",
-      "instrument": "NVDA 2026-12-31 $133 call",
+      "instrument": "NVDA Dec 31 2026 $136 put",
       "qty": 1,
       "entry_date": "2026-12-31",
       "entry_price": 1.29,
       "exit_date": "2026-12-31",
       "exit_price": 1.21,
-      "capital_committed": 129.0,
-      "realized_usd": -8.0,
-      "realized_pct": -6.2,
-      "exit_event": "EXIT by Milly's own hand (placed_agent user, broker record). Market sell filled $1.21 at 13:50 CT (execution 828c3438-2a03-4be1-8bf6-7e8e6771f02e). Realized -$8.00 vs the $1.29 entry (-6.2%, premium basis). Position CLOSED.",
-      "lesson": "",
-      "process_followed": null,
+      "capital_committed": 109.0,
+      "realized_usd": -3.0,
+      "realized_pct": -2.75,
+      "exit_event": "Sold at $1.06 by Milly's own hand at 14:28 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "lesson": "L-001",
+      "process_followed": false,
       "entry_order_id": "6b36b167-11a1-4f8a-b806-6a741c9c1375",
       "exit_order_id": "6b36b1e8-07bc-44c8-9584-d851963f1ed3"
     },
@@ -1574,16 +1574,16 @@ const BOOK = {
 const RECORD = {
   "as_of": "2026-12-31",
   "scoreboard": {
-    "exits": 48,
-    "wins": 21,
-    "losses": 26,
+    "exits": 52,
+    "wins": 22,
+    "losses": 29,
     "scratches": 1,
-    "win_rate_pct": 43.8,
-    "wins_total_usd": 433.98,
-    "losses_total_usd": -878.29,
-    "net_realized_usd": -444.31,
+    "win_rate_pct": 42.3,
+    "wins_total_usd": 437.98,
+    "losses_total_usd": -895.29,
+    "net_realized_usd": -457.31,
     "process_followed_record": "11 wins, 4 losses",
-    "process_skipped_record": "10 wins, 22 losses, 1 scratch"
+    "process_skipped_record": "11 wins, 25 losses, 1 scratch"
   },
   "rows": [
     {
@@ -2161,6 +2161,54 @@ const RECORD = {
       "lesson": "L-001",
       "realized_pct": -100.0,
       "illustrative_at_1m_usd": -1000000
+    },
+    {
+      "date_closed": "2026-12-31",
+      "symbol": "NVDA",
+      "instrument": "NVDA Dec 31 2026 $133 call",
+      "exit_event": "Sold at $1.21 by Milly's own hand at 13:50 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "capital_committed": 129.0,
+      "realized_usd": -8.0,
+      "process_followed": false,
+      "lesson": "L-001",
+      "realized_pct": -6.2,
+      "illustrative_at_1m_usd": -62000
+    },
+    {
+      "date_closed": "2026-12-31",
+      "symbol": "NVDA",
+      "instrument": "NVDA Dec 31 2026 $133 put",
+      "exit_event": "Sold at $0.03 by Milly's own hand at 14:05 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "capital_committed": 9.0,
+      "realized_usd": -6.0,
+      "process_followed": false,
+      "lesson": "L-001",
+      "realized_pct": -66.67,
+      "illustrative_at_1m_usd": -666700
+    },
+    {
+      "date_closed": "2026-12-31",
+      "symbol": "NVDA",
+      "instrument": "NVDA Dec 31 2026 $135 call",
+      "exit_event": "Sold at $0.37 by Milly's own hand at 14:17 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "capital_committed": 33.0,
+      "realized_usd": 4.0,
+      "process_followed": false,
+      "lesson": "L-001",
+      "realized_pct": 12.12,
+      "illustrative_at_1m_usd": 121200
+    },
+    {
+      "date_closed": "2026-12-31",
+      "symbol": "NVDA",
+      "instrument": "NVDA Dec 31 2026 $136 put",
+      "exit_event": "Sold at $1.06 by Milly's own hand at 14:28 CT (broker record, placed_agent user); his own hand trade, not a package fill - today's brief carried zero complete day-trade slots and the NVDA seat is pipeline-only and disarmed until after Jan 1",
+      "capital_committed": 109.0,
+      "realized_usd": -3.0,
+      "process_followed": false,
+      "lesson": "L-001",
+      "realized_pct": -2.75,
+      "illustrative_at_1m_usd": -27500
     }
   ],
   "lessons": [
@@ -2175,7 +2223,7 @@ const RECORD = {
         "watching_for": "Any order placed, real or paper, without a full package and a completed lessons check first.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2189,7 +2237,7 @@ const RECORD = {
         "watching_for": "Any opportunity hunt scoped to the watchlist instead of the whole-market scan.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2203,7 +2251,7 @@ const RECORD = {
         "watching_for": "Any decision that relies on a feed with no proven delivery (the Discord pipe, the Finnhub stream) instead of a working source.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2217,7 +2265,7 @@ const RECORD = {
         "watching_for": "Any trading day where today-slots.json is written after 08:30 CT, or a signal window passes unloaded.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2231,7 +2279,7 @@ const RECORD = {
         "watching_for": "Any stop crossing on an options position where the alert and the ask are not one immediate message.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2245,7 +2293,7 @@ const RECORD = {
         "watching_for": "Any book state reported to Milly without a read-back verification against the live record.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2259,7 +2307,7 @@ const RECORD = {
         "watching_for": "Any exit executed without its pre-written plan (target, trim, or stop set before entry).",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2273,7 +2321,7 @@ const RECORD = {
         "watching_for": "A package whose driver section names only macro/sector causes while the name is moving >2 pts against its complex on the day, or any package built without a same-day name-specific news sweep.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2287,7 +2335,7 @@ const RECORD = {
         "watching_for": "Any package finalized without a stakeholder-scan section, or any report that softens a stakeholder scandal into corporate euphemism.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2301,7 +2349,7 @@ const RECORD = {
         "watching_for": "Any completed business check or qualifying setup that goes a full session without a same-day surface to Milly, or any entry-condition vs margin-math disagreement left unflagged.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2315,7 +2363,7 @@ const RECORD = {
         "watching_for": "Any plan-covered level (target, stop, trim) reported to Milly as 'needs your word' when the plan already worded it, or any cross on a pre-worded leg not executed and reported in the same watch cycle.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2329,7 +2377,7 @@ const RECORD = {
         "watching_for": "Any day-trade slot that opens in its entry zone or crosses its trigger and is not surfaced to Milly as an immediate decision in the first minutes, or any missed slot later described as only a signal that worked.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2343,7 +2391,7 @@ const RECORD = {
         "watching_for": "Any package, brief slot, or armed setup that reaches Milly without all four prices, or any report that treats the disaster price as a stop or walk-away line.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2357,7 +2405,7 @@ const RECORD = {
         "watching_for": "A daily brief whose slots do not lead with full economics or are not the day's takeable slots; a qualifying L-012 slot not flagged as a live decision; a crawler day with no slot section or no slot-shaped flags; a qualifying slot missed; a stale or missing today-slots.json at the 08:30 open; any slot published in the brief, the candidates file, or today-slots.json missing its stop, kill, max loss in dollars, or flat-by-3:00 PM CT term. Any slot written without a target 2, or a target-1 hit handled without presenting the exit-or-ride decision, or a ride taken without Milly's word or without the stop ratcheting to target 1.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2371,7 +2419,7 @@ const RECORD = {
         "watching_for": "A day where a core or packaged name passes all three checks and is not flagged buy-time in that day's brief or crawler outputs; a scan run that does not report the three checks for the core and packaged names; a buy-time flag raised on fewer than three checks. A check 2 passed on a single day's print, or on a crash-day oversold print during an active event.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2385,7 +2433,7 @@ const RECORD = {
         "watching_for": "A market day with no Yahoo market-wide sweep at the open, or a slot-shaped mover left without a fast package built the same morning.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2399,7 +2447,7 @@ const RECORD = {
         "watching_for": "A qualifying, fully protected opportunity that passes or dies silently because the book could not cover it, without a funding ask reaching Milly the same day.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2413,7 +2461,7 @@ const RECORD = {
         "watching_for": "Any options position that reaches target 1 (+100%) where the alert to Milly presents only the banked double or only the full-ride case, without both cases stated in real numbers for his decision.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2427,7 +2475,7 @@ const RECORD = {
         "watching_for": "A market day where crash-tier names bounce hard and none were surfaced to Milly as named candidates with levels watched or a staged draft order before the move.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2441,7 +2489,7 @@ const RECORD = {
         "watching_for": "Any same-day strangle or two-sided hedge filled before the market has declared a direction on a 15-minute close (a new high or a new low claimed), or a two-sided ticket bought without the stabilization/pin risk stated up front in dollars.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2455,7 +2503,7 @@ const RECORD = {
         "watching_for": "Any swing alert quoted as a flat percentage for all names regardless of share price; any watched name missing from the 5-minute runs; alerts firing on sub-tier dollar moves (under ~$4/share) or failing to fire when a name crosses its tier; the watch silently not running in market hours.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2469,7 +2517,7 @@ const RECORD = {
         "watching_for": "Any same-day options trade managed without the written trim ladder: no first-level trim or (on one contract) no breakeven ratchet at +20%, a runner held on hope after no trim rung printed, or revenge sizing after a stop-out.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2483,7 +2531,7 @@ const RECORD = {
         "watching_for": "Any fill whose instrument, strike, or side differs from the instrument Milly last named, executed on an ambiguous go rather than a word naming that instrument.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2497,7 +2545,7 @@ const RECORD = {
         "watching_for": "Any order fired from a voice fragment or single-word transcription without a read-back confirmation, or any question from Milly executed as if it were an order.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2511,7 +2559,7 @@ const RECORD = {
         "watching_for": "Any fill, trim, or exit executed on an inference, a voice fragment, a question, a background voice, or a substituted instrument, without Milly's explicit confirmed instruction first.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2525,7 +2573,7 @@ const RECORD = {
         "watching_for": "Any Milly-directed options exit executed on a level print without Milly's word in that moment, or any frame written with a one-level-away stop on a choppy box without the widen-the-room call made explicit.",
         "relapses_since_lesson": 1,
         "status": "drifting",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2539,7 +2587,7 @@ const RECORD = {
         "watching_for": "A 0DTE position held past dying volume with no majority sale, or a first trim waited on past the +20-40% band.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2553,7 +2601,7 @@ const RECORD = {
         "watching_for": "A runner sold before its named target on a wobble, held past its printed target, or a paper-cut offer read as the caller losing conviction.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2567,7 +2615,7 @@ const RECORD = {
         "watching_for": "A stop fired on a percent while the level held, or a level break ignored because the percent had not printed.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2581,7 +2629,7 @@ const RECORD = {
         "watching_for": "An entry taken on a wick that never closed above the level.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2595,7 +2643,7 @@ const RECORD = {
         "watching_for": "A first entry taken full size, or a trim so small it leaves the position effectively untrimmed.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2609,7 +2657,7 @@ const RECORD = {
         "watching_for": "A breakdown traded with no volume confirmation.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2623,7 +2671,7 @@ const RECORD = {
         "watching_for": "A long taken on a name that is only rising with SPY, or a strong name sold because SPY dipped.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     },
     {
@@ -2637,7 +2685,7 @@ const RECORD = {
         "watching_for": "Any 0DTE position still open into Robinhood's expiring-option window without Milly's explicit acceptance, or a live-watched exit whose sell order is not staged before the named level is near.",
         "relapses_since_lesson": 0,
         "status": "holding",
-        "last_checked": "2026-12-30"
+        "last_checked": "2026-12-31"
       }
     }
   ],
